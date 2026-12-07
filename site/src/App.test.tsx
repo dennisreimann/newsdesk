@@ -31,7 +31,8 @@ const latest: Digest = {
 
 const index = [
   { slug: '2026-12-07-100032', type: 'main', title: 'Bitcoin-Marke bei 120000 Dollar', publishedAt: '2026-12-07T10:00:00+01:00', blockHeight: 979170 },
-  { slug: '2026-12-06-060010', type: 'morning', title: 'Morning Brief', publishedAt: '2026-12-06T06:00:00+01:00', blockHeight: 977500 }
+  { slug: '2026-12-06-060010', type: 'morning', title: 'Morning Brief', publishedAt: '2026-12-06T06:00:00+01:00', blockHeight: 977500 },
+  { slug: '2026-11-30-100010', type: 'main', title: 'Ältere Ausgabe', publishedAt: '2026-11-30T10:00:00+01:00', blockHeight: 970000 }
 ]
 
 function mockFetch(latestMode: 'ok' | 'fail' = 'ok') {

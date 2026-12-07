@@ -62,11 +62,17 @@ export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
   )
 }
 
+/** Startseiten-Liste: nur die letzten 5 Tage; Älteres → Archiv. */
+export const LIST_WINDOW_DAYS = 5
+
 export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHeight?: number }) {
+  const newest = index[0]?.publishedAt
+  const cutoff = newest ? new Date(newest).getTime() - LIST_WINDOW_DAYS * 24 * 60 * 60 * 1000 : 0
+  const entries = index.filter(e => new Date(e.publishedAt).getTime() >= cutoff)
   return (
     <section className="wire-list" data-testid="wire-list">
       <ul>
-        {index.map(e => (
+        {entries.map(e => (
           <li key={e.slug}>
             <a href={`/posts/${e.slug}/`}>
               <span className="wire-date">
@@ -87,6 +93,7 @@ export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHei
           </li>
         ))}
       </ul>
+      <a className="archive-link" href="/posts/">→ Archiv</a>
     </section>
   )
 }

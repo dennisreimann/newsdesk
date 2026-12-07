@@ -21,8 +21,6 @@ export interface MarketHistoryEntry {
   quotes: Array<{ symbol: string; label: string; value: number; unit?: string; changePct?: number }>
 }
 
-const MAX_HISTORY = 2000
-
 export async function readMarketHistory(contentDir: string): Promise<MarketHistoryEntry[]> {
   try {
     return JSON.parse(await readFile(`${contentDir}/wire/market-history.json`, 'utf8')) as MarketHistoryEntry[]
@@ -43,12 +41,9 @@ export async function updateMarketHistory(d: Digest, contentDir: string): Promis
   }
   const merged = [...hist.filter(h => !(h.dateISO.slice(0, 10) === d.dateISO.slice(0, 10) && h.slot === d.slot)), entry]
     .sort((a, b) => new Date(a.dateISO).getTime() - new Date(b.dateISO).getTime())
-    .slice(-MAX_HISTORY)
   await mkdir(`${contentDir}/wire`, { recursive: true })
   await writeFile(`${contentDir}/wire/market-history.json`, JSON.stringify(merged, null, 2), 'utf8')
 }
-
-const MAX_INDEX = 500
 
 interface PublishOptions {
   contentDir: string
@@ -131,7 +126,6 @@ export async function publish(d: Digest, opts: PublishOptions): Promise<Publishe
   }
   const index = [...(await readIndexRaw(opts.contentDir)).filter(e => e.slug !== slug), entry]
     .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
-    .slice(0, MAX_INDEX)
   await writeFile(`${wireDir}/index.json`, JSON.stringify(index, null, 2), 'utf8')
 
   return { slug, jsonPath, mdPath }

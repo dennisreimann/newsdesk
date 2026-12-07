@@ -109,3 +109,11 @@ body {
 .wire-badge[data-theme='ai'] { color: #8ab4ff; border-color: #8ab4ff; }
 .wire-badge[data-theme='security'] { color: #f85149; border-color: #f85149; }
 .wire-badge[data-theme='macro'] { color: #3fb950; border-color: #3fb950; }
+
+.archive-link { display: block; padding: .6rem 0; color: var(--muted); }
+.archive-link:hover { color: var(--accent); }
+
+.archive-week h2 { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; margin: 1.2rem 0 .3rem; border-bottom: 1px solid var(--border); padding-bottom: .3rem; }
+.archive-nav { display: flex; justify-content: space-between; margin-top: 1.5rem; }
+.archive-nav a { color: var(--accent); }
+.archive-entry .wire-date { color: var(--muted); font-size: .8rem; white-space: nowrap; }

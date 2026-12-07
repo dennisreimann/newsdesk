@@ -1,7 +1,7 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createElement } from 'react'
-import { PostView, WireList, formatDetailHeadline } from '../site/src/App.tsx'
+import { PostView, formatDetailHeadline } from '../site/src/App.tsx'
 
 const MONTHS_DE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 
@@ -90,41 +90,87 @@ export async function generateStatic({ contentDir, distDir }) {
     written.push(`posts/${slug}/index.html`)
   }
 
-  // Archivliste nach Monaten gruppiert
+  // Archiv: Monatsübersicht + je Monat eine Seite, Einträge nach Wochen gruppiert
   const byMonth = new Map()
   for (const e of index) {
     const d = new Date(e.publishedAt)
-    const key = `${d.getUTCMonth()}-${d.getUTCFullYear()}`
-    if (!byMonth.has(key)) byMonth.set(key, { label: `${MONTHS_DE[d.getUTCMonth()]} ${d.getUTCFullYear()}`, entries: [] })
+    const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`
+    if (!byMonth.has(key)) byMonth.set(key, { key, label: `${MONTHS_DE[d.getUTCMonth()]} ${d.getUTCFullYear()}`, entries: [] })
     byMonth.get(key).entries.push(e)
   }
-  const archiveEntries = [...byMonth.values()].map(group => ({ label: group.label, entries: group.entries }))
+  const months = [...byMonth.values()]
+  months.sort((a, b) => (a.key < b.key ? 1 : -1))
 
-  const archiveBody = renderToStaticMarkup(
-    createElement(
-      'div',
-      { className: 'archive' },
-      createElement('h1', null, 'Archiv'),
-      archiveEntries.map(group =>
-        createElement('section', { key: group.label, className: 'archive-month' },
-          createElement('h2', null, group.label),
-          group.entries.map(e =>
+  const weekHeadline = (publishedAt) => {
+    const d = new Date(publishedAt)
+    const day = (d.getUTCDay() + 6) % 7 // Montag = 0
+    const monday = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - day))
+    const sunday = new Date(monday.getTime() + 6 * 86400_000)
+    const fmt = (x) => `${String(x.getUTCDate()).padStart(2, '0')}.${String(x.getUTCMonth() + 1).padStart(2, '0')}.`
+    return `Woche vom ${fmt(monday)} bis ${fmt(sunday)}.`
+  }
+
+  const weekGroups = (entries) => {
+    const byWeek = new Map()
+    for (const e of entries) {
+      const h = weekHeadline(e.publishedAt)
+      if (!byWeek.has(h)) byWeek.set(h, [])
+      byWeek.get(h).push(e)
+    }
+    return [...byWeek.entries()].map(([headline, entries]) => ({ headline, entries }))
+  }
+
+  const monthBody = (group, prev, next) => renderToStaticMarkup(
+    createElement('div', { className: 'archive' },
+      createElement('h1', null, `Archiv — ${group.label}`),
+      weekGroups(group.entries).map(wk =>
+        createElement('section', { key: wk.headline, className: 'archive-week' },
+          createElement('h2', null, wk.headline),
+          wk.entries.map(e =>
             createElement('div', { key: e.slug, className: 'archive-entry' },
               createElement('a', { href: `/posts/${e.slug}/` }, e.title),
               createElement('span', { className: 'wire-date' },
                 new Date(e.publishedAt).toLocaleString('de-DE', { timeZone: 'Europe/Berlin', dateStyle: 'medium', timeStyle: 'short' })
-              ),
-              createElement('span', { className: 'wire-type' }, e.type)
+              )
             )
           )
         )
       ),
-      createElement(WireList, { index })
+      createElement('nav', { className: 'archive-nav' },
+        prev ? createElement('a', { href: `/posts/${prev.key}/` }, `← ${prev.label}`) : null,
+        next ? createElement('a', { href: `/posts/${next.key}/` }, `${next.label} →`) : null
+      )
+    )
+  )
+
+  for (let i = 0; i < months.length; i++) {
+    const group = months[i]
+    const prev = months[i + 1]
+    const next = months[i - 1]
+    const body = monthBody(group, prev, next)
+    await mkdir(`${distDir}/posts/${group.key}`, { recursive: true })
+    await writeFile(
+      `${distDir}/posts/${group.key}/index.html`,
+      htmlShell({ title: `Archiv ${group.label} — NewsDesk`, body, cssHref })
+    )
+    written.push(`posts/${group.key}/index.html`)
+  }
+
+  // Übersicht: alle Monate (neueste zuerst)
+  const overviewBody = renderToStaticMarkup(
+    createElement('div', { className: 'archive' },
+      createElement('h1', null, 'Archiv'),
+      months.map(group =>
+        createElement('div', { key: group.key, className: 'archive-entry' },
+          createElement('a', { href: `/posts/${group.key}/` }, group.label),
+          createElement('span', { className: 'wire-date' }, `${group.entries.length} Ausgaben`)
+        )
+      )
     )
   )
   await writeFile(
     `${distDir}/posts/index.html`,
-    htmlShell({ title: 'Archiv — NewsDesk', body: archiveBody, cssHref })
+    htmlShell({ title: 'Archiv — NewsDesk', body: overviewBody, cssHref })
   )
   written.push('posts/index.html')
 

@@ -4,7 +4,7 @@ import { loadSources } from './sources.js'
 import { fetchFeeds } from './fetch.js'
 import { fetchReleases, loadGhRepos } from './gh-releases.js'
 import { filterThemedSources } from './themes.js'
-import { saveRaw, pruneRaw } from './raw-store.js'
+import { saveRaw } from './raw-store.js'
 import { clusterItems, rankClusters } from './cluster.js'
 import { fetchMarket } from './market.js'
 import { composeWire, type ComposeContext } from './compose-wire.js'
@@ -116,9 +116,7 @@ export async function runWire(deps: RunWireDeps): Promise<RunWireResult> {
   const allItems = filterThemedSources([...items, ...batchReleaseItem(releaseItems, deps.now)])
 
   await saveRaw(deps.dataDir, deps.now.toISOString(), allItems)
-
-  const cutoff = new Date(deps.now.getTime() - 14 * 24 * 60 * 60 * 1000)
-  await pruneRaw(deps.dataDir, cutoff.toISOString())
+  // Rohdaten bleiben unbegrenzt erhalten (auditierte Historie, kein Prune).
 
   const clusters = clusterItems(allItems, { now: deps.now })
   if (clusters.length === 0) throw new EmptyWireError()

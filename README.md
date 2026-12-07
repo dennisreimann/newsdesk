@@ -97,9 +97,13 @@ npx tsx pipeline/cli.ts run
 
 ## Wartung
 
-- **Raw-Retention:** `data/raw/` wird beim Lauf auf 14 Tage geprünt.
-- **Index:** `content/wire/index.json` umfasst max. 500 Einträge (neueste
-  zuerst).
+- **Aufbewahrung:** Alles bleibt unbegrenzt erhalten — `data/raw/` wird nicht
+  geprünt, der Wire-Index (`content/wire/index.json`) umfasst alle Ausgaben,
+  die Markt-Historie (`content/wire/market-history.json`) wächst unbeschränkt
+  (Chart-Basis).
+- **Startseite:** zeigt die Ausgaben der letzten 5 Tage, danach verlinkt sie
+  ins **Archiv** (`/posts/`): Monatsübersicht, je Monat eine eigene Seite mit
+  Wochen-Trennern und Vor-/Zurück-Navigation.
 - **Marktzeile:** Fallback-Ketten pro Quote (BTC: Hyperliquid → CoinGecko →
   Kraken; Gold: gold-api → Yahoo; Öl/US-10Y/S&P 500: FRED → Yahoo; DAX: nur
   Yahoo). Unterschreitet die Zeile BTC + 2 weitere Quotes, failt der Lauf

@@ -121,7 +121,7 @@ describe('publish', () => {
     }
   })
 
-  it('Index wird auf 500 Einträge getrimmt', { timeout: 30_000 }, async () => {
+  it('Index behält alle Einträge (unbegrenzte Aufbewahrung)', { timeout: 30_000 }, async () => {
     const dir = await tempDir()
     try {
       const slots = ['06', '10', '14', '18', '22']
@@ -133,7 +133,7 @@ describe('publish', () => {
         await publish(d, { contentDir: dir, now: new Date(Date.UTC(2026, 0, 1, 9, i, 0)) })
       }
       const index = await readIndex(dir)
-      expect(index.length).toBe(500)
+      expect(index.length).toBe(502) // kein Trim
     } finally {
       await rm(dir, { recursive: true, force: true })
     }
