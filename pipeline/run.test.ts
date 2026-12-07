@@ -132,4 +132,82 @@ describe('runWire', () => {
       await rm(root, { recursive: true, force: true })
     }
   })
+
+  it('(d) bereits veröffentlichter Slot → already-published, kein LLM-Aufruf', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    const contentDir = join(root, 'content')
+    await mkdir(join(contentDir, 'wire'), { recursive: true })
+    await writeFile(join(contentDir, 'wire', 'index.json'), JSON.stringify([
+      { slug: '2026-12-07-10', type: 'main', title: 'Frühere Ausgabe', publishedAt: '2026-12-07T10:00:00+01:00' }
+    ]))
+    const llmFn = vi.fn().mockResolvedValue(validDigestJson)
+    try {
+      const result = await runWire({
+        now: slot10,
+        dataDir: join(root, 'data'),
+        contentDir,
+        fetchImpl: happyFetch,
+        sourcesPath: 'sources.yaml',
+        callLlmFn: llmFn
+      })
+      expect(result).toEqual({ published: false, reason: 'already-published' })
+      expect(llmFn).not.toHaveBeenCalled()
+      const posts = await readdir(join(contentDir, 'posts')).catch(() => [])
+      expect(posts).toEqual([])
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
+  it('(e) force im veröffentlichten Slot → Republish (überschreibt)', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    const contentDir = join(root, 'content')
+    await mkdir(join(contentDir, 'wire'), { recursive: true })
+    await writeFile(join(contentDir, 'wire', 'index.json'), JSON.stringify([
+      { slug: '2026-12-07-10', type: 'main', title: 'Frühere Ausgabe', publishedAt: '2026-12-07T10:00:00+01:00' }
+    ]))
+    const llmFn = vi.fn().mockResolvedValue(validDigestJson)
+    try {
+      const result = await runWire({
+        now: slot10,
+        dataDir: join(root, 'data'),
+        contentDir,
+        fetchImpl: happyFetch,
+        sourcesPath: 'sources.yaml',
+        callLlmFn: llmFn,
+        force: true
+      })
+      expect(result.published).toBe(true)
+      expect(llmFn).toHaveBeenCalled()
+      const digest = JSON.parse(await readFile(join(contentDir, 'posts', '2026-12-07-10.json'), 'utf8'))
+      expect(digest.headline).toBe('EZB senkt Leitzins')
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
+  it('(f) force außerhalb des Slots → veröffentlicht zuletzt fälligen Slot (Recovery)', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    const contentDir = join(root, 'content')
+    const llmFn = vi.fn().mockResolvedValue(validDigestJson)
+    try {
+      // 20:00Z = 21:00 Berlin — Slot 18 (evening) war heute fällig
+      const result = await runWire({
+        now: new Date('2026-12-07T20:00:00Z'),
+        dataDir: join(root, 'data'),
+        contentDir,
+        fetchImpl: happyFetch,
+        sourcesPath: 'sources.yaml',
+        callLlmFn: llmFn,
+        force: true
+      })
+      expect(result.published).toBe(true)
+      expect(result.slot).toBe('18')
+      expect(result.digest?.type).toBe('evening')
+      const digest = JSON.parse(await readFile(join(contentDir, 'posts', '2026-12-07-18.json'), 'utf8'))
+      expect(digest.slot).toBe('18')
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
 })

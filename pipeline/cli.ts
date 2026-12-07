@@ -4,22 +4,26 @@ import { runWire } from './run.js'
 interface CliArgs {
   command: 'guard' | 'run'
   at?: string
+  force?: boolean
 }
 
 function parseArgs(argv: string[]): CliArgs {
   const [command, ...rest] = argv
   if (command !== 'guard' && command !== 'run') {
-    console.error('Usage: tsx pipeline/cli.ts <guard|run> [--at <ISO>]')
+    console.error('Usage: tsx pipeline/cli.ts <guard|run> [--at <ISO>] [--force]')
     process.exit(2)
   }
   let at: string | undefined
   const idx = rest.indexOf('--at')
   if (idx !== -1 && rest[idx + 1]) at = rest[idx + 1]
-  return { command, at }
+  const force = rest.includes('--force')
+    || process.env.NEWSDESK_FORCE === '1'
+    || process.env.NEWSDESK_FORCE === 'true'
+  return { command, at, force }
 }
 
 async function main(): Promise<number> {
-  const { command, at } = parseArgs(process.argv.slice(2))
+  const { command, at, force } = parseArgs(process.argv.slice(2))
   const now = at ? new Date(at) : new Date()
   if (Number.isNaN(now.getTime())) {
     console.error(`Ungültiges --at Datum: ${at}`)
@@ -39,7 +43,8 @@ async function main(): Promise<number> {
       dataDir: 'data',
       contentDir: 'content',
       ghReposPath: 'gh-repos.yaml',
-      env: process.env as Record<string, string | undefined>
+      env: process.env as Record<string, string | undefined>,
+      force
     })
     if (!result.published) {
       // Kein Slot fällig — kein Fehler: Der stündliche Cron würde sonst

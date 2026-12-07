@@ -1,24 +1,24 @@
 name: Wire
 
 # Takt: 4-Stunden-Turnus, 06/10/14/18/22 Ortszeit Berlin. GitHub-Crons sind
-# UTC und kennen kein DST — daher beide Varianten parallel (05/09/13/17/21 UTC
-# = CET-Winter, 04/08/12/16/20 UTC = CEST-Sommer). pipeline/schedule.ts
-# veröffentlicht nur zur passenden Variante; die jeweils andere endet als
-# No-op mit {"published":false,"reason":"outside-slot"} und exit 0.
+# UTC und kennen kein DST — deshalb tickt der Cron taktunabhängig alle 30
+# Minuten auf Minute 13/43 (abseits der Lastspitzen :00/:30, die GitHub unter
+# Load verzögert oder komplett verwirft). pipeline/schedule.ts entscheidet per
+# Europe/Berlin über den Slot; der zweite Tick pro Slot-Stunde ist die
+# Absicherung gegen gedroppte Crons: bereits veröffentlichte Slots werden
+# idempotent übersprungen (runWire → reason 'already-published').
 on:
   schedule:
-    - cron: '0 5,9,13,17,21 * * *'
-    - cron: '0 4,8,12,16,20 * * *'
+    - cron: '13,43 * * * *'
   workflow_dispatch:
     inputs:
       force:
-        description: 'Slot-Guard umgehen (Testlauf außerhalb der Slots)'
+        description: 'Slot-Guard umgehen: zuletzt fälligen Slot nachholen bzw. erneut veröffentlichen'
         default: false
         type: boolean
 
 permissions:
   contents: write
-  pages: write
   id-token: write
 
 concurrency:
@@ -31,13 +31,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-          cache: npm
-
-      # Früher Guard vor npm ci: No-op-Slots (falsche DST-Variante) brechen
-      # nach ~5 s ab statt nach ~30 s Install. Spiegel von pipeline/schedule.ts.
+      # Früher Guard vor setup-node/npm ci (Node ist auf dem Runner
+      # vorinstalliert): No-op-Ticks brechen nach ~5 s ab. Spiegel von
+      # pipeline/schedule.ts.
       - name: Guard
         id: guard
         if: ${{ github.event_name != 'workflow_dispatch' || !inputs.force }}
@@ -54,6 +50,12 @@ jobs:
           ')
           echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
           echo "$DECISION"
+
+      - uses: actions/setup-node@v7
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        with:
+          node-version: 22
+          cache: npm
 
       - name: Install
         if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
@@ -80,8 +82,12 @@ jobs:
         env:
           NEWSDESK_LLM_BASE_URL: ${{ vars.NEWSDESK_LLM_BASE_URL }}
           NEWSDESK_LLM_MODEL: ${{ vars.NEWSDESK_LLM_MODEL }}
+          NEWSDESK_FORCE: ${{ inputs.force && '1' || '0' }}
         run: npx tsx pipeline/cli.ts run
 
+      # Kein Pages-Build/Deploy mehr in diesem Workflow: der folgende
+      # Content-Push triggert pages.yml (on: push main), die die Seite baut
+      # und deployt — genau ein Deploy pro Änderung statt zweier.
       - name: Commit data + content
         if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         run: |
@@ -94,21 +100,3 @@ jobs:
             git commit -m "wire: ${NEWSDESK_SLOT:-manual} ${GITHUB_RUN_ID}"
             git push
           fi
-
-      - name: Configure Pages
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
-        uses: actions/configure-pages@v6
-
-      - name: Build site
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
-        run: npm run build
-
-      - name: Upload Pages artifact
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: site/dist
-
-      - name: Deploy Pages
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
-        uses: actions/deploy-pages@v5

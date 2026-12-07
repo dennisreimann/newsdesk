@@ -7,10 +7,10 @@ import { filterThemedSources } from './themes.js'
 import { saveRaw } from './raw-store.js'
 import { clusterItems, rankClusters } from './cluster.js'
 import { fetchMarket } from './market.js'
-import { composeWire, type ComposeContext } from './compose-wire.js'
+import { composeWire, berlinISO, type ComposeContext } from './compose-wire.js'
 import { validateDigest } from './validate.js'
-import { publish, publishLatest, readMarketHistory } from './publish.js'
-import { shouldPublish } from './schedule.js'
+import { publish, publishLatest, readIndex, readMarketHistory } from './publish.js'
+import { shouldPublish, lastDueSlot } from './schedule.js'
 
 export class EmptyWireError extends Error {
   constructor() {
@@ -31,11 +31,14 @@ export interface RunWireDeps {
   ghReposPath?: string
   /** Ablage für gh-announced.json (Default: dataDir). */
   stateDir?: string
+  /** Force-Lauf: zuletzt fälligen Slot nachholen (Recovery) bzw. bereits
+   *  veröffentlichten Slot erneut publishen (überschreibt, deterministischer Slug). */
+  force?: boolean
 }
 
 export interface RunWireResult {
   published: boolean
-  reason?: 'outside-slot'
+  reason?: 'outside-slot' | 'already-published'
   digest?: Digest
   slot?: string
 }
@@ -102,9 +105,26 @@ function markReleasesAnnounced(deps: RunWireDeps, releaseItems: RawItem[]): void
 }
 
 export async function runWire(deps: RunWireDeps): Promise<RunWireResult> {
-  const guard = shouldPublish(deps.now)
+  let guard = shouldPublish(deps.now)
+  if (!guard.publish && deps.force) {
+    // Force-Lauf: zuletzt fälligen Slot nachholen — verpasste Slots (z. B.
+    // gedroppte Crons) lassen sich so per workflow_dispatch nachziehen.
+    const past = lastDueSlot(deps.now)
+    if (past) guard = { publish: true, type: past.type, slot: past.slot }
+  }
   if (!guard.publish) {
     return { published: false, reason: 'outside-slot' }
+  }
+
+  // Idempotenz: Der Schedule tickt mehrfach pro Slot-Stunde (Absicherung
+  // gegen gedroppte Crons). Ein bereits veröffentlichter Slot wird
+  // übersprungen — kein zweiter Fetch/LLM-Lauf, kein Überschreiben des Digests.
+  if (!deps.force) {
+    const day = berlinISO(deps.now).slice(0, 10)
+    const slug = `${day}-${guard.slot}`
+    if ((await readIndex(deps.contentDir)).some(e => e.slug === slug)) {
+      return { published: false, reason: 'already-published' }
+    }
   }
 
   const sources = loadSources(deps.sourcesPath ?? 'sources.yaml')

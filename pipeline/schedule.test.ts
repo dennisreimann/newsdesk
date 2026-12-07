@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { shouldPublish } from './schedule.js'
+import { shouldPublish, lastDueSlot } from './schedule.js'
 
 describe('shouldPublish (DST-stabil)', () => {
   it('2026-06-01T04:00Z = CEST 06:00 → morning', () => {
@@ -32,5 +32,27 @@ describe('shouldPublish (DST-stabil)', () => {
   it('Sonntag Sommer 06:00 CEST → weekly', () => {
     // 2026-06-07 ist ein Sonntag
     expect(shouldPublish(new Date('2026-06-07T04:00:00Z')).type).toBe('weekly')
+  })
+})
+
+describe('lastDueSlot (Force-Lauf / nachgeholter Slot)', () => {
+  it('10:30 Berlin → Slot 10 main', () => {
+    expect(lastDueSlot(new Date('2026-12-07T09:30:00Z'))).toEqual({ type: 'main', slot: '10' })
+  })
+
+  it('21:00 Berlin (20:00Z) → Slot 18 evening', () => {
+    expect(lastDueSlot(new Date('2026-12-07T20:00:00Z'))).toEqual({ type: 'evening', slot: '18' })
+  })
+
+  it('23:59 Berlin → Slot 22 main', () => {
+    expect(lastDueSlot(new Date('2026-12-07T22:59:00Z'))).toEqual({ type: 'main', slot: '22' })
+  })
+
+  it('05:59 Berlin → null (vor dem ersten Slot des Tages)', () => {
+    expect(lastDueSlot(new Date('2026-12-07T04:59:00Z'))).toBeNull()
+  })
+
+  it('Sonntag 07:00 Berlin → weekly 06', () => {
+    expect(lastDueSlot(new Date('2026-12-13T06:00:00Z'))).toEqual({ type: 'weekly', slot: '06' })
   })
 })

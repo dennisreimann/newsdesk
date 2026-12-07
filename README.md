@@ -44,13 +44,20 @@ ersetzt), `evening` (18:00), `weekly` (Sonntag 06:00, Wochenrückblick).
    (Default: `glm-5.3-flash`).
 3. GitHub Pages: Source „GitHub Actions“ wählen und Custom Domain
    `newsdesk.dennisreimann.de` aktivieren (CNAME-Datei liegt im Repo).
-4. Workflow läuft stündlich (`cron '0 * * * *'`) und veröffentlicht nur zu den
-   Ortszeit-Slots 6/10/14/18/22 Uhr (CEST/CET-stabil). Manuelle Läufe über
-   `workflow_dispatch` (Actions-Tab → „Wire“ → Run workflow).
+4. Workflow tickt alle 30 Minuten (`cron '13,43 * * * *'`) und veröffentlicht
+   nur zu den Ortszeit-Slots 6/10/14/18/22 Uhr (CEST/CET-stabil). Die Minuten
+   13/43 liegen abseits der Lastspitzen :00/:30, unter denen GitHub Crons
+   verzögert oder komplett verwirft; der zweite Tick pro Slot-Stunde sichert
+   gedroppte Crons ab (bereits veröffentlichte Slots werden idempotent
+   übersprungen). Manuelle Läufe über `workflow_dispatch` (Actions-Tab →
+   „Wire“ → Run workflow) — mit **Force**-Option wird der zuletzt fällige
+   Slot nachgeholt bzw. erneut veröffentlicht (Recovery, wenn ein Slot
+   komplett gedroppt wurde).
 5. **Pushes lösen keinen News-Cycle aus:** Der `Pages`-Workflow baut und
-   deployt bei jedem Push auf `main` die Seite neu (kein Wire-Lauf); der
-   `Wire`-Workflow startet nur per Cron/`workflow_dispatch`. So werden
-   redaktionelle Änderungen sofort sichtbar, ohne den Takt zu stören.
+   deployt bei jedem Push auf `main` die Seite neu — auch den Content-Push
+   des Wire-Laufs (genau ein Deploy pro Änderung); der `Wire`-Workflow
+   startet nur per Cron/`workflow_dispatch`. So werden redaktionelle
+   Änderungen sofort sichtbar, ohne den Takt zu stören.
 
 ### Alarmierung
 
@@ -71,6 +78,13 @@ Ein deterministischer Trockenlauf des Guards:
 ```bash
 npx tsx pipeline/cli.ts guard --at 2026-12-07T21:00:00Z   # exit 0 (Slot 22)
 npx tsx pipeline/cli.ts guard --at 2026-12-07T20:00:00Z   # exit 1 (kein Slot)
+```
+
+Einen verpassten Slot nachholen bzw. erneut veröffentlichen — echter Lauf
+mit Fetch und LLM, überschreibt die bestehende Ausgabe des Slots:
+
+```bash
+npx tsx pipeline/cli.ts run --force
 ```
 
 Vollständiger Wire-Lauf (erfordert `OPENCODE_API_KEY` in der Umgebung):
