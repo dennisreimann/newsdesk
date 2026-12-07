@@ -1,0 +1,31 @@
+{
+  "name": "newsdesk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite preview",
+    "test": "vitest run",
+    "build": "node scripts/copy-content.mjs && vite build && tsx scripts/generate-static.mjs && node scripts/build-feeds.mjs"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "feed": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rss-parser": "^3.13.0",
+    "tsx": "^4.23.15",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

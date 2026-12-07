@@ -1,0 +1,136 @@
+{
+  "type": "evening",
+  "slot": "18",
+  "dateISO": "2026-12-07T18:00:00+01:00",
+  "headline": "KI-Sicherheit im Fokus: NSA, Exchange-Lücke und Metas Muse",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47723,
+      "unit": "$",
+      "changePct": 2.9712664889130087,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0864959419376568,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3754.280029,
+      "unit": "$",
+      "source": "gold-api",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 86.72,
+      "unit": "$",
+      "changePct": 4.772260480850553,
+      "source": "fred",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.08,
+      "unit": "%",
+      "changePct": 0.1972386587771161,
+      "source": "fred",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7405.98,
+      "unit": "$",
+      "changePct": 0.06377292515057362,
+      "source": "fred",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2408609553,
+      "unit": "%",
+      "changePct": -1.2993116398768345,
+      "source": "ecb",
+      "fetchedAt": "2026-12-07T18:29:38.406Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25799.36,
+      "unit": "€",
+      "changePct": -0.4541026081286207,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-07T17:00:00.000Z"
+    }
+  ],
+  "items": [
+    {
+      "title": "Tagesrückblick: NSA will KI-Kryptografieforschung einschränken",
+      "summary": "Die NSA plant, KI-gestützte Kryptografieforschung einzuschränken. Hintergrund ist die Sorge, dass KI-Modelle gängige Verschlüsselungsverfahren schneller knacken könnten als erwartet. Auch Geheimdienste sind dadurch aufgeschreckt.\n\nQuellen: https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html",
+      "sources": [
+        "https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html"
+      ]
+    },
+    {
+      "title": "Tagesrückblick: Microsoft warnt vor aktiv ausgenutzter Exchange-Lücke",
+      "summary": "Microsoft warnt vor einer kritischen Sicherheitslücke in Exchange, die aktiv ausgenutzt wird. Angreifer können E-Mails aus fremden Postfächern abgreifen oder verschicken. Exchange 2016 und 2019 bleiben dauerhaft angreifbar.\n\nQuellen: https://www.golem.de/news/microsoft-warnt-kritische-exchange-luecke-wird-aktiv-ausgenutzt-2612-216076.html",
+      "sources": [
+        "https://www.golem.de/news/microsoft-warnt-kritische-exchange-luecke-wird-aktiv-ausgenutzt-2612-216076.html"
+      ]
+    },
+    {
+      "title": "Tagesrückblick: Metas KI-Assistent Muse in Deutschland gestartet",
+      "summary": "Metas KI-Assistent Muse ist in Deutschland gestartet. Er kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden.\n\nQuellen: https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html",
+      "sources": [
+        "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html"
+      ]
+    },
+    {
+      "title": "Cyberangriffe auf US-Behörden: KI-Tool führt nach China",
+      "summary": "Bei den Cyberangriffen auf US-Behörden wurde ein agentisches Pentesting-Werkzeug eingesetzt. Der Einsatz deutet eine Verbindung der Hacker nach China an.\n\nQuellen: https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html",
+      "sources": [
+        "https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html"
+      ]
+    },
+    {
+      "title": "Datenschutz: Hisense-Fernseher senden alle 2,7 Sekunden Daten nach Israel",
+      "summary": "Hisense-Fernseher senden alle 2,7 Sekunden Daten an Werbepartner in Israel. Dabei werden Audiodaten aufgenommen und verpackt, sodass Hisense weiß, was gerade auf dem TV angezeigt wird.\n\nQuellen: https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html",
+      "sources": [
+        "https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html"
+      ]
+    },
+    {
+      "title": "Trump-Regierung will Triumphbogen mit Tiktok-Geld bezahlen",
+      "summary": "Die US-Regierung erwägt, 300 Millionen Dollar aus einem Vergleich mit Tiktok für Trumps Triumphbogen und andere Bauprojekte in Washington zu nutzen.\n\nQuellen: https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html",
+      "sources": [
+        "https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html"
+      ]
+    },
+    {
+      "title": "Strive kauft 758 BTC und wird zweitgrößter börsennotierter Bitcoin-Halter",
+      "summary": "Strive kaufte letzte Woche 758 Bitcoin für rund 34,6 Millionen Dollar und erhöht seinen Bestand auf 44.210 BTC. Damit überholt das Unternehmen Twenty One Capital (44.035 BTC) und Metaplanet (44.000 BTC); nur Strategy hält mit 853.000 BTC mehr. Der Kauf erfolgte nach dem Fall des Bitcoin-Preises unter 50.000 Dollar.\n\nQuellen: https://bitbo.io/news/strive-buys-758-bitcoin/",
+      "sources": [
+        "https://bitbo.io/news/strive-buys-758-bitcoin/"
+      ]
+    },
+    {
+      "title": "Paradox räumt KI-gestütztes Schreiben in Crusader Kings 3 ein",
+      "summary": "Paradox hat zugegeben, KI-gestützte Texte in Crusader Kings 3 eingesetzt zu haben, nachdem Fans Verdacht geschöpft hatten. Der Fall zeigt, wie unzureichend Steams Offenlegungsregeln für KI-Nutzung sein können.\n\nQuellen: https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "sources": [
+        "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+      ]
+    }
+  ],
+  "blockHeight": 979179
+}

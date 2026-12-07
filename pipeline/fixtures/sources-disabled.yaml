@@ -1,0 +1,1 @@
+- { name: off,   feed: "https://example.com/feed3", categories: [ai], enabled: false }

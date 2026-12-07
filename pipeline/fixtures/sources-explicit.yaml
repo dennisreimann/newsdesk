@@ -1,0 +1,1 @@
+- { name: explicit, feed: "https://example.com/rss", categories: [macro], weight: 1 }

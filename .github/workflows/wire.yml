@@ -1,0 +1,114 @@
+name: Wire
+
+# Takt: 4-Stunden-Turnus, 06/10/14/18/22 Ortszeit Berlin. GitHub-Crons sind
+# UTC und kennen kein DST — daher beide Varianten parallel (05/09/13/17/21 UTC
+# = CET-Winter, 04/08/12/16/20 UTC = CEST-Sommer). pipeline/schedule.ts
+# veröffentlicht nur zur passenden Variante; die jeweils andere endet als
+# No-op mit {"published":false,"reason":"outside-slot"} und exit 0.
+on:
+  schedule:
+    - cron: '0 5,9,13,17,21 * * *'
+    - cron: '0 4,8,12,16,20 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Slot-Guard umgehen (Testlauf außerhalb der Slots)'
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wire
+  cancel-in-progress: false
+
+jobs:
+  wire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      # Früher Guard vor npm ci: No-op-Slots (falsche DST-Variante) brechen
+      # nach ~5 s ab statt nach ~30 s Install. Spiegel von pipeline/schedule.ts.
+      - name: Guard
+        id: guard
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.force }}
+        run: |
+          DECISION=$(node -e '
+            const p = new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Berlin",weekday:"short",hour:"2-digit",hour12:false}).formatToParts(new Date());
+            const g = t => p.find(x=>x.type===t)?.value ?? "";
+            const h = Number(g("hour")==="24"?"00":g("hour"));
+            const wd = g("weekday");
+            if (h===6) console.log(JSON.stringify({publish:true,type:wd==="Sun"?"weekly":"morning",slot:"06"}));
+            else if (h===10||h===14||h===22) console.log(JSON.stringify({publish:true,type:"main",slot:String(h).padStart(2,"0")}));
+            else if (h===18) console.log(JSON.stringify({publish:true,type:"evening",slot:"18"}));
+            else console.log(JSON.stringify({publish:false,type:"main",slot:""}));
+          ')
+          echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
+          echo "$DECISION"
+
+      - name: Install
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        run: npm ci
+      - name: Sign in to OpenCode
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        env:
+          AUDIENCE: https://opencode.ai/console
+        run: |
+          oidc=$(curl -sSf --oauth2-bearer "$ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=$AUDIENCE" | jq -r .value)
+          token=$(curl -sSf https://opencode.ai/console/auth/oauth/token \
+            -d grant_type=urn:ietf:params:oauth:grant-type:token-exchange \
+            -d subject_token_type=urn:ietf:params:oauth:token-type:jwt \
+            -d client_id=${{ secrets.OPENCODE_CLIENT_ID }} \
+            -d subject_token="$oidc" | jq -r .access_token)
+          echo "::add-mask::$token"
+          echo "OPENCODE_API_KEY=$token" >> "$GITHUB_ENV"
+
+      - name: Run wire
+        id: wire
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        # OPENCODE_API_KEY kommt aus dem OIDC-Token-Step ($GITHUB_ENV)
+        env:
+          NEWSDESK_LLM_BASE_URL: ${{ vars.NEWSDESK_LLM_BASE_URL }}
+          NEWSDESK_LLM_MODEL: ${{ vars.NEWSDESK_LLM_MODEL }}
+        run: npx tsx pipeline/cli.ts run
+
+      - name: Commit data + content
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data content
+          if git diff --cached --quiet; then
+            echo "Kein Diff — kein Commit"
+          else
+            git commit -m "wire: ${NEWSDESK_SLOT:-manual} ${GITHUB_RUN_ID}"
+            git push
+          fi
+
+      - name: Configure Pages
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/configure-pages@v6
+
+      - name: Build site
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        run: npm run build
+
+      - name: Upload Pages artifact
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+      - name: Deploy Pages
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/deploy-pages@v5

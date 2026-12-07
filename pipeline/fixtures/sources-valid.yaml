@@ -1,0 +1,3 @@
+- { name: on,    feed: "https://example.com/rss", categories: [macro] }
+- { name: keep,  feed: "https://example.com/feed2", categories: [bitcoin] }
+- { name: off,   feed: "https://example.com/feed3", categories: [ai], enabled: false }

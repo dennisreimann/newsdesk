@@ -1,0 +1,135 @@
+import { describe, expect, it, vi } from 'vitest'
+import { mkdtemp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { runWire, EmptyWireError } from './run.js'
+
+const rssXml = `<rss version="2.0"><channel>
+<item><guid>art-1</guid><title>EZB senkt Leitzins um 25 Basispunkte</title><link>https://wsj.com/a</link><description>Die EZB senkt den Leitzins.</description><pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate></item>
+<item><guid>art-2</guid><title>EZB senkt Leitzins um 25 Basispunkte</title><link>https://cnbc.com/b</link><description>Die EZB senkt den Leitzins.</description><pubDate>Mon, 07 Dec 2026 08:30:00 GMT</pubDate></item>
+</channel></rss>`
+
+const validDigestJson = JSON.stringify({
+  headline: 'EZB senkt Leitzins',
+  items: [{ title: 'EZB senkt Leitzins', summary: 'Die Bank senkt den Satz und wurde mehrfach bestätigt.\n\nQuellen: https://wsj.com/a', sources: ['https://wsj.com/a'] }]
+})
+
+const market = [
+  { symbol: 'BTC', label: 'Bitcoin', value: 120000, source: 'hyperliquid', fetchedAt: '2026-12-07T10:00:00Z' },
+  { symbol: 'GOLD', label: 'Gold', value: 2700, source: 'gold-api', fetchedAt: '2026-12-07T10:00:00Z' },
+  { symbol: 'EURUSD', label: 'EUR/USD', value: 1.1, source: 'frankfurter', fetchedAt: '2026-12-07T10:00:00Z' }
+]
+
+const happyFetch: typeof fetch = (async (input: any) => {
+  const url = typeof input === 'string' ? input : input.url
+  if (url.includes('hyperliquid')) return new Response(JSON.stringify({ allMids: { BTC: '120000' } }), { headers: { 'content-type': 'application/json' } })
+  if (url.includes('frankfurter')) return new Response(JSON.stringify({ rates: { EUR: 0.9 } }), { headers: { 'content-type': 'application/json' } })
+  if (url.includes('gold-api')) return new Response(JSON.stringify({ price: 2700 }), { headers: { 'content-type': 'application/json' } })
+  if (url.includes('fredgraph')) return new Response('observation_date,X\n2026-12-05,1\n2026-12-07,2')
+  if (url.includes('data-api.ecb.europa.eu')) return new Response('KEY,TIME_PERIOD,OBS_VALUE\nPY_10Y,2026-12-03,3.28\nPY_10Y,2026-12-04,3.24')
+  if (url.includes('mempool')) return new Response('875000')
+  if (url.includes('api.github.com')) return new Response(JSON.stringify([{ tag_name: 'v29.0', name: 'Bitcoin Core 29.0', html_url: 'https://github.com/bitcoin/bitcoin/releases/tag/v29.0', published_at: '2026-12-06T10:00:00Z', body: 'Neue Version' }]), { headers: { 'content-type': 'application/json' } })
+  if (url.includes('yahoo')) return new Response('blocked', { status: 429 })
+  // Catch-all: Quellen-Feeds (sources.yaml) → RSS-Fixture
+  return new Response(rssXml, { headers: { 'content-type': 'application/xml' } })
+}) as unknown as typeof fetch
+
+const slot10 = new Date('2026-12-07T09:00:00Z') // 10:00 CET
+
+describe('runWire', () => {
+  it('(a) außerhalb Slots → outside-slot, keine Dateien', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const result = await runWire({
+        now: new Date('2026-12-07T20:00:00Z'),
+        dataDir: join(root, 'data'),
+        contentDir: join(root, 'content'),
+        fetchImpl: happyFetch,
+        sourcesPath: 'sources.yaml'
+      })
+      expect(result).toEqual({ published: false, reason: 'outside-slot' })
+      const contentFiles = await readdir(join(root, 'content')).catch(() => [])
+      expect(contentFiles).toEqual([])
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
+  it('(b) 0 Items → EmptyWireError, kein Publish', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const emptyFetch: typeof fetch = async () => {
+        throw new Error('netz weg')
+      }
+      await expect(runWire({
+        now: slot10,
+        dataDir: join(root, 'data'),
+        contentDir: join(root, 'content'),
+        fetchImpl: emptyFetch,
+        sourcesPath: 'sources.yaml'
+      })).rejects.toThrow(EmptyWireError)
+      const contentFiles = await readdir(join(root, 'content')).catch(() => [])
+      expect(contentFiles).toEqual([])
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
+  it('(c) Happy Path → published, Dateien geschrieben', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    const llmFn = vi.fn().mockResolvedValue(validDigestJson)
+    // Historie der Vorwoche → EUR/USD bekommt Wertentwicklung (Quelle liefert kein changePct)
+    const contentDir = join(root, 'content')
+    await mkdir(contentDir, { recursive: true })
+    await mkdir(join(contentDir, 'wire'), { recursive: true })
+    await writeFile(join(contentDir, 'wire', 'market-history.json'), JSON.stringify([
+      { dateISO: '2026-12-04T10:00:00+01:00', slot: '10', quotes: [{ symbol: 'EURUSD', label: 'EUR/USD', value: 1.08 }] }
+    ]))
+    try {
+      const result = await runWire({
+        now: slot10,
+        dataDir: join(root, 'data'),
+        contentDir: join(root, 'content'),
+        fetchImpl: happyFetch,
+        sourcesPath: 'sources.yaml',
+        callLlmFn: llmFn,
+        env: { NEWSDESK_LLM_BASE_URL: 'https://example.com/llm', OPENCODE_API_KEY: 'k', NEWSDESK_LLM_MODEL: 'glm-5.3-flash' },
+        ghReposPath: 'pipeline/fixtures/gh-repos.yaml',
+        stateDir: join(root, 'data')
+      })
+      expect(result.published).toBe(true)
+      const llmEnv = llmFn.mock.calls[0][1] as any
+      expect(llmEnv.baseUrl).toBe('https://example.com/llm')
+      expect(llmEnv.apiKey).toBe('k')
+      expect(llmEnv.model).toBe('glm-5.3-flash')
+      const postsDir = join(root, 'content', 'posts')
+      const posts = await readdir(postsDir)
+      expect(posts.some(f => f.endsWith('.json'))).toBe(true)
+      await readFile(join(root, 'content', 'wire', 'index.json'), 'utf8')
+      await readFile(join(root, 'content', 'wire', 'latest.json'), 'utf8')
+      const raw = JSON.parse(await readFile(join(root, 'data', '2026-12-07.json'), 'utf8'))
+      expect(raw.length).toBeGreaterThan(0)
+      // Releases als eine Batch-Meldung (eine Meldung, alle Updates im Summary)
+      const batch = raw.find((i: any) => i.source === 'github')
+      expect(batch).toBeTruthy()
+      expect(batch.id).toBe('code-updates-2026-12-07-10')
+      expect(batch.title).toMatch(/Code-Updates/)
+      expect(batch.summary).toContain('bitcoin/bitcoin — Release v29.0')
+      expect(batch.summary).toContain('lightningnetwork/lnd — Release v29.0')
+      expect(batch.url).toBe('https://github.com/bitcoin/bitcoin/releases/tag/v29.0')
+      // Releases werden als angekündigt markiert (Dedupe über Läufe)
+      const announced = JSON.parse(await readFile(join(root, 'data', 'gh-announced.json'), 'utf8'))
+      expect(announced).toContain('bitcoin/bitcoin-v29.0')
+      // Digest enthält Marktzeile unverändert
+      const digest = JSON.parse(await readFile(join(postsDir, posts.find(f => f.endsWith('.json'))!), 'utf8'))
+      expect(digest.marketRow.length).toBe(4)
+      expect(digest.marketRow.find((q: any) => q.symbol === 'DE10Y')?.value).toBeCloseTo(3.24)
+      expect(digest.marketRow.find((q: any) => q.symbol === 'BTC').value).toBe(120000)
+      const eurusd = digest.marketRow.find((q: any) => q.symbol === 'EURUSD')
+      expect(eurusd.value).toBeCloseTo(1 / 0.9)
+      expect(eurusd.changePct).toBeCloseTo((1 / 0.9 - 1.08) / 1.08 * 100)
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+})

@@ -1,0 +1,107 @@
+# NewsDesk
+
+Vollautomatische, deutschsprachige Nachrichten-Wire mit Bitcoin-, Makro- und
+KI-Schwerpunkt: **newsdesk.dennisreimann.de**
+
+NewsDesk imitiert den Telegramm-Stil einer klassischen Wire-Ausgabe: Die
+Pipeline holt stündlich Quellen-Feeds und Marktdaten, clustert und gewichtet
+Meldungen, lässt die OpenCode-Inferenz die deutschen Digests schreiben,
+validiert sie hart (jede Meldung mit Quellen-URL, Marktzeile-Minimum BTC + 2
+weitere Quotes, Deutsch-Heuristik) und veröffentlicht sie als Content-Dateien
+in dieses Repo. Ein Vite/React-Build erzeugt daraus die Startseite (SPA),
+statische Post-Seiten, Archiv, Feeds und PWA-Manifest für GitHub Pages.
+
+## Aufbau
+
+```
+sources.yaml            Quellen-Feeds (Name, URL, Kategorie, Gewichtung)
+prompts/*.md            Redaktions-Prompts je Wire-Typ (die „Redaktion“)
+pipeline/               TypeScript-Pipeline (fetch, cluster, market, llm,
+                        compose, validate, publish, schedule, run, cli)
+shared/types.ts         zod-Schemas + Typen
+data/raw/               Rohdaten als JSON (14 Tage Retention)
+content/                Ausgaben (posts/*.json + *.md, wire/index.json,
+                        wire/latest.json)
+site/                   Vite + React SPA
+.github/workflows/      Stundenlicher Wire-Workflow + Pages-Deploy
+```
+
+Wire-Typen: `main` (10/14/22 Uhr), `morning` (06:00, Sonntags durch `weekly`
+ersetzt), `evening` (18:00), `weekly` (Sonntag 06:00, Wochenrückblick).
+
+## Betrieb
+
+### Einrichtung
+
+1. Repo auf GitHub anlegen und pushen.
+2. LLM-Authentifizierung: Der Workflow tauscht das GitHub-OIDC-Token
+   (Audience `https://opencode.ai/console`) gegen ein kurzlebiges
+   `OPENCODE_API_KEY` (Token-Exchange gegen die OpenCode-Console).
+   Secret `OPENCODE_CLIENT_ID` setzen (die OpenCode-Credential-ID `sk_…`,
+   nicht der Key selbst).
+   Optional: Variablen `NEWSDESK_LLM_BASE_URL` (Default:
+   `https://opencode.ai/inference/go/v1`) und `NEWSDESK_LLM_MODEL`
+   (Default: `glm-5.3-flash`).
+3. GitHub Pages: Source „GitHub Actions“ wählen und Custom Domain
+   `newsdesk.dennisreimann.de` aktivieren (CNAME-Datei liegt im Repo).
+4. Workflow läuft stündlich (`cron '0 * * * *'`) und veröffentlicht nur zu den
+   Ortszeit-Slots 6/10/14/18/22 Uhr (CEST/CET-stabil). Manuelle Läufe über
+   `workflow_dispatch` (Actions-Tab → „Wire“ → Run workflow).
+5. **Pushes lösen keinen News-Cycle aus:** Der `Pages`-Workflow baut und
+   deployt bei jedem Push auf `main` die Seite neu (kein Wire-Lauf); der
+   `Wire`-Workflow startet nur per Cron/`workflow_dispatch`. So werden
+   redaktionelle Änderungen sofort sichtbar, ohne den Takt zu stören.
+
+### Alarmierung
+
+Wire-Ausfälle melden sich über die GitHub-Actions-Failure-Benachrichtigungen
+(E-Mail an den Repo-Owner, standardmäßig aktiv). Zusätzlich sendet der
+Run-Fehler in den Actions-Logs die Ursache mit.
+
+### Lokal
+
+```bash
+npm ci
+npm test
+npm run build
+```
+
+Ein deterministischer Trockenlauf des Guards:
+
+```bash
+npx tsx pipeline/cli.ts guard --at 2026-12-07T21:00:00Z   # exit 0 (Slot 22)
+npx tsx pipeline/cli.ts guard --at 2026-12-07T20:00:00Z   # exit 1 (kein Slot)
+```
+
+Vollständiger Wire-Lauf (erfordert `OPENCODE_API_KEY` in der Umgebung):
+
+```bash
+npx tsx pipeline/cli.ts run
+```
+
+## Redaktion
+
+- **Prompts:** `prompts/base.md` — Redaktionsregeln und JSON-Schema; die
+  Typ-spezifischen Zusätze (Umfang, Rückblick-Abschnitt) stehen in
+  `pipeline/compose-wire.ts` unter `TYPE_EXTRAS`.
+- **Quellen:** `sources.yaml` — Feed-URLs mit Kategorie (`bitcoin`, `macro`,
+  `ai`) und optionaler Gewichtung (Default: bitcoin/ai→3, macro→2, sonst→1).
+  Deaktivierte Quellen werden als dokumentierte Kommentare geführt
+  (Reuters, AP, CoinDesk, Nostr-Primal).
+- **GitHub-Releases:** `gh-repos.yaml` — Liste von Bitcoin-Infrastruktur-Repos
+  (Core, LND, Electrum, BTCPay Server, Mempool u. a.). Bei jedem Lauf checkt
+  die Pipeline die Release-Listen (GitHub-API, keylos); Repos ohne Releases
+  fallen auf Tags zurück (z. B. GrapheneOS). Neue Releases/Tags der letzten
+  3 Tage werden als **eine Batch-Meldung „Code-Updates"** pro Ausgabe
+  angekündigt (Dedupe über `data/gh-announced.json`).
+
+## Wartung
+
+- **Raw-Retention:** `data/raw/` wird beim Lauf auf 14 Tage geprünt.
+- **Index:** `content/wire/index.json` umfasst max. 500 Einträge (neueste
+  zuerst).
+- **Marktzeile:** Fallback-Ketten pro Quote (BTC: Hyperliquid → CoinGecko →
+  Kraken; Gold: gold-api → Yahoo; Öl/US-10Y/S&P 500: FRED → Yahoo; DAX: nur
+  Yahoo). Unterschreitet die Zeile BTC + 2 weitere Quotes, failt der Lauf
+  hart (kein Publish).
+- **Datenschutzerklärung:** unter `/#/datenschutz`.

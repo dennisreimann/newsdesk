@@ -1,0 +1,122 @@
+[
+  {
+    "dateISO": "2026-12-07T18:00:00+01:00",
+    "slot": "18",
+    "quotes": [
+      {
+        "symbol": "BTC",
+        "label": "Bitcoin",
+        "value": 47723,
+        "unit": "$",
+        "changePct": 2.9712664889130087
+      },
+      {
+        "symbol": "EURUSD",
+        "label": "EUR/USD",
+        "value": 1.0864959419376568
+      },
+      {
+        "symbol": "GOLD",
+        "label": "Gold",
+        "value": 3754.280029,
+        "unit": "$"
+      },
+      {
+        "symbol": "WTI",
+        "label": "Öl (WTI)",
+        "value": 86.72,
+        "unit": "$",
+        "changePct": 4.772260480850553
+      },
+      {
+        "symbol": "US10Y",
+        "label": "US-10Y",
+        "value": 5.08,
+        "unit": "%",
+        "changePct": 0.1972386587771161
+      },
+      {
+        "symbol": "SP500",
+        "label": "S&P 500",
+        "value": 7405.98,
+        "unit": "$",
+        "changePct": 0.06377292515057362
+      },
+      {
+        "symbol": "DE10Y",
+        "label": "Bund 10Y",
+        "value": 3.2408609553,
+        "unit": "%",
+        "changePct": -1.2993116398768345
+      },
+      {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25799.36,
+        "unit": "€",
+        "changePct": -0.4541026081286207
+      }
+    ]
+  },
+  {
+    "dateISO": "2026-12-07T22:03:11+01:00",
+    "slot": "22",
+    "quotes": [
+      {
+        "symbol": "BTC",
+        "label": "Bitcoin",
+        "value": 47663,
+        "unit": "$",
+        "changePct": 2.1178757316960044
+      },
+      {
+        "symbol": "EURUSD",
+        "label": "EUR/USD",
+        "value": 1.0864959419376568,
+        "changePct": 0
+      },
+      {
+        "symbol": "GOLD",
+        "label": "Gold",
+        "value": 3779.100098,
+        "unit": "$",
+        "changePct": 0.6611139501655932
+      },
+      {
+        "symbol": "WTI",
+        "label": "Öl (WTI)",
+        "value": 86.72,
+        "unit": "$",
+        "changePct": 4.772260480850553
+      },
+      {
+        "symbol": "US10Y",
+        "label": "US-10Y",
+        "value": 5.08,
+        "unit": "%",
+        "changePct": 0.1972386587771161
+      },
+      {
+        "symbol": "SP500",
+        "label": "S&P 500",
+        "value": 7405.98,
+        "unit": "$",
+        "changePct": 0.06377292515057362
+      },
+      {
+        "symbol": "DE10Y",
+        "label": "Bund 10Y",
+        "value": 3.2408609553,
+        "unit": "%",
+        "changePct": -1.2993116398768345
+      },
+      {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25799.36,
+        "unit": "€",
+        "changePct": -0.4541026081286207
+      }
+    ]
+  }
+]

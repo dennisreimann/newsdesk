@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Test Feed</title>
+    <item>
+      <guid>art-1</guid>
+      <title>Blue Origin schließt Funding</title>
+      <link>https://example.com/art1</link>
+      <description>Erste Nachricht.</description>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <guid>art-2</guid>
+      <title>EZB senkt Leitzins</title>
+      <link>https://example.com/art2</link>
+      <description>Zweite Nachricht.</description>
+      <pubDate>Mon, 07 Dec 2026 11:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

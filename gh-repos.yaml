@@ -1,0 +1,27 @@
+# Tägliche Release-Checks: GitHub-Repos, deren neue Releases in den Wire kommen.
+- bitcoin/bitcoin
+- bitcoin-core/secp256k1
+- bitcoin-core/HWI
+- lightningnetwork/lnd
+- spesmilo/electrum
+- btcsuite/btcd
+- libbitcoin/libbitcoin-server
+- bisq-network/bisq
+- bisq-network/bisq2
+- ElementsProject/lightning
+- btcpayserver/btcpayserver
+- rootzoll/raspiblitz
+- ACINQ/eclair
+- ElementsProject/elements
+- BitBoxSwiss/bitbox02-firmware
+- BitBoxSwiss/bitbox-wallet-app
+- romanz/electrs
+- cryptoadvance/specter-desktop
+- Start9Labs/start-technologies
+- mempool/mempool
+- mynodebtc/mynode
+- getumbrel/umbrel
+- ACINQ/phoenix
+- lnbits/lnbits
+- sparrowwallet/sparrow
+- GrapheneOS/platform_manifest

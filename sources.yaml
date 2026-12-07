@@ -1,0 +1,37 @@
+# macro (weight default 2)
+- { name: cnbc-top,       feed: "https://www.cnbc.com/id/100003114/device/rss/rss.html",       categories: [macro] }
+- { name: cnbc-markets,    feed: "https://www.cnbc.com/id/20910258/device/rss/rss.html",        categories: [macro] }
+- { name: wsj-world,       feed: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",   categories: [macro] }
+- { name: wsj-markets,     feed: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", categories: [macro] }
+- { name: marketwatch,     feed: "https://feeds.content.dowjones.io/public/rss/mw_topstories",  categories: [macro] }
+- { name: ftmarkets,       feed: "https://www.ft.com/markets?format=rss",  categories: [macro] }
+- { name: ftworld,       feed: "https://www.ft.com/world?format=rss",  categories: [macro] }
+- { name: ftcompanies,       feed: "https://www.ft.com/companies?format=rss",  categories: [macro] }
+# bitcoin (weight default 3; Cointelegraph „gefiltert laut Spec" → weight 1)
+- { name: theblock,        feed: "https://www.theblock.co/rss.xml",       categories: [bitcoin] }
+- { name: bitbo,           feed: "https://bitbo.io/news/feed.xml",         categories: [bitcoin] }
+- { name: nobsbitcoin,     feed: "https://www.nobsbitcoin.com/rss/",       categories: [bitcoin] }
+- { name: bitcoinmagazine, feed: "https://bitcoinmagazine.com/feed",      categories: [bitcoin] }
+- { name: blockworks,      feed: "https://blockworks.com/feed",           categories: [bitcoin, macro] }
+- { name: cointelegraph,   feed: "https://cointelegraph.de/rss",         categories: [bitcoin], weight: 1 } # DE-Version, 30 Items
+# security (weight default 3; IT-Security-Spur)
+- { name: golem-security,  feed: "https://rss.golem.de/rss.php?tp=sec&mrss=1", categories: [security] }
+- { name: heise,           feed: "https://www.heise.de/rss/heise-top-atom.xml",        categories: [security, ai] } # DE-General; redaktionell themengefiltert (pipeline/themes.ts)
+- { name: golem,           feed: "https://rss.golem.de/rss.php?mrss=1",                categories: [security, ai] } # DE-General; themengefiltert
+- { name: thehackernews,   feed: "https://feeds.feedburner.com/TheHackersNews",        categories: [security] }
+- { name: krebsonsecurity, feed: "https://krebsonsecurity.com/feed/",                  categories: [security] }
+- { name: cybersecurity,   feed: "https://cybersecurity-news.de/feed/",                categories: [security] }
+# deaktiviert (Dokumentation):
+# bleepingcomputer: 403 Cloudflare für Datacenter-IPs (auch re-aktiviert nicht abrufbar)
+# cryptobriefing:   403 Cloudflare auf allen Feed-Pfaden (/feed/, /artificial-intelligence/feed/)
+# FT-RSS: nur 1 Teaser-Item je Feed (markets/world/companies/technology) — bewusst drin, geringer Ertrag
+# ai (weight default 3)
+- { name: fttech,           feed: "https://www.ft.com/technology?format=rss",            categories: [ai] } # nur 1 Teaser-Item (FT)
+- { name: arstechnica,     feed: "https://feeds.arstechnica.com/arstechnica/index", categories: [ai] }
+- { name: theverge,        feed: "https://www.theverge.com/rss/index.xml",          categories: [ai] }
+- { name: hackernews,      feed: "https://news.ycombinator.com/rss",                categories: [ai] }
+# deaktiviert (Dokumentation):
+# reuters:      öffentliches RSS eingestellt (arc-outboundfeeds → 404); Google-News-Bridge liefert nur Redirect-Links → bewusst nicht aktiviert
+# ap:           Cloudflare-Challenge (403) für Datacenter-IPs
+# coindesk:     429-Bot-Schutz auf allen Feed-Pfaden
+# nostr-primal: kein standardisierter RSS-Feed (Spec: „ausgewählte Nostr-Primal-Wires")
