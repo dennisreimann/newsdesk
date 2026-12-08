@@ -1,17 +1,17 @@
 {
-  "type": "main",
-  "slot": "22",
-  "dateISO": "2026-12-07T22:03:11+01:00",
-  "headline": "KI-Bedrohung für Verschlüsselung dominiert – Nvidia-Aktien unter Druck",
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-08T07:02:54+01:00",
+  "headline": "Nvidia-Aktie unter Druck, Chip-Schmuggel über Europa, Hackerangriff aufs US-Außenministerium",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 47663,
+      "value": 47494,
       "unit": "$",
-      "changePct": 2.1178757316960044,
+      "changePct": -0.7579449931711365,
       "source": "coingecko",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0864959419376568,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3779.100098,
+      "value": 3777.879883,
       "unit": "$",
-      "changePct": 0.6611139501655932,
+      "changePct": -0.032288507008469976,
       "source": "gold-api",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "WTI",
@@ -37,127 +37,102 @@
       "unit": "$",
       "changePct": 4.772260480850553,
       "source": "fred",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "US10Y",
       "label": "US-10Y",
-      "value": 5.08,
+      "value": 5.01,
       "unit": "%",
-      "changePct": 0.1972386587771161,
+      "changePct": -1.3779527559055174,
       "source": "fred",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "SP500",
       "label": "S&P 500",
-      "value": 7405.98,
+      "value": 7222.54,
       "unit": "$",
-      "changePct": 0.06377292515057362,
+      "changePct": -1.0213688507853118,
       "source": "fred",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
-    },
-    {
-      "symbol": "DE10Y",
-      "label": "Bund 10Y",
-      "value": 3.2408609553,
-      "unit": "%",
-      "changePct": -1.2993116398768345,
-      "source": "ecb",
-      "fetchedAt": "2026-12-07T21:12:23.597Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
       "value": 25799.36,
       "unit": "€",
-      "changePct": -0.4541026081286207,
+      "changePct": -0.45429465488036075,
       "source": "yahoo",
-      "fetchedAt": "2026-12-07T21:03:11.780Z"
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
     }
   ],
   "items": [
     {
-      "title": "Nvidia-Aktien fallen 7 Prozent nach Verzögerung des Quartalsberichts",
-      "summary": "Die Verzögerung beim Quartalsbericht belastet den Chipkonzern. Die Verluste setzen auch die US-Tech-Aktien insgesamt unter Druck.\n\nQuellen: https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "title": "Nvidia-Aktie fällt 6 Prozent nach Terminverschiebung",
+      "summary": "Die Nvidia-Aktie verlor sechs Prozent, nachdem der Halbleiterkonzern die Veröffentlichung seines Quartalsberichts verschoben hatte. Die Abwertung belastete auch die US-Tech-Börse. Der S&P 500 notierte zuletzt mit minus 1,02 Prozent bei 7222,54 Punkten.\n\nQuellen: https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
       ],
       "theme": "macro"
     },
     {
-      "title": "Nato-Chef warnt: KI könnte Nato-Verschlüsselung schneller brechen als befürchtet",
-      "summary": "Generalsekretär Mark Rutte warnt, dass KI die Verschlüsselung des Bündnisses schneller gefährden könnte als angenommen. Die Nato nehme die Bedrohung für militärische Geheimnisse „extrem ernst“.\n\nQuellen: https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+      "title": "Nvidia-Legalchef weist Verantwortung bei Exportkontrollen zurück",
+      "summary": "Nvidia-Legalchef Tim Teter distanzierte sich von der Kundenprüfung im Zusammenhang mit Chip-Schmuggel. Er wies die Vorstellung zurück, er trage die „ultimative Verantwortung\" für die Einhaltung der US-Exportkontrollen, und verwies auf das Vertriebsteam.\n\nQuellen: https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Crypto-Konzerne beschleunigen Umstieg auf Post-Quanten-Kryptografie",
-      "summary": "Coinbase, Binance und OKX beschleunigen nach einer NSA-Warnung den Wechsel zu Post-Quanten-Kryptografie. Ziel ist die Abwehr der KI-Bedrohung für Verschlüsselung.\n\nQuellen: https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "KI-Verschlüsselungswarnungen lösen „Panik und Verwirrung“ in der US-Wirtschaft aus",
-      "summary": "Unternehmen rasen damit, ihre Anfälligkeit für Fortschritte bei Hacking-Fähigkeiten zu bewerten. Die Warnungen zur KI-Verschlüsselung sorgen für Unruhe in der US-Wirtschaft.\n\nQuellen: https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Tesla und SpaceX beenden Gespräche über Mega-Fusion",
-      "summary": "Elon Musks Unternehmen konnten sich nicht auf Bedingungen einschließlich der Bewertung einigen. Eine Analyse ordnet ein: Bei einer Fusion im Wert von 3,5 Billionen Dollar stimmte die Mathematik nicht – ein künftiger Zusammenschluss bleibt aber möglich.\n\nQuellen: https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1 https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
-        "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1"
+        "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Metas KI-Assistent Muse in Deutschland gestartet",
-      "summary": "Muse kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden.\n\nQuellen: https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html",
+      "title": "Chinesische Chip-Schmuggler verlagern Routen nach Europa",
+      "summary": "Nach der US-Verschärfung gegen den illegalen Handel über Südostasien nutzen chinesische Schmuggler Europa als Umleitungsroute für KI-Chips. Pekings Technologiesektor versucht, die Rechenleistung für KI-Projekte zu sichern.\n\nQuellen: https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1 https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
       "sources": [
-        "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html"
+        "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1",
+        "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Hisense-Fernseher senden alle 2,7 Sekunden Daten an Werbepartner in Israel",
-      "summary": "Ein Nutzer hat festgestellt, dass Audiodaten aufgenommen und verpackt werden. Hisense weiß dadurch, was gerade auf dem TV angezeigt wird.\n\nQuellen: https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html",
+      "title": "US-Außenministerium nach Hackerangriff Zahlungssystem abgeschaltet",
+      "summary": "Ein System des US-Außenministeriums zur Abwicklung von Auslandszahlungen für Diplomaten wurde nach einem Cyberangriff abgeschaltet. Das berichtete NBC. Details zu Umfang und Urhebern blieben zunächst offen.\n\nQuellen: https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
       "sources": [
-        "https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html"
+        "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
       ],
       "theme": "security"
     },
     {
-      "title": "Trump-Regierung will Triumphbogen mit Tiktok-Geld bezahlen",
-      "summary": "Die US-Regierung erwägt, 300 Millionen Dollar aus einem Kinderschutz-Vergleich mit Tiktok für Trumps Triumphbogen und andere Bauprojekte in Washington zu nutzen.\n\nQuellen: https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html",
+      "title": "Trump-Regierung will Triumphbogen mit Tiktok-Geld finanzieren",
+      "summary": "Die US-Regierung erwägt, 300 Millionen Dollar aus einem Kinderschutz-Vergleich mit Tiktok für den Triumphbogen und andere Bauprojekte in Washington zu nutzen. Das berichtet Golem. Der Vorgang wirft Datenschutzfragen auf.\n\nQuellen: https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html",
       "sources": [
         "https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html"
       ],
+      "theme": "security"
+    },
+    {
+      "title": "Streit um KI-Detektionstool Pangram spaltet Buchbranche",
+      "summary": "Kontroversen um das KI-Erkennungstool Pangram breiten sich in der Buchbranche aus. Die Auseinandersetzungen um den Einsatz des Tools zur Erkennung von KI-Texten verbreiten sich auch in sozialen Medien.\n\nQuellen: https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Energiebedarf von US-Rechenzentren treibt juristische Arbeit",
+      "summary": "Der Energiebedarf von US-Rechenzentren für KI-Projekte erzeugt Engpässe im Stromnetz. Die Sicherung von Nettoanschlüssen erfordert komplexe Verhandlungen und beschäftigt zunehmend Anwaltskanzleien.\n\nQuellen: https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Südkorea: Chancen jenseits der Chipkonzerne",
+      "summary": "Die Werftindustrie in Südkorea gilt als vielversprechender Sektor, den Investoren weitgehend übersehen haben. Neben den Chipkonzernen bieten sich dort weitere Anlagemöglichkeiten.\n\nQuellen: https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1"
+      ],
       "theme": "tech"
-    },
-    {
-      "title": "US-China-Rivalität macht KI gefährlicher",
-      "summary": "Britische Pläne für einen globalen KI-Pakt könnten an der gegenseitigen Misstrauens zwischen Washington und Peking scheitern. Die Rivalität der beiden Mächte erhöht die Gefahren der KI.\n\nQuellen: https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Live-Q&A: Was passiert, wenn KI Verschlüsselung knackt?",
-      "summary": "FT-Korrespondenten Tom Wilson und Tim Bradshaw beantworten am Mittwoch, 9. Dezember, 14 Uhr GMT Fragen zum Thema. Leser können Fragen einreichen.\n\nQuellen: https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
     }
   ],
-  "blockHeight": 979196
+  "blockHeight": 979246
 }
