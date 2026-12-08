@@ -1,0 +1,148 @@
+{
+  "type": "evening",
+  "slot": "18",
+  "dateISO": "2026-12-08T18:00:20+01:00",
+  "headline": "Linux-Lücke, Binance-Umzug und KI-Sorgen: Sicherheit dominiert den Abend",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 46279,
+      "unit": "$",
+      "changePct": -2.429147306330443,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0845986984815619,
+      "changePct": -0.17462039045551642,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3769.149902,
+      "unit": "$",
+      "changePct": -0.09171912553538254,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 86.72,
+      "unit": "$",
+      "changePct": 4.772260480850553,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": -1.3779527559055174,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7222.54,
+      "unit": "$",
+      "changePct": -1.0213688507853118,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2408609553,
+      "unit": "%",
+      "changePct": -1.2993116398768345,
+      "source": "ecb",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25758.99,
+      "unit": "€",
+      "changePct": -0.15647674981084406,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-08T17:00:20.156Z"
+    }
+  ],
+  "items": [
+    {
+      "title": "Tagesrückblick: Sicherheitslücken und KI-Debatte prägen den Tag",
+      "summary": "Im Linux-Kernel ist eine seit 2017 bestehende Schwachstelle aufgetaucht, die unbemerktes Mitschneiden von TCP-Traffic ermöglicht. Binance verlagert Bitcoin im Wert von 15 Milliarden US-Dollar aus Quantenrisiko-Sorgen in Segwit-Adressen. Microsoft-Präsident Brad Smith warnt US-Gesetzgeber vor einer KI-„Katastrophe“ für Nahrungs-, Wasser- und Stromsysteme.\n\nQuellen: https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html",
+        "https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html",
+        "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Neun Jahre alte Linux-Lücke ermöglicht Lauschangriff über TCP-Ports",
+      "summary": "Im Linux-Kernel klafft seit 2017 eine Sicherheitslücke, mit der sich unter bestimmten Bedingungen unbemerkt TCP-Traffic mitschneiden lässt. Die Schwachstelle betrifft die Kommunikation über TCP-Ports.\n\nQuellen: https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html",
+      "sources": [
+        "https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar",
+      "summary": "Binance überträgt Cold-Wallet-Bestände auf Segwit-Adressen – mit Verweis auf das Quantenrisiko. Zudem bewegt ein früher Bitcoin-Miner nach fast 17 Jahren erstmals wieder seine Coins.\n\nQuellen: https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html",
+      "sources": [
+        "https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Kritische Teamviewer-Lücke ermöglicht Schadcodeausführung ohne Anmeldung",
+      "summary": "Alle gängigen Teamviewer-Clients für Windows, Linux, MacOS, iOS und Android gelten als anfällig. Der Hersteller rät dringend zum Update.\n\nQuellen: https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html",
+      "sources": [
+        "https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Südkorea: Großer Cloudanbieter über Lücke in Nvidia-Treiber gehackt",
+      "summary": "Ein Cyberangriff trifft NHN Cloud, einen der größten Cloud-Anbieter Südkoreas. Angriffspunkt war nach Unternehmensangaben ein GPU-Treiber von Nvidia.\n\nQuellen: https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html",
+      "sources": [
+        "https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Microsoft-Präsident warnt vor KI-„Katastrophe“ ohne Regulierung",
+      "summary": "Brad Smith warnt, dass die Technologie ein „ernsthaftes Risiko“ für Nahrungs-, Wasser- und Stromsysteme birgt, wenn sie unkontrolliert bleibt. US-Gesetzgeber schlafe in diese Gefahr hinein.\n\nQuellen: https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "New York Times verklagt SpaceX wegen angeblicher Grok-Urheberrechtsverletzungen",
+      "summary": "Die Klage gegen Elon Musks Unternehmen folgt einer ähnlichen Klage des Verlags gegen OpenAI und Microsoft. Es geht um mutmaßliche Urheberrechtsverletzungen durch Grok.\n\nQuellen: https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Delta soll individuelle Flugpreise per KI berechnen – Klage in den USA",
+      "summary": "Acht Personen verklagen Delta. Der Airline wird vorgeworfen, persönliche Daten in KI-Preissysteme eingespeist zu haben.\n\nQuellen: https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html",
+      "sources": [
+        "https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html"
+      ],
+      "theme": "ai"
+    }
+  ],
+  "blockHeight": 979302
+}

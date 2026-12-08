@@ -1,5 +1,967 @@
 [
   {
+    "id": "108566500",
+    "source": "cnbc-top",
+    "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+    "publishedAt": "2026-12-08T16:59:24.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566430",
+    "source": "cnbc-top",
+    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+    "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+    "publishedAt": "2026-12-08T16:58:06.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566410",
+    "source": "cnbc-top",
+    "title": "Amazon testing four-legged delivery robots in Austin",
+    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+    "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+    "publishedAt": "2026-12-08T16:56:42.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108565929",
+    "source": "cnbc-top",
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+    "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+    "publishedAt": "2026-12-08T16:55:04.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+    "source": "arstechnica",
+    "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+    "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+    "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+    "publishedAt": "2026-12-08T16:52:35.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108564239",
+    "source": "cnbc-top",
+    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+    "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+    "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
+    "publishedAt": "2026-12-08T16:48:19.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051670",
+    "source": "theverge",
+    "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+    "url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+    "summary": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in [&#8230;]",
+    "publishedAt": "2026-12-08T16:43:23.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "810e7bac-de35-542d-adc3-4f14bbe97035",
+    "source": "theblock",
+    "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+    "summary": "Zcash holders signal support for three measures aimed at mitigating future cryptographic threats.",
+    "publishedAt": "2026-12-08T16:35:39.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "SB10930521485779463439504593614311977793102",
+    "source": "wsj-world",
+    "title": "Opinion | C-Suites Don’t Set the Laws",
+    "url": "https://www.wsj.com/opinion/c-suites-dont-set-the-laws-ae3321c3?mod=rss_worldnews",
+    "summary": "Congressional lawmakers are the ones who should worry about China as an adversary.",
+    "publishedAt": "2026-12-08T16:30:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123679",
+    "source": "wsj-world",
+    "title": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste",
+    "url": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?mod=rss_worldnews",
+    "summary": "Canada’s antitrust watchdog said it secured a court order to expand a probe of GFL Environmental’s $4.5 billion purchase of Secure Waste Infrastructure.",
+    "publishedAt": "2026-12-08T16:29:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "d685539d-a0af-450b-81c4-1d7772bfd4d0",
+    "source": "ftcompanies",
+    "title": "US announces final rules opening up retirement funds to private equity",
+    "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+    "summary": "Trump administration hands key victory to private capital industry, though rules fall short of sector’s initial hopes",
+    "publishedAt": "2026-12-08T16:26:39.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123547",
+    "source": "wsj-world",
+    "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
+    "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+    "summary": "Tensions between the White House and Ukraine are flaring as the president’s standoff with Democratic lawmakers threatens to leave Kyiv as collateral damage.",
+    "publishedAt": "2026-12-08T16:23:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
+    "source": "cointelegraph",
+    "title": "SEC schlägt Neuregelung für Broker-Dealer vor, um Krypto und Wertpapiere unter einem Dach zu bündeln",
+    "url": "https://cointelegraph.de/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Die vorgeschlagenen Regeln der US-Börsenaufsicht SEC könnten es traditionellen Finanzunternehmen erleichtern, Kryptodienstleistungen anzubieten.",
+    "publishedAt": "2026-12-08T16:18:59.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388838",
+    "source": "marketwatch",
+    "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+    "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+    "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+    "publishedAt": "2026-12-08T16:18:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "e3416c5d-b0cf-5e01-8542-b13e274fd7b3",
+    "source": "theblock",
+    "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "summary": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+    "publishedAt": "2026-12-08T16:18:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "9df1d1a2064c659ea56e0321ecff2f0d03ed17d3d1563d7cde1130c07c2d5111",
+    "source": "hackernews",
+    "title": "The Singularity",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T16:16:49.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "163f3bf8742f2aaca53abec594aee62f3a68134de1944da1f629cbe8bf153065",
+    "source": "hackernews",
+    "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
+    "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T16:11:31.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
+    "source": "ftworld",
+    "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
+    "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
+    "summary": "Move means leftwing Democrat has ruled out campaign for presidency",
+    "publishedAt": "2026-12-08T16:07:48.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "958e1d9dac31fe251c5f767f42873bc0159fdf23faca863e67e72f12d88d56fb",
+    "source": "hackernews",
+    "title": "Plasma physics progress towards fusion energy",
+    "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T16:04:57.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388858",
+    "source": "marketwatch",
+    "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+    "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+    "summary": "While AT&T boosted its profit forecast for the full year, investors are processing the potential for far weaker-than-expected fiber performance.",
+    "publishedAt": "2026-12-08T16:03:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051816",
+    "source": "theverge",
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+    "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "03992cb3-a1ad-44e2-816c-156a5158e6a6",
+    "source": "ftworld",
+    "title": "Mamdani proposes $8bn in new taxes on New York City’s wealthiest residents",
+    "url": "https://www.ft.com/content/03992cb3-a1ad-44e2-816c-156a5158e6a6?syn-25a6b1a6=1",
+    "summary": "Plan is latest in socialist mayor’s drive to ‘tax the rich’ to address the cost of living crisis",
+    "publishedAt": "2026-12-08T15:54:34.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388829",
+    "source": "marketwatch",
+    "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
+    "url": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
+    "summary": "Sam Altman says it’s now hard to look 10 or even three years ahead when it comes to investments.",
+    "publishedAt": "2026-12-08T15:54:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108565670",
+    "source": "cnbc-top",
+    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video ",
+    "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+    "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+    "publishedAt": "2026-12-08T15:48:48.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58152",
+    "source": "bitcoinmagazine",
+    "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+    "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+    "summary": "Bitcoin Magazine\n\nSEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks\nThe SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections.\nThis post SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T15:47:50.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4935",
+    "source": "cybersecurity",
+    "title": "Kritische Gitea-Schwachstelle erlaubt Codeausführung und Offenlegung von Informationen",
+    "url": "https://cybersecurity-news.de/gitea-schwachstelle-codeausfuehrung-offenlegung-informationen/",
+    "summary": "Kurzfassung In Gitea ist eine kritische Schwachstelle bekannt geworden, über die ein entfernter, nicht authentisierter Angreifer Informationen offenlegen und beliebigen Programmcode ausführen kann. Das ist für selbst betriebene Entwicklungsplattformen besonders […]",
+    "publishedAt": "2026-12-08T15:44:50.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "78d3b18c-72a8-4e33-936b-0186659d3efd",
+    "source": "ftcompanies",
+    "title": "Macron launches plan for Europe’s biggest nuclear revival",
+    "url": "https://www.ft.com/content/78d3b18c-72a8-4e33-936b-0186659d3efd?syn-25a6b1a6=1",
+    "summary": "France to build eight extra reactors in coming decades in addition to six already under way",
+    "publishedAt": "2026-12-08T15:44:30.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4938",
+    "source": "cybersecurity",
+    "title": "D-Link DCS-6501LH: Drei kritische Schwachstellen mit öffentlichem Exploit gemeldet",
+    "url": "https://cybersecurity-news.de/d-link-dcs-6501lh-drei-kritische-schwachstellen-cve-2026-145892-145893-145894/",
+    "summary": "Kurzfassung Die IP-Kamera D-Link DCS-6501LH in Version 3.03.02 ist von drei kritischen Schwachstellen betroffen: CVE-2026-145892, CVE-2026-145893 und CVE-2026-145894. Alle drei werden mit CVSS 9.3, kritisch bewertet und lassen sich laut […]",
+    "publishedAt": "2026-12-08T15:44:06.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388839",
+    "source": "marketwatch",
+    "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
+    "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+    "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+    "publishedAt": "2026-12-08T15:37:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58148",
+    "source": "bitcoinmagazine",
+    "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
+    "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+    "summary": "Bitcoin Magazine\n\nLabor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets\nThe Labor Department finalized a rule easing 401(k) access to cryptocurrency and private assets, protecting fiduciaries who follow a rigorous investment-selection process.\nThis post Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T15:35:47.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "4cdc1f8925d7e9c532b13d4b6855618928207e24b9f86f381d0773fb70780f68",
+    "source": "hackernews",
+    "title": "Anthropic makes first payment in record £1.1B settlement",
+    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T15:34:23.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123414",
+    "source": "wsj-world",
+    "title": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say",
+    "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
+    "summary": "Trump administration officials predict Tehran will be forced to negotiate an end to its nuclear ambitions or risk collapse.",
+    "publishedAt": "2026-12-08T15:30:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566330",
+    "source": "cnbc-top",
+    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+    "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+    "publishedAt": "2026-12-08T15:27:32.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123501",
+    "source": "wsj-markets",
+    "title": "Natural Gas Bounces on Short Covering",
+    "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
+    "summary": "Natural gas futures have bounced back after falling roughly 3% the prior day on short covering amid steady demand, said Ritterbusch & Associates.",
+    "publishedAt": "2026-12-08T15:27:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58144",
+    "source": "bitcoinmagazine",
+    "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+    "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+    "summary": "Bitcoin Magazine\n\nEmpery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run\nEmpery Digital (EMPD) sold the last of its bitcoin during the week ended Dec. 4 to fund an AI data center investment, the company said in an SEC filing on Monday, ending a treasury strategy that began 17 months ago with a $500 million raise and peaked above 4,000 BTC. The Austin-based company said it […]\nThis post Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T15:22:27.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388016",
+    "source": "marketwatch",
+    "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+    "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+    "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+    "publishedAt": "2026-12-08T15:18:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566426",
+    "source": "cnbc-top",
+    "title": "We're taking more profits in one of the market's biggest winners this year ",
+    "url": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
+    "summary": "This is our second sale of the week.",
+    "publishedAt": "2026-12-08T15:16:54.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "07b098aa9652e687f953da67c9445e774aebacab117be36b505e4e78d0ac8065",
+    "source": "hackernews",
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T15:15:31.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108565834",
+    "source": "cnbc-top",
+    "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
+    "url": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
+    "summary": "Morningstar projects a hypothetical automation package could lift retirement adequacy for Gen Z, millennial and Gen X households from 59% to 67%.",
+    "publishedAt": "2026-12-08T15:15:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "7968dcae6a3e0fec25192695aad3a5f9960983a6b5459102a8a364f46b084d18",
+    "source": "hackernews",
+    "title": "Updates to R2 Pricing in 2027",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T15:11:58.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005387139",
+    "source": "marketwatch",
+    "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
+    "url": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
+    "summary": "Some 300,000 cancellation threats just went out — nearly all to U.S. citizens and green-card holders",
+    "publishedAt": "2026-12-08T15:01:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+    "source": "arstechnica",
+    "title": "The EV market isn't getting a fair shake in America",
+    "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+    "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+    "publishedAt": "2026-12-08T15:00:12.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005384475",
+    "source": "marketwatch",
+    "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+    "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+    "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388020",
+    "source": "marketwatch",
+    "title": "I’m 70, on Social Security and working, but it isn’t enough. What now?",
+    "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+    "summary": "Here are your options when you’re already retired and money is tight",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "796863ea-f80e-49d4-be4f-fef64f0feb29",
+    "source": "ftworld",
+    "title": "Nato countries can withstand Russian air strikes for just a week, Estonia warns",
+    "url": "https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
+    "summary": "Defence minister Martin Herem says shooting drones with anti-aircraft missiles is not economical",
+    "publishedAt": "2026-12-08T14:54:54.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005387837",
+    "source": "marketwatch",
+    "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+    "url": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+    "summary": "It might be easier than you think to get your money back on impulse buys.",
+    "publishedAt": "2026-12-08T14:53:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "ec6fc739f664a3d2823d131153e32a8adfed32ab7dd28795ae5ffd0b91d6ef58",
+    "source": "hackernews",
+    "title": "Donald Knuth, Near the End",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T14:48:53.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "e471ce12-2bb0-43f9-aeee-5b2509a45fd9",
+    "source": "ftcompanies",
+    "title": "Insurers’ clever dealings put US watchdogs on guard",
+    "url": "https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1",
+    "summary": "There are signs that regulators, under growing pressure to grapple with complex financial engineering, are taking a harder line",
+    "publishedAt": "2026-12-08T14:47:44.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "ca4a22d4218e2d835b365f7c1bd6d87cb9f3abe583bc3925903f6bef59f01f3d",
+    "source": "hackernews",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T14:45:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "a6cfcd8b-ef44-5406-95fd-c5bb5d4d4227",
+    "source": "theblock",
+    "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+    "publishedAt": "2026-12-08T14:43:16.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "c4ac4305-03a8-5630-9983-e877446e0e10",
+    "source": "theblock",
+    "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+    "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+    "summary": "Eligible UBS U.S. wealth clients can lend crypto to a Galaxy affiliate for repayment in spot crypto ETP shares.",
+    "publishedAt": "2026-12-08T14:31:14.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051891",
+    "source": "theverge",
+    "title": "Amazon’s testing delivery robots that will carry packages to your door",
+    "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+    "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with the goal of giving them more time to focus [&#8230;]",
+    "publishedAt": "2026-12-08T14:30:34.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
+    "source": "hackernews",
+    "title": "Ask HN: I'm Burned Out",
+    "url": "https://news.ycombinator.com/item?id=50808749",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T14:25:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "3934371e-5af1-456f-9e84-25d351251ac6",
+    "source": "ftworld",
+    "title": "Making second homes great again for billionaires",
+    "url": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
+    "summary": "DoJ attack on New York’s pied-à-terre tax carries risks for millions of ordinary homeowners",
+    "publishedAt": "2026-12-08T14:21:37.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/ecb-sets-may-2027-testing-campaign-pontes",
+    "source": "cointelegraph",
+    "title": "EZB setzt Test der DLT-Plattform Pontes für Mai 2027 an, während die Akzeptanz 34 Unternehmen erreicht",
+    "url": "https://cointelegraph.de/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Ein Upgrade Mitte 2027 wird die Abwicklung über die DLT des Eurosystems abschließen und die Abwicklungszeiten verlängern. Die Appia-Blaupause ist für einen späteren Zeitpunkt im Jahr 2028 vorgesehen.",
+    "publishedAt": "2026-12-08T14:20:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+    "source": "arstechnica",
+    "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+    "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+    "summary": "These have a few neat tricks, but none are worth the price of admission.",
+    "publishedAt": "2026-12-08T14:12:55.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004122698",
+    "source": "wsj-world",
+    "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+    "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
+    "summary": "Oil prices rebounded—with Brent crude climbing back above $90 a barrel—as traders weighed continued threats to energy shipments from the Middle East against expectations of a growing global supply surplus.",
+    "publishedAt": "2026-12-08T14:12:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "4002ff29-c14d-4ef2-bd78-a844d51e3b9b",
+    "source": "ftcompanies",
+    "title": "UK private school fined for taking fees from jailed Putin associate",
+    "url": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
+    "summary": "Royal Russell School in Croydon hit with £140,000 penalty for breaching UK sanctions",
+    "publishedAt": "2026-12-08T14:11:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "http://heise.de/-11550329",
+    "source": "heise",
+    "title": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+    "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "summary": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
+    "publishedAt": "2026-12-08T14:10:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58139",
+    "source": "bitcoinmagazine",
+    "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
+    "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
+    "summary": "Bitcoin Magazine\n\nBlock’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner\nBitkey, the bitcoin hardware wallet built by Block (XYZ), said Monday that an attacker gained access to customer order data tied to 8,708 email addresses through AfterShip, a third-party shipping and tracking provider. The company said its app, hardware, wallets and private keys were not affected. The attacker used AfterShip’s tracking and returns APIs, the […]\nThis post Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T14:08:25.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123308",
+    "source": "wsj-markets",
+    "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+    "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
+    "summary": "Qatar called the incident a serious escalation as persistent attacks on commercial vessels in the Persian Gulf put the region’s export recovery at risk.",
+    "publishedAt": "2026-12-08T14:05:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+    "source": "arstechnica",
+    "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+    "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+    "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+    "publishedAt": "2026-12-08T14:00:17.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "084a131b-ddaf-4cc2-9105-fc43d66080fc",
+    "source": "ftworld",
+    "title": "Economists expect Fed to make back-to-back rate increases",
+    "url": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1",
+    "summary": "Also in today’s newsletter, inside Donald Trump’s surprise pick for a new press secretary",
+    "publishedAt": "2026-12-08T14:00:07.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566339",
+    "source": "cnbc-top",
+    "title": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
+    "url": "https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html",
+    "summary": "Eric Mogelof, head of global client solutions at KKR, on why the long-term growth of alternative investments is likely to continue.",
+    "publishedAt": "2026-12-08T14:00:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051753",
+    "source": "theverge",
+    "title": "Roblox’s AI game-making tool is rolling out in the US",
+    "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+    "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier this year, initially making it [&#8230;]",
+    "publishedAt": "2026-12-08T14:00:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051859",
+    "source": "theverge",
+    "title": "Life360&#8217;s new Apple Watch app tracks kids who don’t have a smartphone",
+    "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+    "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in addition to the other people or pets in their Circle. The new app works on [&#8230;]",
+    "publishedAt": "2026-12-08T14:00:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58136",
+    "source": "bitcoinmagazine",
+    "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
+    "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
+    "summary": "Bitcoin Magazine\n\nTD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer\nAccording to TD Cowen, bitcoin’s quantum risk highlights the growing need for adaptable cryptographic infrastructure, creating investment opportunities in platforms that enable secure upgrades and asset migration.\nThis post TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T13:55:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/zcash-poll-near-unanimous-support-quantum-security-measures",
+    "source": "cointelegraph",
+    "title": "Zcash-Umfrage sieht nahezu einstimmige Unterstützung für Maßnahmen zur Quantensicherheit",
+    "url": "https://cointelegraph.de/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Zcash-Entwickler beschleunigen ihre Bemühungen, das Netzwerk vor kryptografischen Bedrohungen zu schützen, sind sich jedoch uneinig über die Rolle der ZEC-Inhaber bei der Bestimmung der Sicherheitsreaktion.",
+    "publishedAt": "2026-12-08T13:43:40.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123241",
+    "source": "wsj-markets",
+    "title": "Nvidia Shares Rise as Investors Embrace Extended Trading",
+    "url": "https://www.wsj.com/finance/stocks/nvidia-shares-rise-as-investors-embrace-extended-trading-0f1b14fc?mod=rss_markets_main",
+    "summary": "The stock climbed, retracing some of the last session’s losses amid heightened volumes as investors took advantage of new extended trading hours.",
+    "publishedAt": "2026-12-08T13:39:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566317",
+    "source": "cnbc-top",
+    "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+    "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+    "summary": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+    "publishedAt": "2026-12-08T13:35:52.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?post_type=vm_package&p=1051634",
+    "source": "theverge",
+    "title": "The Verge’s 2026 in review",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]",
+    "publishedAt": "2026-12-08T13:35:49.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216135.html",
+    "source": "golem",
+    "title": "Ubisoft: Rayman-Entwickler verstecken Protest gegen KI im Spiel",
+    "url": "https://www.golem.de/news/ubisoft-rayman-entwickler-verstecken-protest-gegen-ki-im-spiel-2612-216135.html",
+    "summary": "Mit einem Cheatcode l�sst sich in Rayman Legends Retold eine ungew�hnliche Sprachnachricht freischalten. (Rayman, KI)",
+    "publishedAt": "2026-12-08T13:35:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58132",
+    "source": "bitcoinmagazine",
+    "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
+    "url": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
+    "summary": "Bitcoin Magazine\n\nMicrosoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027\nMicrosoft President Brad Smith called for legal limits on private AI that can break encryption and asked Congress to pass frontier-model safety rules by mid-2027, warning that AI may pull the quantum threat to cryptography forward and could one day defeat post-quantum defenses too.\nThis post Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T13:32:21.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "30eb701a-727e-5504-9f87-cfb17c983071",
+    "source": "theblock",
+    "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+    "summary": "Explorer covers more than 9,700 stablecoins and tokenized real-world assets across more than 100 blockchain networks in 75 jurisdictions.",
+    "publishedAt": "2026-12-08T13:31:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "4a766982-2606-5eeb-92ca-52392b7f5487",
+    "source": "theblock",
+    "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+    "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+    "summary": "Block’s self-custody wallet unit Bitkey said an attacker accessed 8,708 customer emails through third-party shipping provider AfterShip.",
+    "publishedAt": "2026-12-08T13:12:08.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "b361c1e5-a24b-534f-9fca-b9602987d98d",
+    "source": "theblock",
+    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
+    "publishedAt": "2026-12-08T13:10:21.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566298",
+    "source": "cnbc-top",
+    "title": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
+    "url": "https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html",
+    "summary": "Tal Keinan, CEO of airplane hangar company Sky Harbour Group, talks about the merits of the airplane hangar business.",
+    "publishedAt": "2026-12-08T13:00:40.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+    "source": "ftmarkets",
+    "title": "Oracle bonds are too big to flail",
+    "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+    "summary": "Investors price this angel as fallen",
+    "publishedAt": "2026-12-08T13:00:03.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "fb100afd-afd8-42b1-9ae1-ba568141cebf",
+    "source": "ftcompanies",
+    "title": "Americans rushed to donate money to charity before Trump tax changes",
+    "url": "https://www.ft.com/content/fb100afd-afd8-42b1-9ae1-ba568141cebf?syn-25a6b1a6=1",
+    "summary": "Contributions to donor-advised funds rose 22% to $113bn last year, says a new report",
+    "publishedAt": "2026-12-08T13:00:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "edb12fca-f58b-43ff-a5d4-6df387aa4862",
+    "source": "ftcompanies",
+    "title": "AI is telling us the truth about cryptography",
+    "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+    "summary": "The technology will show us vulnerabilities but also what is secure and how to build defences",
+    "publishedAt": "2026-12-08T13:00:01.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
     "id": "WP-MKTW-0005376272",
     "source": "marketwatch",
     "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
@@ -108,6 +1070,18 @@
     ]
   },
   {
+    "id": "8ddddf49f94604e278d322133eb086d7577acff5a0e9082fa479ee44faedceec",
+    "source": "hackernews",
+    "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+    "url": "https://superspl.at/scene/5a0f9818",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T12:47:49.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f",
     "source": "ftworld",
     "title": "Bank of Korea head defends raising rates in face of AI boom",
@@ -213,6 +1187,19 @@
     "fetchedAt": "2026-12-08T13:06:02.749Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216129.html",
+    "source": "golem",
+    "title": "(g+) KI in der IT-Ausbildung: Wie Ausbilder KI nutzen, ohne das Lernen zu verlernen",
+    "url": "https://www.golem.de/news/ki-in-der-it-ausbildung-wie-ausbilder-ki-nutzen-ohne-das-lernen-zu-verlernen-2612-216129.html",
+    "summary": "Wie l�sst sich KI als Lernhilfe nutzen, ohne Wissensl�cken zu f�rdern? Ein IT-Trainer gibt Ausbildern und Lehrkr�ften Empfehlungen aus der Praxis. Ein Ratgebertext von Frank Hofmann (Ausbildung, KI)",
+    "publishedAt": "2026-12-08T12:30:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security",
+      "ai"
     ]
   },
   {
@@ -540,6 +1527,19 @@
     ]
   },
   {
+    "id": "https://www.golem.de/2612/216118.html",
+    "source": "golem",
+    "title": "KI-Kennzeichnung im Praxistest: Warum wir uns auf KI-Labels nicht verlassen k�nnen",
+    "url": "https://www.golem.de/news/ki-kennzeichnung-im-praxistest-warum-wir-uns-auf-ki-labels-nicht-verlassen-koennen-2612-216118.html",
+    "summary": "180 Uploads auf 13 Plattformen zeigen: Fehlen Herkunftsdaten, verschwindet auch das KI-Label. Ein fehlender Hinweis beweist daher keine Echtheit. Eine Recherche von Oliver Jessner (AI Act, Soziales Netz)",
+    "publishedAt": "2026-12-08T11:00:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://bitbo.io/news/bram-cohen-quantum-signatures/",
     "source": "bitbo",
     "title": "Bram Cohen Design Shrinks Post-Quantum Bitcoin Signatures by 41%",
@@ -681,6 +1681,19 @@
     "fetchedAt": "2026-12-08T13:06:02.749Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216123.html",
+    "source": "golem",
+    "title": "Anzeige: Google Pixel Watch 5 mit LTE g�nstig wie nie bei Amazon",
+    "url": "https://www.golem.de/news/anzeige-google-pixel-watch-5-mit-lte-guenstig-wie-nie-bei-amazon-2612-216123.html",
+    "summary": "Die Google Pixel Watch 5 mit Actua-360-Display, Gemini und Google-Apps gibt es in der LTE-Version zum neuen Tiefstpreis bei Amazon! (Google Pixel, Smartwatch)",
+    "publishedAt": "2026-12-08T10:21:02.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "security",
+      "ai"
     ]
   },
   {
@@ -5001,6 +6014,18 @@
     ]
   },
   {
+    "id": "f14a0ea640bf6348865c7576288b8432c5f3325603d7c9eb53fd8802ca567162",
+    "source": "hackernews",
+    "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+    "url": "https://www.nature.com/articles/s43247-025-02904-y",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T23:57:52.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "CRED-8674",
     "source": "wsj-markets",
     "title": "10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider",
@@ -5010,6 +6035,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "9e92023f9cf582376f92ad3443eda6ccc32d804ffbdeeb213b4d79bbe3f48409",
+    "source": "hackernews",
+    "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+    "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T22:10:00.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
     ]
   },
   {
@@ -5094,6 +6131,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "b969064b025ee125332cae4c044abdabfd4a066500ceb305a2d06ae95bc3399d",
+    "source": "hackernews",
+    "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+    "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T16:35:53.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
     ]
   },
   {
@@ -6531,6 +7580,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "2cad0f44fbfbdc8d6d1989c90ebd229e03f0de7a04f1849e8839e9f466e41368",
+    "source": "hackernews",
+    "title": "System Settings and its last mile problem",
+    "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-02T14:00:16.000Z",
+    "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
     ]
   },
   {
