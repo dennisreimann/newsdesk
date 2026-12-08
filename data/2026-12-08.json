@@ -1,5 +1,833 @@
 [
   {
+    "id": "https://bitcoinmagazine.com/?p=58165",
+    "source": "bitcoinmagazine",
+    "title": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
+    "url": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
+    "summary": "Bitcoin Magazine\n\nJordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks\nVisser-Labs founder Jordi Visser told Bitcoin Magazine TV that the Bitcoin community's response to the quantum threat has been \"shocking to me in terms of a good outcome,\" and that banks will have a much harder time adapting than bitcoin.\nThis post Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T20:46:31.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "cd9f9e29d88c59988364dab0ffc0ced205ea3af42e77d642bbb86351f8499649",
+    "source": "hackernews",
+    "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+    "url": "https://www.slcyber.io/research/nemesiis",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T20:40:56.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "3f7c2e53c085ee589c38ad780cc386ef1511f0aff3afb668040ae81c5e8f8454",
+    "source": "hackernews",
+    "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+    "url": "https://iis2bleed.com/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T20:40:13.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005387728",
+    "source": "marketwatch",
+    "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+    "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+    "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+    "publishedAt": "2026-12-08T20:40:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "4d686f872f0d22e96e8d291116b504d8467a6a9685d292371d8a822a8a8630e9",
+    "source": "hackernews",
+    "title": "What are OnlyFans creators really selling?",
+    "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T20:38:55.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052267",
+    "source": "theverge",
+    "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+    "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+    "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring [&#8230;]",
+    "publishedAt": "2026-12-08T20:31:25.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108565757",
+    "source": "cnbc-top",
+    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+    "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+    "publishedAt": "2026-12-08T20:29:54.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566695",
+    "source": "cnbc-top",
+    "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+    "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "publishedAt": "2026-12-08T20:26:50.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+    "source": "arstechnica",
+    "title": "US government loosens block on wind power approvals",
+    "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+    "summary": "The recent infrastructure law may be driving the approvals.",
+    "publishedAt": "2026-12-08T20:14:43.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "daf05628-7ab1-489d-8631-186ffdc69aa9",
+    "source": "ftworld",
+    "title": "MPs approve £3bn plan for first phase of Westminster restoration",
+    "url": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
+    "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
+    "publishedAt": "2026-12-08T20:08:17.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+    "source": "arstechnica",
+    "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+    "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+    "publishedAt": "2026-12-08T20:04:38.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108564758",
+    "source": "cnbc-top",
+    "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+    "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+    "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+    "publishedAt": "2026-12-08T20:00:01.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123833",
+    "source": "wsj-world",
+    "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+    "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+    "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
+    "publishedAt": "2026-12-08T19:57:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389109",
+    "source": "marketwatch",
+    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+    "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+    "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+    "publishedAt": "2026-12-08T19:56:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "source": "arstechnica",
+    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+    "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+    "publishedAt": "2026-12-08T19:53:50.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108566663",
+    "source": "cnbc-top",
+    "title": "White House communications director Steven Cheung to step down",
+    "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+    "summary": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
+    "publishedAt": "2026-12-08T19:52:18.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566606",
+    "source": "cnbc-top",
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+    "publishedAt": "2026-12-08T19:52:12.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566444",
+    "source": "cnbc-top",
+    "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+    "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+    "summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
+    "publishedAt": "2026-12-08T19:50:30.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "source": "arstechnica",
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "publishedAt": "2026-12-08T19:44:47.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388993",
+    "source": "marketwatch",
+    "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+    "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+    "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+    "publishedAt": "2026-12-08T19:43:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052234",
+    "source": "theverge",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+    "publishedAt": "2026-12-08T19:40:46.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "fc1b16f2-014f-572d-9185-497ebff86910",
+    "source": "theblock",
+    "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+    "summary": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+    "publishedAt": "2026-12-08T19:38:12.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566014",
+    "source": "cnbc-top",
+    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+    "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+    "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
+    "publishedAt": "2026-12-08T19:31:25.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58158",
+    "source": "bitcoinmagazine",
+    "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+    "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+    "summary": "Bitcoin Magazine\n\nAnthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements\nAnthropic has restricted Claude’s cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns.\nThis post Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-08T19:25:16.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "1dd6e999-c515-4a8b-ba9e-88f9a15ce81f",
+    "source": "ftmarkets",
+    "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+    "url": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+    "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
+    "publishedAt": "2026-12-08T19:25:06.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052220",
+    "source": "theverge",
+    "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+    "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer [&#8230;]",
+    "publishedAt": "2026-12-08T19:23:46.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "source": "arstechnica",
+    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "summary": "NYT wants all Grok models trained on its articles destroyed.",
+    "publishedAt": "2026-12-08T19:22:29.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
+    "source": "hackernews",
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T19:19:10.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+    "source": "bitcoinmagazine",
+    "title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
+    "url": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+    "summary": "▶\n\nBitcoin Magazine\n\nJordi Visser: Bitcoin & Crypto Are the Quantum High Ground\nQuantum fear won't stay with Bitcoin.\nThis post Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "publishedAt": "2026-12-08T19:18:13.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://bitbo.io/news/anthropic-claude-cryptography-safeguards/",
+    "source": "bitbo",
+    "title": "Anthropic Blocks Claude From Breaking Real-World Cryptography",
+    "url": "https://bitbo.io/news/anthropic-claude-cryptography-safeguards/",
+    "summary": "Anthropic on Tuesday expanded its cyber safeguards to stop its Claude artificial intelligence models from advancing methods to “break widely used cryptography deployed in real-world systems.”\nJoint disclosure with OpenAI\nThe update follows a rare joint statement on Saturday from Anthropic and its chief rival, OpenAI, in which both companies said their models had found weaknesses in some of the cryptography that protects the internet.\nThe companies said their findings “aren’t an immediate threat to the public,” but the disclosure still rattled experts and researchers across the tech sector.\nSam McCandlish, Anthropic’s chief architect, wrote in a post on X:\n“AI’s capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.”\nSafeguards live across Claude models\nAnthropic said the expanded safeguards are now live across its Claude Opus 5.5, Fable 5.2 and Mythos 5.2 models.\nAccording to the company, users should still be able to fix outdated cipher suites and update code to follow existing best practices.\nGovernment urges post-quantum shift\nLate last month, Anthropic released a set of theoretical papers on lattice cryptography, a complex encryption method involving quantum computers.\nThe company stressed at the time that its results did not “have practical, real-world consequences for today’s security systems.”\nDays later, however, the National Security Agency and the Cybersecurity and Infrastructure Security Agency issued a joint statement urging an immediate transition to post-quantum cryptography.\nThe agencies said leading AI companies had engaged with the government to “responsibly disclose” discoveries that impact the security of “some cryptographic systems currently in use.”\nThe statement said:\n“This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.”",
+    "publishedAt": "2026-12-08T19:15:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "643a12f1-a6e4-53a5-998e-97ef756b7cd7",
+    "source": "theblock",
+    "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+    "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "summary": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+    "publishedAt": "2026-12-08T19:14:01.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005384677",
+    "source": "marketwatch",
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+    "publishedAt": "2026-12-08T19:12:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388849",
+    "source": "marketwatch",
+    "title": "4 reasons inflation may have peaked",
+    "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+    "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+    "publishedAt": "2026-12-08T19:05:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "389246e0-190a-5d0f-b700-cb438d186e44",
+    "source": "theblock",
+    "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+    "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+    "publishedAt": "2026-12-08T18:56:21.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "92e6144a804c8abd6e75265339fa4bbd4d0ed6198b308f8eb6f09cb3909c5cda",
+    "source": "hackernews",
+    "title": "A.I. may threaten vital tool for digital security, NSA fears",
+    "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T18:55:56.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052007",
+    "source": "theverge",
+    "title": "A data center trade group set new standards for companies",
+    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
+    "publishedAt": "2026-12-08T18:46:52.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005384730",
+    "source": "marketwatch",
+    "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+    "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+    "publishedAt": "2026-12-08T18:44:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "e0ff2f9f-2977-4d36-90fd-362a5db70122",
+    "source": "ftcompanies",
+    "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+    "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+    "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules",
+    "publishedAt": "2026-12-08T18:42:58.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "fee70276-92d9-4a2d-a028-aa1a07c632df",
+    "source": "ftworld",
+    "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+    "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+    "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
+    "publishedAt": "2026-12-08T18:34:51.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389177",
+    "source": "marketwatch",
+    "title": "The right — and wrong — reasons to buy value stocks in 2027",
+    "url": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+    "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn’t mean much for what’ll happen next year.",
+    "publishedAt": "2026-12-08T18:30:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389185",
+    "source": "marketwatch",
+    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+    "publishedAt": "2026-12-08T18:30:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388684",
+    "source": "marketwatch",
+    "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+    "url": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+    "summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
+    "publishedAt": "2026-12-08T18:29:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "92b75645-63b1-42e2-8896-c9a772fdc241",
+    "source": "ftworld",
+    "title": "America’s demographic turning point",
+    "url": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
+    "summary": "Negative net immigration threatens US labour supply, productivity and tax revenues",
+    "publishedAt": "2026-12-08T18:23:52.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052098",
+    "source": "theverge",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+    "publishedAt": "2026-12-08T18:21:20.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052113",
+    "source": "theverge",
+    "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+    "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+    "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
+    "publishedAt": "2026-12-08T18:14:38.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "90fd63b5-b68b-4a38-bbc5-f0eee85bdbee",
+    "source": "ftworld",
+    "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
+    "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+    "summary": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
+    "publishedAt": "2026-12-08T18:12:40.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "2e6a78c0-b78f-58ba-9082-1e2bf99b653a",
+    "source": "theblock",
+    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+    "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+    "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
+    "publishedAt": "2026-12-08T18:09:18.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "908eaa19-36c4-443a-9bbb-63083a7e97bf",
+    "source": "ftmarkets",
+    "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+    "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+    "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+    "publishedAt": "2026-12-08T18:01:06.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005387727",
+    "source": "marketwatch",
+    "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitbo.io/news/glassnode-bitcoin-record-losses/",
+    "source": "bitbo",
+    "title": "Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever",
+    "url": "https://bitbo.io/news/glassnode-bitcoin-record-losses/",
+    "summary": "Glassnode said in its latest weekly report that a warning about the cryptography behind Bitcoin’s keys became a crisis of faith in Bitcoin itself, sending price below the Realized Price for the first time this cycle.\nA warning about the keys\nOn Dec. 2, US security agencies said that AI companies had found weaknesses in some of the cryptography in use, without naming which.\nThe next day, Cloudflare’s chief executive told users to assume that RSA and elliptic-curve keys are at risk, though he softened the warning within hours.\nBy the time Anthropic and OpenAI said on Dec. 5 that the findings are no immediate threat, bitcoin had already made its low near $41K.\nGlassnode wrote in the report:\n“Bitcoin lost about 27% over three days, its deepest three-day fall since March 2020.”\nBitcoin’s one-week realized volatility jumped to 145%, the highest since the China mining ban in 2021.\nYounger holders did the selling\nEntity-Adjusted Realized Loss reached $16.4B in the seven days to Dec. 6, the largest ever.\nLong-term holder supply fell by 344K BTC in five days, faster than ever, although part of that drop reflects coins moved to fresh wallets rather than sales.\nGlassnode noted:\n“Stories of panic among early holders circulated. The data tells a calmer story.”\nOf 401K BTC of coins older than five years that moved during the crash, only 56K changed owner, while most were reshuffled by Binance rotating its cold wallets as a quantum precaution.\nThe sellers were mostly holders who bought in 2024 and 2025.\nLeverage has not reset\nExchanges took in 67K BTC more than they sent out in the three days to Dec. 5, the largest net inflow since July 2022, though flows have been about even since the low.\nThe report said:\n“In six past crashes since 2021, futures traders cut their positions: four days after the crash day, open interest counted in BTC was down 16% at the median. This time, price fell as far, but open interest is up 9%.”\nGlassnode leans neutral while price chops between the $41K intraday low and the Realized Price, now near $51.7K.\nDeep value territory\nPrice closed below the Realized Price on Dec. 4, and Glassnode pointed to how that has played out before:\n“In the past, price was higher two years after every daily close under the Realized Price.”",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052003",
+    "source": "theverge",
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "source": "arstechnica",
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+    "publishedAt": "2026-12-08T17:53:05.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "a0bc238f53fc8d13a658c08fadf902a2fc4e6eb97c9d0be79fee6e8ae7bf65a8",
+    "source": "hackernews",
+    "title": "Copilot Fusion",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:50:55.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216152.html",
+    "source": "golem-security",
+    "title": "Anzeige: IT-Sicherheit: Bei Cyberangriffen richtig reagieren",
+    "url": "https://www.golem.de/news/anzeige-it-sicherheit-bei-cyberangriffen-richtig-reagieren-2612-216152.html",
+    "summary": "Bei Cyberangriffen sind die ersten Ma�nahmen entscheidend. Ein Workshop der Golem Karrierewelt vermittelt Incident Response und IT-Forensik f�r den Ernstfall. (Golem Karrierewelt, Sicherheitsl�cke)",
+    "publishedAt": "2026-12-08T17:45:02.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "91a5f66e-bc0c-4995-a20d-938c441cd510",
+    "source": "ftworld",
+    "title": "Churchill portrait thief seeks leniency from Canadian court",
+    "url": "https://www.ft.com/content/91a5f66e-bc0c-4995-a20d-938c441cd510?syn-25a6b1a6=1",
+    "summary": "‘The Roaring Lion’ was stolen from an Ottawa hotel in 2022",
+    "publishedAt": "2026-12-08T17:44:08.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+    "source": "arstechnica",
+    "title": "A tale of two production designs: Ramayana and Whalefall",
+    "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+    "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
+    "publishedAt": "2026-12-08T17:42:47.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052061",
+    "source": "theverge",
+    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+    "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+    "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to Variety, and involves Cenat producing livestreamed events with an exclusive, one-week streaming window on Twitch and Prime Video. With more than [&#8230;]",
+    "publishedAt": "2026-12-08T17:36:25.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitbo.io/news/sec-broker-dealer-crypto-rules/",
+    "source": "bitbo",
+    "title": "SEC Proposes Crypto Custody Rules Modeled on Stocks and Bonds",
+    "url": "https://bitbo.io/news/sec-broker-dealer-crypto-rules/",
+    "summary": "The U.S. Securities and Exchange Commission on Tuesday proposed changes to broker-dealer requirements for crypto assets, aiming to bring custody and capital rules closer to those that already govern stocks and bonds.\nCustomer crypto kept separate\nUnder the proposal, broker-dealers would be required to segregate customer crypto from the firm’s own assets.\nFirms would also have to hold more capital to protect against price swings in the crypto they hold for clients.\nTogether, the two changes would put crypto custody on a footing much closer to how broker-dealers treat traditional securities.\nTokenized securities stay under existing rules\nTokenized securities would not get a separate framework of their own.\nInstead, the SEC said they would fall under its existing rules for securities.\nThat leaves the new custody and capital provisions aimed at crypto assets that are not securities.\nAtkins sees a clear path for brokers\nIn a statement, SEC Chair Paul Atkins said the proposed rules:\n“provide a clear pathway for broker-dealers to custody non-security crypto assets on behalf of their customers.”\nMarket backdrop\nThe proposal lands during a rough stretch for the market, with Reuters reporting that bitcoin has steadied above a near-three-year low.\nEven so, worries over AI risks persist, according to the same report.",
+    "publishedAt": "2026-12-08T17:30:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://bitbo.io/news/labor-department-401k-bitcoin-rule/",
+    "source": "bitbo",
+    "title": "Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25%",
+    "url": "https://bitbo.io/news/labor-department-401k-bitcoin-rule/",
+    "summary": "The U.S. Department of Labor on Tuesday finalized a rule that allows 401(k) retirement plans to include crypto alongside a range of other alternative investments.\nWhat the rule allows\nThe so-called alternative assets now open to employer-provided retirement plans include actively managed funds that hold a stake in digital assets such as bitcoin.\nReal estate, infrastructure projects, commodities and hedge funds are also among the new investment options covered by the rule.\nU.S. Secretary of Labor Keith Sonderling said in a statement:\n“For the first time, we’re opening the door for everyday Americans to access the same private market investment opportunities that have traditionally only been available to pension plans and accredited investors.”\nFor the crypto sector, the move opens up a market of almost $11 trillion in current 401(k) assets.\nFrom executive order to final rule\nThe Labor Department’s work began in response to a 2025 executive order from President Donald Trump that called for democratizing access to alternative investments.\nAccording to its text, the final rule “clarifies, and provides a safe harbor for, a fiduciary’s duty of prudence under the Employee Retirement Income Security Act of 1974.”\nThe rule was originally proposed in March.\nRule lands during a sharp selloff\nSome who commented on the earlier proposal raised concerns about digital asset volatility, and the final rule arrives as bitcoin and other crypto assets fall sharply.\nBitcoin has dropped around 25% in the past seven days, following concerns that artificial intelligence may have found ways of breaching the encryption that underpins most cryptocurrencies.\nWhen the rule was first proposed, bitcoin was trading at $68,228, and it now sits below $46,000.\nWarren criticizes the move\nSen. Elizabeth Warren, the Democrat poised to take over the Senate Banking Committee, criticized the new rule in a statement:\n“Today, Donald Trump and his administration granted private equity billionaires their greatest wish: access to Americans’ retirement accounts.”",
+    "publishedAt": "2026-12-08T17:30:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+    "source": "arstechnica",
+    "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+    "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+    "publishedAt": "2026-12-08T17:23:27.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "b9e464bb-13f6-589b-be95-e5599f5749c6",
+    "source": "theblock",
+    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
+    "publishedAt": "2026-12-08T17:21:09.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "bca5bf63b0e2abb5a0fdc4b83f572047b4127302576a709f33b6c5171d78106f",
+    "source": "hackernews",
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:19:39.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "716bb1eea0d07c5b98ac65a4dbcd21aa4f75ffb40278bd4d8fa1a814452e6fb4",
+    "source": "hackernews",
+    "title": "Frank Miller, Comic Book Titan, Dies at 69",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:15:28.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "source": "arstechnica",
+    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+    "publishedAt": "2026-12-08T17:14:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
+    "source": "hackernews",
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:03:55.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004123345",
+    "source": "wsj-world",
+    "title": "I Went to the High Arctic as Russia’s War With Ukraine Hits the Region",
+    "url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews",
+    "summary": "Watch WSJ’s Matthew Luxmoore travel to Svalbard, the Norwegian archipelago now caught up in a legal campaign to make Moscow pay for its invasion.",
+    "publishedAt": "2026-12-08T17:01:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
+    "source": "hackernews",
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:00:16.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1051620",
+    "source": "theverge",
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
+    "publishedAt": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "22407ea86eed673aada4637a10b287b8e8abbaa18dcc8803373bdd14b71896c5",
+    "source": "hackernews",
+    "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T16:59:41.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "108566500",
     "source": "cnbc-top",
     "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
@@ -84,6 +912,30 @@
     ]
   },
   {
+    "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "source": "thehackernews",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+    "publishedAt": "2026-12-08T16:41:03.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "076e31594d4c44b1f4787e9faf54977ebf2ebbea95b00867154ee2ce201f7468",
+    "source": "hackernews",
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T16:36:12.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "810e7bac-de35-542d-adc3-4f14bbe97035",
     "source": "theblock",
     "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
@@ -115,6 +967,18 @@
     "summary": "Canada’s antitrust watchdog said it secured a court order to expand a probe of GFL Environmental’s $4.5 billion purchase of Secure Waste Infrastructure.",
     "publishedAt": "2026-12-08T16:29:00.000Z",
     "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566404",
+    "source": "cnbc-top",
+    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
+    "publishedAt": "2026-12-08T16:27:27.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
     "categories": [
       "macro"
     ]
@@ -733,6 +1597,18 @@
     ]
   },
   {
+    "id": "9726055b839f1645f1367262dd5ad663859af0d0907fb782fa4bb868e8efbdb8",
+    "source": "hackernews",
+    "title": "Every infra tool eventually hosts a Minecraft server",
+    "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T14:01:33.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
     "source": "arstechnica",
     "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
@@ -875,6 +1751,18 @@
     "fetchedAt": "2026-12-08T17:00:20.156Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "source": "thehackernews",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+    "publishedAt": "2026-12-08T13:31:48.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "security"
     ]
   },
   {
@@ -1070,6 +1958,18 @@
     ]
   },
   {
+    "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "source": "thehackernews",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+    "publishedAt": "2026-12-08T12:50:20.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
     "id": "8ddddf49f94604e278d322133eb086d7577acff5a0e9082fa479ee44faedceec",
     "source": "hackernews",
     "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
@@ -1077,6 +1977,18 @@
     "summary": "Comments",
     "publishedAt": "2026-12-08T12:47:49.000Z",
     "fetchedAt": "2026-12-08T17:00:20.156Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "d41cf6f493c765af4cb0f5a9f3794a682a6d859e8cd17f2622830cf2855a8841",
+    "source": "hackernews",
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "url": "https://github.com/riseandignite/minimail",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T12:47:36.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
     "categories": [
       "ai"
     ]
@@ -2183,6 +3095,18 @@
     "fetchedAt": "2026-12-08T09:00:19.052Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "b43a78d86dc23f991f41332be2d2ffd3d6dd28db1ea5ae14bb4c2285e03f89f8",
+    "source": "hackernews",
+    "title": "The New Autodidacts",
+    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T05:33:10.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
     ]
   },
   {
@@ -6122,6 +7046,18 @@
     ]
   },
   {
+    "id": "e4e12795eeefb3a2536c7dcdb56aca6089bbbc3b34d3b67f9aa6f0456193fff3",
+    "source": "hackernews",
+    "title": "Vagueposting is fueling encryption panic",
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T18:11:54.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
     "source": "thehackernews",
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -6213,6 +7149,18 @@
     "summary": "Comments",
     "publishedAt": "2026-12-05T13:28:06.000Z",
     "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "26edf30278d560a7202b1a1d4d2634496cce9106a9ae63ae5b415bb7f3946e67",
+    "source": "hackernews",
+    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T13:10:58.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
     "categories": [
       "ai"
     ]
@@ -6551,6 +7499,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "fd94ea7409521a1e78779d007695e35cedb24863bd9cc11b917173b14a6f87c3",
+    "source": "hackernews",
+    "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-04T19:08:07.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
     ]
   },
   {
@@ -7580,6 +8540,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "429519142976e2642005b8e03bf7aa1cd47b240fcf22e3657a56c7f7d8af0271",
+    "source": "hackernews",
+    "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+    "url": "https://shahidhussain.com/projects/platen-reader/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-02T14:11:38.000Z",
+    "fetchedAt": "2026-12-08T21:00:17.756Z",
+    "categories": [
+      "ai"
     ]
   },
   {
