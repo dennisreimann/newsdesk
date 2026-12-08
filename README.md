@@ -65,6 +65,29 @@ Wire-Ausfälle melden sich über die GitHub-Actions-Failure-Benachrichtigungen
 (E-Mail an den Repo-Owner, standardmäßig aktiv). Zusätzlich sendet der
 Run-Fehler in den Actions-Logs die Ursache mit.
 
+### Externer Trigger (wenn GitHub-Schedule stumm bleibt)
+
+Beobachtet: Auf frisch angelegten Repos liefert GitHub Schedule-Events teils
+erst nach einem Tag — oder gar nicht. Fallback: `scripts/trigger-wire.sh`
+löst den Wire-Workflow über die Dispatch-API aus und verhält sich exakt wie
+der Cron (Slot-Guard, idempotent, „already-published“-Überspringung), darf
+also bedenkenlos im 30-Minuten-Takt laufen. Token: Fine-grained PAT (nur
+dieses Repo, Berechtigung „Actions: write“), z. B. in
+`~/.config/newsdesk/trigger-token` — oder ohne eigenes PAT einfach mit `gh`
+angemeldet sein (Script nutzt dann `gh auth token`).
+
+Lokaler Cron (gleicher Takt wie der GitHub-Cron):
+
+```cron
+13,43 * * * *  /pfad/zu/newsdesk/scripts/trigger-wire.sh >> ~/.newsdesk-trigger.log 2>&1
+```
+
+Ohne eigenen Rechner: ein Webscheduler wie cron-job.org mit Methode POST,
+URL `https://api.github.com/repos/dennisreimann/newsdesk/actions/workflows/wire.yml/dispatches`,
+Headern `Authorization: Bearer <PAT>`, `Accept: application/vnd.github+json`,
+`Content-Type: application/json`, Body `{"ref":"main","inputs":{"force":"false"}}`
+— alle 30 Minuten.
+
 ### Lokal
 
 ```bash
