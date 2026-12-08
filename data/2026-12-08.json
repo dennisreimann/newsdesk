@@ -1,5 +1,302 @@
 [
   {
+    "id": "https://www.golem.de/2612/216117.html",
+    "source": "golem",
+    "title": "S�dkorea: Gro�er Cloudanbieter �ber L�cke in Nvidia-Treiber gehackt",
+    "url": "https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html",
+    "summary": "Ein Cyberangriff trifft NHN Cloud, einen der gr��ten Cloud-Anbieter S�dkoreas. Angriffspunkt war nach Unternehmensangaben ein GPU-Treiber von Nvidia. (Sicherheitsl�cke, Grafikkarten)",
+    "publishedAt": "2026-12-08T08:59:02.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4927",
+    "source": "cybersecurity",
+    "title": "Synology MailPlus Server: Kritische Lücke CVE-2026-13136 ermöglicht Dateizugriff und DoS",
+    "url": "https://cybersecurity-news.de/synology-mailplus-server-cve-2026-13136/",
+    "summary": "Kurzfassung Synology MailPlus Server weist mit CVE-2026-13136 eine kritische Schwachstelle auf, die mit CVSS 10.0 bewertet ist. Betroffen sind MailPlus-Server-Versionen vor 4.0.1-21663 und 4.0.1-31663. Ein Angreifer kann aus der Ferne […]",
+    "publishedAt": "2026-12-08T08:54:41.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216115.html",
+    "source": "golem",
+    "title": "Hetzner Inference API: Open-Weight-KI-Modelle aus europ�ischen Rechenzentren",
+    "url": "https://www.golem.de/news/hetzner-inference-api-open-weight-ki-modelle-aus-europaeischen-rechenzentren-2612-216115.html",
+    "summary": "Nach einem Testlauf im August macht Hetzner aus seinem KI-Inferenz-Experiment ein regul�res Produkt. (KI, API)",
+    "publishedAt": "2026-12-08T08:47:01.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216116.html",
+    "source": "golem",
+    "title": "KI: New York Times verklagt Musks KI-Unternehmen wegen Grok",
+    "url": "https://www.golem.de/news/ki-new-york-times-verklagt-musks-ki-unternehmen-wegen-grok-2612-216116.html",
+    "summary": "Die New York Times wirft SpaceXSI vor, Millionen Artikel unerlaubt f�r Grok genutzt zu haben. Sie fordert Milliarden US-Dollar an Schadensersatz. (Urheberrecht, KI)",
+    "publishedAt": "2026-12-08T08:37:01.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004122711",
+    "source": "wsj-world",
+    "title": "China’s Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
+    "url": "https://www.wsj.com/world/china/chinas-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech-cc1b4537?mod=rss_worldnews",
+    "summary": "Chinese leaders have once again pledged to support consumption and stabilize the real-estate sector, but analysts believe Beijing’s real focus remains on building technological prowess.",
+    "publishedAt": "2026-12-08T08:32:00.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216092.html",
+    "source": "golem",
+    "title": "Cyberattacke auf Berlin: Was die neue Regierung f�r mehr Cybersicherheit tun sollte",
+    "url": "https://www.golem.de/news/cyberattacke-auf-berlin-was-die-neue-regierung-fuer-mehr-cybersicherheit-tun-sollte-2612-216092.html",
+    "summary": "Mehrere Terabyte vertraulicher Daten wurden in Berlin erbeutet. Sicherheitsexperte Manuel Atug erkl�rt, was die n�chste Landesregierung anders machen muss. Ein Interview von Friedhelm Greis (Security, Server)",
+    "publishedAt": "2026-12-08T08:26:02.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216114.html",
+    "source": "golem",
+    "title": "Klage in den USA: Delta soll individuelle Flugpreise per KI berechnen",
+    "url": "https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html",
+    "summary": "Acht Personen verklagen Delta. Die Airline soll pers�nliche Daten in KI-Preissysteme eingespeist haben. (KI, Datenschutz)",
+    "publishedAt": "2026-12-08T08:16:02.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "af7fee6a-acdf-5da0-832b-aaaa1ce4f5af",
+    "source": "theblock",
+    "title": "DBS launches tokenized physical gold from as little as 1 gram",
+    "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+    "publishedAt": "2026-12-08T08:15:56.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566117",
+    "source": "cnbc-top",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+    "publishedAt": "2026-12-08T07:53:49.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "source": "thehackernews",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+    "publishedAt": "2026-12-08T07:44:42.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/ionic-digital-sells-bitcoin-data-center-push",
+    "source": "cointelegraph",
+    "title": "Ionic Digital verkauft verbleibende Bitcoin für 175 Mio. US-Dollar, um Ausbau von Rechenzentren zu finanzieren",
+    "url": "https://cointelegraph.de/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Ionic Digital verkaufte seine Bitcoin zu einem Durchschnittspreis von 58.446 US-Dollar pro BTC und plant, den Nettoerlös zu nutzen, um die Entwicklung von Rechenzentren im Laufe des Jahres 2027 voranzutreiben.",
+    "publishedAt": "2026-12-08T07:43:49.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216113.html",
+    "source": "golem",
+    "title": "Interoperable Context: KI-Agenten sollen ihr Wissen teilen",
+    "url": "https://www.golem.de/news/interoperable-context-ki-agenten-sollen-ihr-wissen-teilen-2612-216113.html",
+    "summary": "Arbeitswissen soll von einem KI-Agenten zum anderen wandern. Chatverl�ufe z�hlen allerdings nicht dazu. (KI, Microsoft)",
+    "publishedAt": "2026-12-08T07:42:01.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "4fbe777a-ab7d-527f-9583-f0ac59a5dee1",
+    "source": "theblock",
+    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+    "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+    "publishedAt": "2026-12-08T07:38:25.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216111.html",
+    "source": "golem",
+    "title": "Keine Anmeldung n�tig: Kritische Teamviewer-L�cke erm�glicht Schadcodeausf�hrung",
+    "url": "https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html",
+    "summary": "Alle g�ngigen Teamviewer-Clients f�r Windows, Linux, MacOS, iOS und Android gelten als anf�llig. Der Hersteller r�t dringend zum Update. (Sicherheitsl�cke, Fernwartung)",
+    "publishedAt": "2026-12-08T07:32:01.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "c31f2ba0-5393-438f-9da2-4ce188b22548",
+    "source": "ftworld",
+    "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
+    "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+    "summary": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
+    "publishedAt": "2026-12-08T07:30:30.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566134",
+    "source": "cnbc-top",
+    "title": "Treasury yields little changed ahead of Fed’s December meeting ",
+    "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+    "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
+    "publishedAt": "2026-12-08T07:17:47.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004122646",
+    "source": "wsj-markets",
+    "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike",
+    "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+    "summary": "Treasury yields were stable to marginally lower in Asian trade as market participants were pondering the Federal Reserve’s monetary policy outlook.",
+    "publishedAt": "2026-12-08T07:09:00.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "b76fe692c33c4fce25f9512d4f062477a0ba78c7a5daee4918c57574e7017335",
+    "source": "hackernews",
+    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T07:00:38.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216107.html",
+    "source": "golem",
+    "title": "Nvidia-Skandal: Nvidia-Chefjurist widerspricht Huangs vereidigten Aussagen",
+    "url": "https://www.golem.de/news/nvidia-skandal-nvidia-chefjurist-widerspricht-huangs-vereidigten-aussagen-2612-216107.html",
+    "summary": "Der Nvidia-Chefjurist Tim Teter widerspricht dem Nvidia-CEO Jensen Huang bei den Themen China-Reisen, Megaspeed und Chiplieferungen. (Nvidia, KI)",
+    "publishedAt": "2026-12-08T06:43:01.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "108566107",
+    "source": "cnbc-top",
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+    "publishedAt": "2026-12-08T06:31:53.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd",
+    "source": "ftmarkets",
+    "title": "Gold, the anti-robot trade?",
+    "url": "https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1",
+    "summary": "Plus, the demise of the Musk merger and the Jensen bounce",
+    "publishedAt": "2026-12-08T06:30:06.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216105.html",
+    "source": "golem",
+    "title": "Anzeige: KI-Souver�nit�t bei Modellwahl und Betrieb",
+    "url": "https://www.golem.de/news/anzeige-ki-souveraenitaet-bei-modellwahl-und-betrieb-2612-216105.html",
+    "summary": "KI-Souver�nit�t verlangt Entscheidungen �ber Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen Lizenzen und Betriebsmodelle bewerten. (Golem Karrierewelt, Server-Applikationen)",
+    "publishedAt": "2026-12-08T06:15:02.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "source": "thehackernews",
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
+    "publishedAt": "2026-12-08T06:10:57.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "aec0055d-9123-4885-a4b0-45ffb0521e34",
+    "source": "ftworld",
+    "title": "US, Ukraine and Europe ‘aligned’ on Russia talks, claims Rutte",
+    "url": "https://www.ft.com/content/aec0055d-9123-4885-a4b0-45ffb0521e34?syn-25a6b1a6=1",
+    "summary": "Also in this newsletter: Europeans are wary of Trump, Putin — and von der Leyen",
+    "publishedAt": "2026-12-08T06:00:06.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
     "id": "https://cointelegraph.de/news/what-happened-in-crypto-today",
     "source": "cointelegraph",
     "title": "Das geschah heute in der Kryptowelt",
@@ -7,6 +304,18 @@
     "summary": "Sie möchten wissen, was heute in der Kryptowelt passiert ist? Hier finden Sie die neuesten Nachrichten zu täglichen Trends und Ereignissen, die den Bitcoin-Kurs, die Blockchain, DeFi, Web3 und die Kryptoregulierung beeinflussen.",
     "publishedAt": "2026-12-08T06:00:00.000Z",
     "fetchedAt": "2026-12-08T06:02:54.029Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "6d5734ef-9c8e-5e4a-8ccd-c61bf408a3a4",
+    "source": "theblock",
+    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+    "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+    "publishedAt": "2026-12-08T05:40:00.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
     "categories": [
       "bitcoin"
     ]
@@ -1003,6 +1312,18 @@
     "summary": "Comments",
     "publishedAt": "2026-12-07T23:38:36.000Z",
     "fetchedAt": "2026-12-08T06:02:54.029Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "152709a7adbf3240773a6ddb5bba8fe5e6a45ba5e427d32b1b508305fe9bac6e",
+    "source": "hackernews",
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "summary": "Comments",
+    "publishedAt": "2026-12-07T23:34:06.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
     "categories": [
       "ai"
     ]
@@ -3154,6 +3475,18 @@
     ]
   },
   {
+    "id": "3e2c794db80318d3db27640cbd96a26c70df73c87086a2190ef72e78a67ba4c4",
+    "source": "hackernews",
+    "title": "So all software is free as in money now?",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-07T08:43:46.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "https://cointelegraph.de/markets/bitcoin-etf-assets-56-billion-quantum-fears",
     "source": "cointelegraph",
     "title": "Bitcoin-ETF-Vermögen sinkt binnen einer Woche um 21 % wegen Quanten- und KI-Sorgen",
@@ -3816,6 +4149,18 @@
     ]
   },
   {
+    "id": "1fa9dce91a5efb9ad6875c56ab3b8563fa7b6099bbb92b0cb736f10b6e894db8",
+    "source": "hackernews",
+    "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+    "url": "https://est900.com/writeup",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T19:27:44.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004112589",
     "source": "wsj-world",
     "title": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
@@ -3912,6 +4257,18 @@
     ]
   },
   {
+    "id": "fea2763150988f7fa1cfcf198fbbfc0ec2d244ae53e5c8fb5baaa5955a5dd140",
+    "source": "hackernews",
+    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+    "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T13:28:06.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
     "source": "arstechnica",
     "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -3993,6 +4350,18 @@
     "fetchedAt": "2026-12-08T06:02:54.029Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "1f92a6c7b12e5943997abd8bd932051790d73c52855b32a806932c936a9c6806",
+    "source": "hackernews",
+    "title": "What kind of facilities does the Internet Archive have and how is it operated?",
+    "url": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T09:26:13.000Z",
+    "fetchedAt": "2026-12-08T09:00:19.052Z",
+    "categories": [
+      "ai"
     ]
   },
   {

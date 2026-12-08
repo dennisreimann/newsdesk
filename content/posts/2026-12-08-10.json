@@ -1,0 +1,139 @@
+{
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-08T10:00:19+01:00",
+  "headline": "KI-Klagen, Teamviewer-Lücke und Chip-Schmuggel",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47794,
+      "unit": "$",
+      "changePct": -1.584318551589667,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0864959419376568,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3774.47998,
+      "unit": "$",
+      "changePct": -0.0899949999813161,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 86.72,
+      "unit": "$",
+      "changePct": 4.772260480850553,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": -1.3779527559055174,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7222.54,
+      "unit": "$",
+      "changePct": -1.0213688507853118,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2408609553,
+      "unit": "%",
+      "changePct": -1.2993116398768345,
+      "source": "ecb",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25938.87,
+      "unit": "€",
+      "changePct": 0.5407498480582402,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    }
+  ],
+  "items": [
+    {
+      "title": "Klage in den USA: Delta soll individuelle Flugpreise per KI berechnen",
+      "summary": "Acht Personen verklagen Delta. Der Airline wird vorgeworfen, persönliche Daten in KI-Preissysteme eingespeist zu haben.\n\nQuellen: https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html",
+      "sources": [
+        "https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Kritische Teamviewer-Lücke ermöglicht Schadcodeausführung ohne Anmeldung",
+      "summary": "Alle gängigen Teamviewer-Clients für Windows, Linux, MacOS, iOS und Android gelten als anfällig. Der Hersteller rät dringend zum Update.\n\nQuellen: https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html",
+      "sources": [
+        "https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "New York Times verklagt SpaceX wegen angeblicher Grok-Urheberrechtsverletzungen",
+      "summary": "Die Klage gegen Elon Musks Unternehmen folgt einer ähnlichen Beschwerde des Verlags gegen OpenAI und Microsoft.\n\nQuellen: https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Chinesische Schmuggler umgehen US-Chipkontrollen über Europa",
+      "summary": "Die US-Kampagne gegen illegalen Handel über Südostasien hat Beijings Technologiesektor dazu gezwungen, die KI-Rechenkapazitäten anderweitig zu sichern. Schmuggler verlagern die Routen nach Europa.\n\nQuellen: https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1 https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1",
+        "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Energiebedarf von US-Rechenzentren treibt juristische Arbeit",
+      "summary": "Engpässe in der Stromnetz-Versorgung erfordern komplexe Verhandlungen, um KI-Projekte mit Energie zu versorgen. Das treibt die Nachfrage nach juristischer Begleitung.\n\nQuellen: https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Buchbranche in Aufruhr wegen KI-Erkennungstool Pangram",
+      "summary": "Kontroversen um den Einsatz des KI-Erkennungstools Pangram breiten sich in den sozialen Medien aus. Die Branche ist in dem Streit gespalten.\n\nQuellen: https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Südkorea: Chancen jenseits der Chipkonzerne",
+      "summary": "Der Schiffbau gilt als vielversprechende Branche, die Anleger bislang weitgehend übersehen haben.\n\nQuellen: https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979261
+}

@@ -172,5 +172,66 @@
         "changePct": -0.45429465488036075
       }
     ]
+  },
+  {
+    "dateISO": "2026-12-08T10:00:19+01:00",
+    "slot": "10",
+    "quotes": [
+      {
+        "symbol": "BTC",
+        "label": "Bitcoin",
+        "value": 47794,
+        "unit": "$",
+        "changePct": -1.584318551589667
+      },
+      {
+        "symbol": "EURUSD",
+        "label": "EUR/USD",
+        "value": 1.0864959419376568,
+        "changePct": 0
+      },
+      {
+        "symbol": "GOLD",
+        "label": "Gold",
+        "value": 3774.47998,
+        "unit": "$",
+        "changePct": -0.0899949999813161
+      },
+      {
+        "symbol": "WTI",
+        "label": "Öl (WTI)",
+        "value": 86.72,
+        "unit": "$",
+        "changePct": 4.772260480850553
+      },
+      {
+        "symbol": "US10Y",
+        "label": "US-10Y",
+        "value": 5.01,
+        "unit": "%",
+        "changePct": -1.3779527559055174
+      },
+      {
+        "symbol": "SP500",
+        "label": "S&P 500",
+        "value": 7222.54,
+        "unit": "$",
+        "changePct": -1.0213688507853118
+      },
+      {
+        "symbol": "DE10Y",
+        "label": "Bund 10Y",
+        "value": 3.2408609553,
+        "unit": "%",
+        "changePct": -1.2993116398768345
+      },
+      {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25938.87,
+        "unit": "€",
+        "changePct": 0.5407498480582402
+      }
+    ]
   }
 ]

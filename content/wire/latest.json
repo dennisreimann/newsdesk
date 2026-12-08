@@ -1,17 +1,17 @@
 {
-  "type": "morning",
-  "slot": "06",
-  "dateISO": "2026-12-08T07:02:54+01:00",
-  "headline": "Nvidia-Aktie unter Druck, Chip-Schmuggel über Europa, Hackerangriff aufs US-Außenministerium",
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-08T10:00:19+01:00",
+  "headline": "KI-Klagen, Teamviewer-Lücke und Chip-Schmuggel",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 47494,
+      "value": 47794,
       "unit": "$",
-      "changePct": -0.7579449931711365,
+      "changePct": -1.584318551589667,
       "source": "coingecko",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0864959419376568,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3777.879883,
+      "value": 3774.47998,
       "unit": "$",
-      "changePct": -0.032288507008469976,
+      "changePct": -0.0899949999813161,
       "source": "gold-api",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 4.772260480850553,
       "source": "fred",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": -1.3779527559055174,
       "source": "fred",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "SP500",
@@ -55,38 +55,55 @@
       "unit": "$",
       "changePct": -1.0213688507853118,
       "source": "fred",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2408609553,
+      "unit": "%",
+      "changePct": -1.2993116398768345,
+      "source": "ecb",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25799.36,
+      "value": 25938.87,
       "unit": "€",
-      "changePct": -0.45429465488036075,
+      "changePct": 0.5407498480582402,
       "source": "yahoo",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
     }
   ],
   "items": [
     {
-      "title": "Nvidia-Aktie fällt 6 Prozent nach Terminverschiebung",
-      "summary": "Die Nvidia-Aktie verlor sechs Prozent, nachdem der Halbleiterkonzern die Veröffentlichung seines Quartalsberichts verschoben hatte. Die Abwertung belastete auch die US-Tech-Börse. Der S&P 500 notierte zuletzt mit minus 1,02 Prozent bei 7222,54 Punkten.\n\nQuellen: https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "title": "Klage in den USA: Delta soll individuelle Flugpreise per KI berechnen",
+      "summary": "Acht Personen verklagen Delta. Der Airline wird vorgeworfen, persönliche Daten in KI-Preissysteme eingespeist zu haben.\n\nQuellen: https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html",
       "sources": [
-        "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1"
+        "https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html"
       ],
-      "theme": "macro"
+      "theme": "ai"
     },
     {
-      "title": "Nvidia-Legalchef weist Verantwortung bei Exportkontrollen zurück",
-      "summary": "Nvidia-Legalchef Tim Teter distanzierte sich von der Kundenprüfung im Zusammenhang mit Chip-Schmuggel. Er wies die Vorstellung zurück, er trage die „ultimative Verantwortung\" für die Einhaltung der US-Exportkontrollen, und verwies auf das Vertriebsteam.\n\nQuellen: https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+      "title": "Kritische Teamviewer-Lücke ermöglicht Schadcodeausführung ohne Anmeldung",
+      "summary": "Alle gängigen Teamviewer-Clients für Windows, Linux, MacOS, iOS und Android gelten als anfällig. Der Hersteller rät dringend zum Update.\n\nQuellen: https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html",
       "sources": [
-        "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1"
+        "https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html"
       ],
       "theme": "tech"
     },
     {
-      "title": "Chinesische Chip-Schmuggler verlagern Routen nach Europa",
-      "summary": "Nach der US-Verschärfung gegen den illegalen Handel über Südostasien nutzen chinesische Schmuggler Europa als Umleitungsroute für KI-Chips. Pekings Technologiesektor versucht, die Rechenleistung für KI-Projekte zu sichern.\n\nQuellen: https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1 https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
+      "title": "New York Times verklagt SpaceX wegen angeblicher Grok-Urheberrechtsverletzungen",
+      "summary": "Die Klage gegen Elon Musks Unternehmen folgt einer ähnlichen Beschwerde des Verlags gegen OpenAI und Microsoft.\n\nQuellen: https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Chinesische Schmuggler umgehen US-Chipkontrollen über Europa",
+      "summary": "Die US-Kampagne gegen illegalen Handel über Südostasien hat Beijings Technologiesektor dazu gezwungen, die KI-Rechenkapazitäten anderweitig zu sichern. Schmuggler verlagern die Routen nach Europa.\n\nQuellen: https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1 https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1",
         "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1"
@@ -94,45 +111,29 @@
       "theme": "ai"
     },
     {
-      "title": "US-Außenministerium nach Hackerangriff Zahlungssystem abgeschaltet",
-      "summary": "Ein System des US-Außenministeriums zur Abwicklung von Auslandszahlungen für Diplomaten wurde nach einem Cyberangriff abgeschaltet. Das berichtete NBC. Details zu Umfang und Urhebern blieben zunächst offen.\n\nQuellen: https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-      "sources": [
-        "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "Trump-Regierung will Triumphbogen mit Tiktok-Geld finanzieren",
-      "summary": "Die US-Regierung erwägt, 300 Millionen Dollar aus einem Kinderschutz-Vergleich mit Tiktok für den Triumphbogen und andere Bauprojekte in Washington zu nutzen. Das berichtet Golem. Der Vorgang wirft Datenschutzfragen auf.\n\nQuellen: https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html",
-      "sources": [
-        "https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "Streit um KI-Detektionstool Pangram spaltet Buchbranche",
-      "summary": "Kontroversen um das KI-Erkennungstool Pangram breiten sich in der Buchbranche aus. Die Auseinandersetzungen um den Einsatz des Tools zur Erkennung von KI-Texten verbreiten sich auch in sozialen Medien.\n\nQuellen: https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
       "title": "Energiebedarf von US-Rechenzentren treibt juristische Arbeit",
-      "summary": "Der Energiebedarf von US-Rechenzentren für KI-Projekte erzeugt Engpässe im Stromnetz. Die Sicherung von Nettoanschlüssen erfordert komplexe Verhandlungen und beschäftigt zunehmend Anwaltskanzleien.\n\nQuellen: https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1",
+      "summary": "Engpässe in der Stromnetz-Versorgung erfordern komplexe Verhandlungen, um KI-Projekte mit Energie zu versorgen. Das treibt die Nachfrage nach juristischer Begleitung.\n\nQuellen: https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
+      "title": "Buchbranche in Aufruhr wegen KI-Erkennungstool Pangram",
+      "summary": "Kontroversen um den Einsatz des KI-Erkennungstools Pangram breiten sich in den sozialen Medien aus. Die Branche ist in dem Streit gespalten.\n\nQuellen: https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
       "title": "Südkorea: Chancen jenseits der Chipkonzerne",
-      "summary": "Die Werftindustrie in Südkorea gilt als vielversprechender Sektor, den Investoren weitgehend übersehen haben. Neben den Chipkonzernen bieten sich dort weitere Anlagemöglichkeiten.\n\nQuellen: https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "summary": "Der Schiffbau gilt als vielversprechende Branche, die Anleger bislang weitgehend übersehen haben.\n\nQuellen: https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     }
   ],
-  "blockHeight": 979246
+  "blockHeight": 979261
 }
