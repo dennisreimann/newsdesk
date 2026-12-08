@@ -44,9 +44,9 @@ ersetzt), `evening` (18:00), `weekly` (Sonntag 06:00, Wochenrückblick).
    (Default: `glm-5.3-flash`).
 3. GitHub Pages: Source „GitHub Actions“ wählen und Custom Domain
    `newsdesk.dennisreimann.de` aktivieren (CNAME-Datei liegt im Repo).
-4. Workflow tickt alle 30 Minuten (`cron '13,43 * * * *'`) und veröffentlicht
+4. Workflow tickt alle 30 Minuten (`cron '3,33 * * * *'`) und veröffentlicht
    nur zu den Ortszeit-Slots 6/10/14/18/22 Uhr (CEST/CET-stabil). Die Minuten
-   13/43 liegen abseits der Lastspitzen :00/:30, unter denen GitHub Crons
+   3/33 liegen abseits der Lastspitzen :00/:30, unter denen GitHub Crons
    verzögert oder komplett verwirft; der zweite Tick pro Slot-Stunde sichert
    gedroppte Crons ab (bereits veröffentlichte Slots werden idempotent
    übersprungen). Manuelle Läufe über `workflow_dispatch` (Actions-Tab →
@@ -80,7 +80,7 @@ angemeldet sein (Script nutzt dann `gh auth token`).
 Lokaler Cron (gleicher Takt wie der GitHub-Cron):
 
 ```cron
-13,43 * * * *  /pfad/zu/newsdesk/scripts/trigger-wire.sh >> ~/.newsdesk-trigger.log 2>&1
+0 * * * *  /pfad/zu/newsdesk/scripts/trigger-wire.sh >> ~/.newsdesk-trigger.log 2>&1
 ```
 
 Ohne eigenen Rechner: ein Webscheduler wie cron-job.org mit Methode POST,

@@ -8,8 +8,8 @@ name: Wire
 # Absicherung gegen gedroppte Crons: bereits veröffentlichte Slots werden
 # idempotent übersprungen (runWire → reason 'already-published').
 on:
-  schedule:
-    - cron: '13,43 * * * *'
+  # schedule:
+  #   - cron: '3 * * * *'
   workflow_dispatch:
     inputs:
       force:

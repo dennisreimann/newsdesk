@@ -16,8 +16,8 @@
 #   3. ~/.config/newsdesk/trigger-token  (Datei mit nur dem Token)
 #   4. `gh auth token`           (wenn gh installiert und angemeldet ist)
 #
-# Lokaler Cron (gleicher Takt wie der GitHub-Cron):
-#   13,43 * * * *  /pfad/zu/newsdesk/scripts/trigger-wire.sh >> ~/.newsdesk-trigger.log 2>&1
+# Lokaler Cron:
+#   0 * * * *  /pfad/zu/newsdesk/scripts/trigger-wire.sh >> ~/.newsdesk-trigger.log 2>&1
 set -euo pipefail
 
 REPO="dennisreimann/newsdesk"
