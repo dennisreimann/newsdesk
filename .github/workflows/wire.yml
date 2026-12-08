@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
   id-token: write
 
 concurrency:
@@ -85,9 +86,6 @@ jobs:
           NEWSDESK_FORCE: ${{ inputs.force && '1' || '0' }}
         run: npx tsx pipeline/cli.ts run
 
-      # Kein Pages-Build/Deploy mehr in diesem Workflow: der folgende
-      # Content-Push triggert pages.yml (on: push main), die die Seite baut
-      # und deployt — genau ein Deploy pro Änderung statt zweier.
       - name: Commit data + content
         if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         run: |
@@ -100,3 +98,25 @@ jobs:
             git commit -m "wire: ${NEWSDESK_SLOT:-manual} ${GITHUB_RUN_ID}"
             git push
           fi
+
+      # Pages-Deploy im selben Workflow: Pushes mit GITHUB_TOKEN triggern
+      # nach GitHub-Regel KEINE anderen Workflows — pages.yml springt für den
+      # Content-Push des Bots nicht an. Menschliche Pushes (eigene
+      # Credentials) deployen weiterhin über pages.yml.
+      - name: Configure Pages
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/configure-pages@v6
+
+      - name: Build site
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        run: npm run build
+
+      - name: Upload Pages artifact
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+      - name: Deploy Pages
+        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
+        uses: actions/deploy-pages@v5

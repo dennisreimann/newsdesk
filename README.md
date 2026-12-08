@@ -53,11 +53,12 @@ ersetzt), `evening` (18:00), `weekly` (Sonntag 06:00, Wochenrückblick).
    „Wire“ → Run workflow) — mit **Force**-Option wird der zuletzt fällige
    Slot nachgeholt bzw. erneut veröffentlicht (Recovery, wenn ein Slot
    komplett gedroppt wurde).
-5. **Pushes lösen keinen News-Cycle aus:** Der `Pages`-Workflow baut und
-   deployt bei jedem Push auf `main` die Seite neu — auch den Content-Push
-   des Wire-Laufs (genau ein Deploy pro Änderung); der `Wire`-Workflow
-   startet nur per Cron/`workflow_dispatch`. So werden redaktionelle
-   Änderungen sofort sichtbar, ohne den Takt zu stören.
+5. **Genau ein Deploy pro Änderung:** Menschliche Pushes auf `main` bauen und
+   deployen die Seite über den `Pages`-Workflow; der Wire-Lauf deployt nach
+   dem Publish selbst (Pushes mit `GITHUB_TOKEN` triggern nach GitHub-Regel
+   keine weiteren Workflows — `pages.yml` springt für den Bot-Push nicht
+   an). Der `Wire`-Workflow startet nur per Cron/Dispatch — redaktionelle
+   Änderungen stören den Takt nicht.
 
 ### Alarmierung
 
