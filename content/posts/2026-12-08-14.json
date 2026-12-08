@@ -1,0 +1,147 @@
+{
+  "type": "main",
+  "slot": "14",
+  "dateISO": "2026-12-08T14:06:02+01:00",
+  "headline": "KI-Volatilität, Nvidia-Ausverkauf und Chip-Schmuggel über Europa",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47565,
+      "unit": "$",
+      "changePct": 1.4997829925181954,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0864959419376568,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3772.610107,
+      "unit": "$",
+      "changePct": -0.0495398839021024,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 86.72,
+      "unit": "$",
+      "changePct": 4.772260480850553,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": -1.3779527559055174,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7222.54,
+      "unit": "$",
+      "changePct": -1.0213688507853118,
+      "source": "fred",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2408609553,
+      "unit": "%",
+      "changePct": -1.2993116398768345,
+      "source": "ecb",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25823.66,
+      "unit": "€",
+      "changePct": 0.09418838296763668,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-08T13:06:02.749Z"
+    }
+  ],
+  "items": [
+    {
+      "title": "US-Tech-Aktien vor Erholung nach Nvidia-Ausverkauf",
+      "summary": "Nach der jüngsten Volatilität im KI-Handel deuten Futures auf eine moderate Erholung an der Wall Street hin. Der Ausverkauf war durch Nvidia ausgelöst worden.\n\nQuellen: https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Microsoft-Präsident warnt vor KI-„Katastrophe“",
+      "summary": "Brad Smith warnt, dass US-Gesetzgeber in eine KI-„Katastrophe“ schlafwandeln. Die Technologie berge ohne Kontrolle ein „ernstes Risiko“ für Lebensmittel-, Wasser- und Stromsysteme.\n\nQuellen: https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "New York Times verklagt SpaceX wegen Grok-Urheberrechtsverstößen",
+      "summary": "Die Klage gegen Elon Musks Unternehmen folgt einer ähnlichen Klage des Verlags gegen OpenAI und Microsoft. Es geht um angebliche Urheberrechtsverletzungen durch Grok.\n\nQuellen: https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Studie: KI bedroht Jobs von Frauen stärker",
+      "summary": "Neue Forschung zeigt, dass typischerweise weiblich dominierte Berufe einem höheren Verdrängungsrisiko durch KI ausgesetzt sind. Die Auswirkungen der Technologie auf den Arbeitsmarkt werden damit geschlechtsspezifisch ungleich verteilt.\n\nQuellen: https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Chinesische Schmuggler routen KI-Chips über Europa um",
+      "summary": "Nach der US-Kampagne gegen illegalen Handel über Südostasien sucht Chinas Technologiesektor nach neuen Wegen, seine KI-Rechenleistung zu sichern. Europa ist dabei zur Umleitroute geworden.\n\nQuellen: https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1 https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+        "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Wie KI die Wirtschaft umformt",
+      "summary": "Die Effekte der Technologie sind inzwischen sichtbar, erreichen aber noch kein Produktivitätswunder. Die ökonomischen Folgen der KI bleiben damit begrenzt messbar.\n\nQuellen: https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Buchbranche im Streit über KI-Detektionstool Pangram",
+      "summary": "Kontroversen um den Einsatz des KI-Erkennungstools Pangram breiten sich in der Buchbranche aus. Die Debatte eskaliert auf Social Media.\n\nQuellen: https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Südkorea: Chancen abseits der Chipkonzerne",
+      "summary": "Der Schiffbau gilt als vielversprechende Branche, die Anleger weitgehend übersehen haben. Südkorea bietet damit Chancen jenseits der Halbleiterindustrie.\n\nQuellen: https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979283
+}
