@@ -25,8 +25,10 @@ const happyFetch: typeof fetch = (async (input: any) => {
   if (url.includes('hyperliquid')) return new Response(JSON.stringify({ allMids: { BTC: '120000' } }), { headers: { 'content-type': 'application/json' } })
   if (url.includes('frankfurter')) return new Response(JSON.stringify({ rates: { EUR: 0.9 } }), { headers: { 'content-type': 'application/json' } })
   if (url.includes('gold-api')) return new Response(JSON.stringify({ price: 2700 }), { headers: { 'content-type': 'application/json' } })
+  if (url.includes('DFEDTARU')) return new Response('observation_date,DFEDTARU\n2026-12-07,4.00')
   if (url.includes('fredgraph')) return new Response('observation_date,X\n2026-12-05,1\n2026-12-07,2')
-  if (url.includes('data-api.ecb.europa.eu')) return new Response('KEY,TIME_PERIOD,OBS_VALUE\nPY_10Y,2026-12-03,3.28\nPY_10Y,2026-12-04,3.24')
+  if (url.includes('data-api.ecb.europa.eu') && url.includes('/YC/')) return new Response('KEY,TIME_PERIOD,OBS_VALUE\nPY_10Y,2026-12-03,3.28\nPY_10Y,2026-12-04,3.24')
+  if (url.includes('data-api.ecb.europa.eu')) return new Response('KEY,TIME_PERIOD,OBS_VALUE\nDFR,2026-09-16,2.5')
   if (url.includes('mempool')) return new Response('875000')
   if (url.includes('api.github.com')) return new Response(JSON.stringify([{ tag_name: 'v29.0', name: 'Bitcoin Core 29.0', html_url: 'https://github.com/bitcoin/bitcoin/releases/tag/v29.0', published_at: '2026-12-06T10:00:00Z', body: 'Neue Version' }]), { headers: { 'content-type': 'application/json' } })
   if (url.includes('yahoo')) return new Response('blocked', { status: 429 })
@@ -183,8 +185,10 @@ describe('runWire', () => {
       expect(announced).toContain('bitcoin/bitcoin-v29.0')
       // Digest enthält Marktzeile unverändert
       const digest = JSON.parse(await readFile(join(postsDir, posts.find(f => f.endsWith('.json'))!), 'utf8'))
-      expect(digest.marketRow.length).toBe(4)
+      expect(digest.marketRow.length).toBe(6)
       expect(digest.marketRow.find((q: any) => q.symbol === 'DE10Y')?.value).toBeCloseTo(3.24)
+      expect(digest.marketRow.find((q: any) => q.symbol === 'FEDRATE')?.value).toBe(4.0)
+      expect(digest.marketRow.find((q: any) => q.symbol === 'ECBRATE')?.note).toMatch(/Entscheidung \d{2}\.\d{2}\.\d{4}/) // nächster Termin aus rates-calendar.yaml
       expect(digest.marketRow.find((q: any) => q.symbol === 'BTC').value).toBe(120000)
       const eurusd = digest.marketRow.find((q: any) => q.symbol === 'EURUSD')
       expect(eurusd.value).toBeCloseTo(1 / 0.9)

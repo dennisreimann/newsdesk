@@ -117,3 +117,5 @@ body {
 .archive-nav { display: flex; justify-content: space-between; margin-top: 1.5rem; }
 .archive-nav a { color: var(--accent); }
 .archive-entry .wire-date { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+
+.market-note { color: var(--muted); font-size: .7rem; white-space: nowrap; }

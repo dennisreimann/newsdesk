@@ -179,6 +179,7 @@ describe('fetchMarket', () => {
   it('ECB 503 dann 200 → Retry holt Bund-Quote', async () => {
     let calls = 0
     const fetchImpl = routerFetch([
+      { match: /data-api\.ecb\.europa\.eu.*\/FM\//, handler: () => new Response('KEY,TIME_PERIOD,OBS_VALUE\nDFR,2026-09-16,2.5') },
       { match: /data-api\.ecb\.europa\.eu/, handler: () => {
         calls++
         if (calls === 1) return new Response('service unavailable', { status: 503 })
@@ -194,6 +195,37 @@ describe('fetchMarket', () => {
     const fetchImpl = routerWith([{ match: /data-api\.ecb\.europa\.eu/, handler: () => { throw new Error('fail') } }])
     const { row } = await fetchMarket({ fetchImpl, now })
     expect(row.find(q => q.symbol === 'DE10Y')).toBeUndefined()
+  })
+
+  it('FRED DFEDTARU → Fed-Zins ohne changePct', async () => {
+    const fetchImpl = routerFetch([
+      { match: /fredgraph\.csv.*DFEDTARU/, handler: () => new Response('observation_date,DFEDTARU\n2026-12-05,4.00\n2026-12-07,4.00') },
+    ])
+    const { row } = await fetchMarket({ fetchImpl, now, ratesCalendarPath: 'pipeline/fixtures/rates-calendar.yaml' })
+    const fed = row.find(q => q.symbol === 'FEDRATE')
+    expect(fed?.value).toBe(4.0)
+    expect(fed?.label).toBe('Fed-Zins')
+    expect(fed?.note).toBe('Entscheidung 09.12.2026')
+  })
+
+  it('ECB DFR → EZB-Zins mit nächstem Entscheidungstermin', async () => {
+    const fetchImpl = routerFetch([
+      { match: /data-api\.ecb\.europa\.eu.*\/FM\//, handler: () => new Response('KEY,TIME_PERIOD,OBS_VALUE\nDFR,2026-06-17,2.25\nDFR,2026-09-16,2.5') },
+    ])
+    const { row } = await fetchMarket({ fetchImpl, now, ratesCalendarPath: 'pipeline/fixtures/rates-calendar-ecb.yaml' })
+    const ecb = row.find(q => q.symbol === 'ECBRATE')
+    expect(ecb?.value).toBe(2.5)
+    expect(ecb?.label).toBe('EZB-Zins')
+    expect(ecb?.note).toBe('Entscheidung 04.02.2027') // nächste Zukunft, nicht die 12.09 in der Vergangenheit
+  })
+
+  it('Kalender fehlt → Zinsquotes ohne note', async () => {
+    const fetchImpl = routerFetch([
+      { match: /fredgraph\.csv.*DFEDTARU/, handler: () => new Response('observation_date,DFEDTARU\n2026-12-07,4.00') }
+    ])
+    const { row } = await fetchMarket({ fetchImpl, now, ratesCalendarPath: 'rates-calendar-nicht-da.yaml' })
+    const fed = row.find(q => q.symbol === 'FEDRATE')
+    expect(fed?.note).toBeUndefined()
   })
 
   it('row komplett leer → throw', async () => {

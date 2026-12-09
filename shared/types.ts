@@ -29,7 +29,8 @@ export const MarketQuoteSchema = z.object({
   unit: z.string().optional(),
   changePct: z.number().optional(),
   source: z.string(),
-  fetchedAt: z.string()
+  fetchedAt: z.string(),
+  note: z.string().optional()
 })
 export type MarketQuote = z.infer<typeof MarketQuoteSchema>
 

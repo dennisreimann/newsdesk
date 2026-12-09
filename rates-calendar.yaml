@@ -1,0 +1,7 @@
+# Naechste Zinsentscheidungen (Datum der Entscheidung, d. h. Tag 2 der Sitzung).
+# Jaehrlich aktualisieren: ecb.europa.eu (Governing Council monetary policy meetings), federalreserve.gov (FOMC).
+# Beobachtete Change-Dates der ECB-Serie bestaetigen: 2026-06-17, 2026-09-16.
+- { bank: ecb, date: '2026-12-16' }
+- { bank: ecb, date: '2027-02-04' }
+- { bank: fed, date: '2026-12-09' }
+- { bank: fed, date: '2027-01-27' }

@@ -1,8 +1,27 @@
 import type { MarketQuote } from '../shared/types.js'
+import { readFileSync } from 'node:fs'
+import { parse as parseYaml } from 'yaml'
 
 export interface MarketOptions {
   fetchImpl?: typeof fetch
   now?: Date
+  ratesCalendarPath?: string
+}
+
+/** Nächster Entscheidungstermin je Notenbank (≥ heute), aus rates-calendar.yaml. */
+function nextDecision(bank: 'ecb' | 'fed', today: Date, calendarPath?: string): string | undefined {
+  try {
+    const rows = (parseYaml(readFileSync(calendarPath ?? 'rates-calendar.yaml', 'utf8')) as Array<{ bank: string; date: string }>)
+      .filter(r => r.bank === bank)
+      .map(r => new Date(`${r.date}T12:00:00Z`))
+      .filter(d => d.getTime() >= today.getTime() - 12 * 3600_000)
+      .sort((a, b) => a.getTime() - b.getTime())
+    const next = rows[0]
+    if (!next) return undefined
+    return `Entscheidung ${next.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })}`
+  } catch {
+    return undefined // Kalender nicht vorhanden → Zins ohne note
+  }
 }
 
 async function withTimeout(url: string, init?: RequestInit, fetchImpl: typeof fetch = fetch, timeoutMs = 10_000): Promise<Response> {
@@ -48,7 +67,8 @@ function quote(
   source: string,
   fetchedAt: string,
   unit?: string,
-  changePct?: number
+  changePct?: number,
+  note?: string
 ): MarketQuote {
   return {
     symbol,
@@ -57,7 +77,8 @@ function quote(
     ...(unit !== undefined ? { unit } : {}),
     ...(changePct !== undefined && Number.isFinite(changePct) ? { changePct } : {}),
     source,
-    fetchedAt
+    fetchedAt,
+    ...(note !== undefined ? { note } : {})
   }
 }
 
@@ -159,6 +180,27 @@ async function sp500Quote(fetchedAt: string, fetchImpl?: typeof fetch): Promise<
   return yahooQuote('SP500', '^GSPC', 'S&P 500', '$', 'yahoo', fetchedAt, fetchImpl)
 }
 
+async function policyRates(fetchedAt: string, opts: MarketOptions, fetchImpl?: typeof fetch): Promise<MarketQuote[]> {
+  const out: MarketQuote[] = []
+  try {
+    const text = await getText('https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU', undefined, fetchImpl)
+    const rows = lastTwoCsvRows(text)
+    const curr = Number(rows[rows.length - 1]?.DFEDTARU)
+    if (Number.isFinite(curr)) {
+      out.push(quote('FEDRATE', 'Fed-Zins', curr, 'fred', fetchedAt, '%', undefined, nextDecision('fed', opts.now ?? new Date(), opts.ratesCalendarPath)))
+    }
+  } catch { /* best effort */ }
+  try {
+    const text = await getText('https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=2', undefined, fetchImpl)
+    const rows = lastTwoCsvRows(text)
+    const curr = Number(rows[rows.length - 1]?.OBS_VALUE)
+    if (Number.isFinite(curr)) {
+      out.push(quote('ECBRATE', 'EZB-Zins', curr, 'ecb', fetchedAt, '%', undefined, nextDecision('ecb', opts.now ?? new Date(), opts.ratesCalendarPath)))
+    }
+  } catch { /* best effort */ }
+  return out
+}
+
 async function bundQuote(fetchedAt: string, fetchImpl?: typeof fetch): Promise<MarketQuote> {
   // ECB AAA-Zinsstrukturkurve, 10J Par-Yield (Bund-Proxy); Wert in %,
   // changePct aus den letzten zwei Tagesbeobachtungen. Die ECB-API ist
@@ -207,11 +249,15 @@ export async function fetchMarket(opts: MarketOptions = {}): Promise<{ row: Mark
     () => us10yQuote(fetchedAt, fetchImpl),
     () => sp500Quote(fetchedAt, fetchImpl),
     () => bundQuote(fetchedAt, fetchImpl),
-    () => daxQuote(fetchedAt, fetchImpl)
+    () => daxQuote(fetchedAt, fetchImpl),
+    () => policyRates(fetchedAt, opts, fetchImpl)
   ]
 
   const settled = await Promise.allSettled(attempts.map(a => a()))
-  const row = settled.flatMap(s => (s.status === 'fulfilled' ? [s.value] : []))
+  const row = settled.flatMap(s => {
+    if (s.status !== 'fulfilled') return []
+    return Array.isArray(s.value) ? s.value : [s.value]
+  })
 
   if (row.length === 0) {
     const reasons = settled.map(s => (s.status === 'rejected' ? (s.reason as Error).message : 'ok'))

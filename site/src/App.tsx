@@ -56,6 +56,7 @@ export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
         <div className="market-quote" key={q.symbol}>
           <span className="market-label">{q.label}</span>
           {value(q)}
+          {q.note && <span className="market-note">{q.note}</span>}
         </div>
       ))}
     </div>
