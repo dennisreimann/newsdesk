@@ -87,7 +87,7 @@ describe('App', () => {
     const dot = link.querySelector('.wire-dot') as HTMLElement
     expect(dot?.textContent).toBe(' · ')
     expect(dot?.className).toContain('wire-dot')
-    expect(link.textContent).toMatch(/977500 · Morning Brief/)
+    expect(link.textContent).toMatch(/06:00 · 977500 · Morning Brief/)
   })
 
   it('keine Filter-Buttons — alle Einträge in einer Liste', async () => {
@@ -148,9 +148,10 @@ describe('App', () => {
     const flat = Array.from(document.querySelectorAll('.market-change')).find(el => el.textContent?.includes('0.00')) as HTMLElement
     expect(flat.className).toContain('flat')
     expect(flat.textContent).toBe('±0.00 %')
-    // note (Entscheidungstermin) unter dem Wert
+    // note (Entscheidungstermin) unter dem Wert — eigene market-change-Klasse
     const ecb = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'EZB-Zins') as HTMLElement
-    expect(ecb.querySelector('.market-note')?.textContent).toBe('16.12.2026')
+    expect(ecb.querySelector('.market-change')?.textContent).toBe('16.12.2026')
+    expect(ecb.querySelector('.market-change')?.className).toBe('market-change')
   })
 
   it('initialData gesetzt → kein Fetch, Direktrender', async () => {

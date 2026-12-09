@@ -89,7 +89,7 @@ describe('generateStatic', () => {
       expect(postHtml).toContain('<title>NEWSDESK | 07.12.26 10:00 CET</title>')
       expect(postHtml).not.toContain('<title>Bitcoin-Marke bei 120000 Dollar')
       expect(postHtml).toContain('Bitcoin-Marke bei 120000 Dollar') // Originale Headline bleibt als Inhalt
-      expect(postHtml).toContain('/assets/index-AbC123.css')
+      expect(postHtml).toContain('/assets/site.css') // stabiler Pfad, überlebt neue Builds
       expect(postHtml).not.toContain('<script type="module"')
       expect(postHtml).toContain('<div class="app">') // Zentrierungs-Container wie SPA
       expect(postHtml).toContain('href="/?back=1"') // Rücklink zum Wire

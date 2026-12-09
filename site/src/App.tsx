@@ -57,7 +57,7 @@ export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
         <div className="market-quote" key={q.symbol}>
           <span className="market-label">{q.label}</span>
           {value(q)}
-          {q.note && <span className="market-note">{q.note}</span>}
+          {q.note && <span className="market-change">{q.note}</span>}
         </div>
       ))}
     </div>
@@ -93,19 +93,18 @@ export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHei
             {g.entries.map(e => (
               <li key={e.slug}>
                 <a href={`/posts/${e.slug}/`}>
-                  <span className="wire-date">
-                    {new Date(e.publishedAt).toLocaleTimeString('de-DE', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' })}
-                  </span>
-              <span className="wire-title">
-                {(e.blockHeight ?? blockHeight) !== undefined && (
-                  <>
+                  <span className="wire-dt">
+                    <span className="wire-date">
+                      {new Date(e.publishedAt).toLocaleTimeString('de-DE', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' })}
+                    </span>
+                    <span className="wire-dot"> · </span>
                     <span className="wire-block">{e.blockHeight ?? blockHeight}</span>
                     <span className="wire-dot"> · </span>
-                  </>
-                )}
-                {e.title}
-              </span>
-            </a>
+                  </span>
+                  <span className="wire-title">
+                    {e.title}
+                  </span>
+                </a>
               </li>
             ))}
           </ul>

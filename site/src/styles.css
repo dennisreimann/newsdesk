@@ -39,9 +39,10 @@ body {
 .market-row { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 1.5rem; row-gap: .8rem; padding: .9rem 0; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
 .market-quote { display: flex; flex-direction: column; font-variant-numeric: tabular-nums; min-width: 0; }
 .market-label { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
-.market-note { color: var(--muted); font-size: .825em; white-space: nowrap; }
-.market-note.up { color: #3fb950; }
-.market-note.down { color: #f85149; }
+.market-change { color: #555; font-size: .825em; white-space: nowrap; }
+.market-change.flat { color: #555; }
+.market-change.up { color: #3fb950; }
+.market-change.down { color: #f85149; }
 
 .wire-list ul { list-style: none; padding: 0; margin: 0; }
 .wire-list li { border-bottom: 1px solid var(--border); }
@@ -52,7 +53,7 @@ body {
 .wire-title { flex: 1; }
 .wire-day { margin-bottom: 1.5rem; }
 .wire-day-head { font-weight: 600; }
-.wire-date { color: var(--muted); font-size: .95rem; white-space: nowrap; min-width: 3rem; }
+.wire-date { color: var(--muted); font-size: .95rem; white-space: nowrap; }
 .wire-block { color: var(--accent); font-variant-numeric: tabular-nums; }
 .wire-dot { color: var(--muted); }
 .wire-date-line { padding-top: .5rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border); }
@@ -65,7 +66,6 @@ body {
 @media (max-width: 640px) {
   .market-row { grid-template-columns: repeat(2, 1fr); }
   .wire-list a { flex-direction: column; align-items: flex-start; gap: .15rem; }
-  .wire-date { min-width: 0; }
   .wire-list a:hover .wire-title { color: var(--accent); }
 }
 
@@ -120,5 +120,3 @@ body {
 .archive-nav { display: flex; justify-content: space-between; margin-top: 1.5rem; }
 .archive-nav a { color: var(--accent); }
 .archive-entry .wire-date { color: var(--muted); font-size: .8rem; white-space: nowrap; }
-
-.market-change.flat { color: var(--muted); }

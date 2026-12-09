@@ -5,15 +5,16 @@ import { PostView, formatDetailHeadline } from '../site/src/App.tsx'
 
 const MONTHS_DE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
 
-async function hashedAssets(distDir) {
+async function stableCss(distDir) {
+  // Gehashte CSS-Namen überleben keinen neuen vite-Build (dist wird geleert) —
+  // statische Seiten linken daher auf eine stabile Kopie /assets/site.css.
   try {
-    const files = await readdir(`${distDir}/assets`)
-    return {
-      css: files.find(f => f.endsWith('.css')),
-      js: files.find(f => f.endsWith('.js'))
-    }
+    const css = (await readdir(`${distDir}/assets`)).find(f => f.endsWith('.css'))
+    if (!css) return undefined
+    await (await import('node:fs/promises')).copyFile(`${distDir}/assets/${css}`, `${distDir}/assets/site.css`)
+    return '/assets/site.css'
   } catch {
-    return { css: undefined, js: undefined }
+    return undefined
   }
 }
 
@@ -87,8 +88,7 @@ async function readIndex(contentDir) {
  * @returns {Promise<string[]>} Liste der erzeugten Dateien (relativ zu distDir)
  */
 export async function generateStatic({ contentDir, distDir }) {
-  const [posts, index, assets] = await Promise.all([readPosts(contentDir), readIndex(contentDir), hashedAssets(distDir)])
-  const cssHref = assets.css ? `/assets/${assets.css}` : undefined
+  const [posts, index, cssHref] = await Promise.all([readPosts(contentDir), readIndex(contentDir), stableCss(distDir)])
   const written = []
 
   await mkdir(`${distDir}/posts`, { recursive: true })
