@@ -246,9 +246,9 @@ export async function fetchMarket(opts: MarketOptions = {}): Promise<{ row: Mark
     () => eurusdQuote(fetchedAt, fetchImpl),
     () => goldQuote(fetchedAt, fetchImpl),
     () => oilQuote(fetchedAt, fetchImpl),
+    () => us10yQuote(fetchedAt, fetchImpl),
     () => sp500Quote(fetchedAt, fetchImpl),
     () => daxQuote(fetchedAt, fetchImpl),
-    () => us10yQuote(fetchedAt, fetchImpl),
     () => bundQuote(fetchedAt, fetchImpl),
     () => policyRates(fetchedAt, opts, fetchImpl)
   ]

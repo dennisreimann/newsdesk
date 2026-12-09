@@ -43,6 +43,13 @@
         "changePct": 0.06377292515057362
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25799.36,
+        "unit": "€",
+        "changePct": -0.4541026081286207
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2408609553,
@@ -62,13 +69,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25799.36,
-        "unit": "€",
-        "changePct": -0.4541026081286207
       }
     ]
   },
@@ -118,6 +118,13 @@
         "changePct": 0.06377292515057362
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25799.36,
+        "unit": "€",
+        "changePct": -0.4541026081286207
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2408609553,
@@ -137,13 +144,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25799.36,
-        "unit": "€",
-        "changePct": -0.4541026081286207
       }
     ]
   },
@@ -193,6 +193,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25799.36,
+        "unit": "€",
+        "changePct": -0.45429465488036075
+      },
+      {
         "symbol": "ECBRATE",
         "label": "EZB-Zins",
         "value": 2.5,
@@ -205,13 +212,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25799.36,
-        "unit": "€",
-        "changePct": -0.45429465488036075
       }
     ]
   },
@@ -261,6 +261,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25938.87,
+        "unit": "€",
+        "changePct": 0.5407498480582402
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2408609553,
@@ -280,13 +287,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25938.87,
-        "unit": "€",
-        "changePct": 0.5407498480582402
       }
     ]
   },
@@ -336,6 +336,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25823.66,
+        "unit": "€",
+        "changePct": 0.09418838296763668
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2408609553,
@@ -355,13 +362,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25823.66,
-        "unit": "€",
-        "changePct": 0.09418838296763668
       }
     ]
   },
@@ -411,6 +411,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25758.99,
+        "unit": "€",
+        "changePct": -0.15647674981084406
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2408609553,
@@ -430,13 +437,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25758.99,
-        "unit": "€",
-        "changePct": -0.15647674981084406
       }
     ]
   },
@@ -486,6 +486,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25758.99,
+        "unit": "€",
+        "changePct": -0.15647674981084406
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2318987414,
@@ -505,13 +512,6 @@
         "value": 4,
         "unit": "%",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25758.99,
-        "unit": "€",
-        "changePct": -0.15647674981084406
       }
     ]
   },
@@ -561,6 +561,13 @@
         "changePct": -1.0213688507853118
       },
       {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25758.99,
+        "unit": "€",
+        "changePct": -0.15663154957091968
+      },
+      {
         "symbol": "DE10Y",
         "label": "Bund 10Y",
         "value": 3.2318987414,
@@ -584,13 +591,6 @@
         "source": "fred",
         "fetchedAt": "2026-12-09T09:40:28.156Z",
         "note": "09.12.2026"
-      },
-      {
-        "symbol": "DAX",
-        "label": "DAX",
-        "value": 25758.99,
-        "unit": "€",
-        "changePct": -0.15663154957091968
       }
     ]
   }

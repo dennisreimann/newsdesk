@@ -58,6 +58,15 @@
       "fetchedAt": "2026-12-08T09:00:19.052Z"
     },
     {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25938.87,
+      "unit": "€",
+      "changePct": 0.5407498480582402,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-08T09:00:19.052Z"
+    },
+    {
       "symbol": "DE10Y",
       "label": "Bund 10Y",
       "value": 3.2408609553,
@@ -83,15 +92,6 @@
       "source": "fred",
       "fetchedAt": "2026-12-09T10:02:11.660Z",
       "note": "09.12.2026"
-    },
-    {
-      "symbol": "DAX",
-      "label": "DAX",
-      "value": 25938.87,
-      "unit": "€",
-      "changePct": 0.5407498480582402,
-      "source": "yahoo",
-      "fetchedAt": "2026-12-08T09:00:19.052Z"
     }
   ],
   "items": [

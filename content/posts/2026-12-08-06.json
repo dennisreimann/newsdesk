@@ -58,6 +58,15 @@
       "fetchedAt": "2026-12-08T06:02:54.029Z"
     },
     {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25799.36,
+      "unit": "€",
+      "changePct": -0.45429465488036075,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-08T06:02:54.029Z"
+    },
+    {
       "symbol": "ECBRATE",
       "label": "EZB-Zins",
       "value": 2.5,
@@ -74,15 +83,6 @@
       "source": "fred",
       "fetchedAt": "2026-12-09T10:02:11.660Z",
       "note": "09.12.2026"
-    },
-    {
-      "symbol": "DAX",
-      "label": "DAX",
-      "value": 25799.36,
-      "unit": "€",
-      "changePct": -0.45429465488036075,
-      "source": "yahoo",
-      "fetchedAt": "2026-12-08T06:02:54.029Z"
     }
   ],
   "items": [

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest'
 import { render, screen, waitFor, cleanup } from '@testing-library/react'
-import { App, PostView } from './App.js'
+import { App, MarketRow, PostView } from './App.js'
 import type { Digest } from '../../shared/types.js'
 
 const latest: Digest = {
@@ -142,6 +142,12 @@ describe('App', () => {
     // changePct in eigener Zeile
     const sp500 = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'S&P 500') as HTMLElement
     expect(sp500.querySelector('.market-change')?.textContent).toMatch(/\+0\.06 %/)
+    // ±0,00 % grau statt up/down (top-level import in Datei vorhanden)
+    const flatQuote = { symbol: 'X', label: 'X', value: 1, changePct: 0, source: 'x', fetchedAt: 'x' } as any
+    render(MarketRow({ marketRow: [flatQuote] }))
+    const flat = Array.from(document.querySelectorAll('.market-change')).find(el => el.textContent?.includes('0.00')) as HTMLElement
+    expect(flat.className).toContain('flat')
+    expect(flat.textContent).toBe('±0.00 %')
     // note (Entscheidungstermin) unter dem Wert
     const ecb = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'EZB-Zins') as HTMLElement
     expect(ecb.querySelector('.market-note')?.textContent).toBe('16.12.2026')

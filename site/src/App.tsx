@@ -44,8 +44,8 @@ export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
         {q.unit === '%' ? ' %' : ''}
       </span>
       {q.changePct !== undefined && (
-        <span className={`market-note market-change ${q.changePct >= 0 ? 'up' : 'down'}`}>
-          {q.changePct >= 0 ? '+' : ''}
+        <span className={`market-change ${q.changePct === 0 ? 'flat' : q.changePct >= 0 ? 'up' : 'down'}`}>
+          {q.changePct === 0 ? '±' : q.changePct >= 0 ? '+' : ''}
           {q.changePct.toFixed(2)} %
         </span>
       )}
