@@ -36,11 +36,12 @@ body {
 .rss-button:hover { color: var(--accent); }
 
 /* Werteband: Grid 2×4 — vier Einträge je Zeile, exakt gleiche Spaltenbreiten */
-.market-row { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 1.5rem; row-gap: .8rem; padding: .9rem 0; border-bottom: 1px solid var(--border); margin-bottom: .5rem; }
+.market-row { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 1.5rem; row-gap: .8rem; padding: .9rem 0; border-bottom: 1px solid var(--border); margin-bottom: .5rem; }
 .market-quote { display: flex; flex-direction: column; font-variant-numeric: tabular-nums; min-width: 0; }
 .market-label { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
-.up { color: #3fb950; font-size: 0.85em; vertical-align: bottom; }
-.down { color: #f85149; font-size: 0.85em; vertical-align: bottom; }
+.market-note { color: var(--muted); font-size: .825em; white-space: nowrap; }
+.market-note.up { color: #3fb950; }
+.market-note.down { color: #f85149; }
 
 .wire-list ul { list-style: none; padding: 0; margin: 0; }
 .wire-list li { border-bottom: 1px solid var(--border); }
@@ -117,5 +118,3 @@ body {
 .archive-nav { display: flex; justify-content: space-between; margin-top: 1.5rem; }
 .archive-nav a { color: var(--accent); }
 .archive-entry .wire-date { color: var(--muted); font-size: .8rem; white-space: nowrap; }
-
-.market-note { color: var(--muted); font-size: .7rem; white-space: nowrap; }

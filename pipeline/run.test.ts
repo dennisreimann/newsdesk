@@ -188,7 +188,7 @@ describe('runWire', () => {
       expect(digest.marketRow.length).toBe(6)
       expect(digest.marketRow.find((q: any) => q.symbol === 'DE10Y')?.value).toBeCloseTo(3.24)
       expect(digest.marketRow.find((q: any) => q.symbol === 'FEDRATE')?.value).toBe(4.0)
-      expect(digest.marketRow.find((q: any) => q.symbol === 'ECBRATE')?.note).toMatch(/Entscheidung \d{2}\.\d{2}\.\d{4}/) // nächster Termin aus rates-calendar.yaml
+      expect(digest.marketRow.find((q: any) => q.symbol === 'ECBRATE')?.note).toMatch(/\d{2}\.\d{2}\.\d{4}/) // nächster Termin aus rates-calendar.yaml
       expect(digest.marketRow.find((q: any) => q.symbol === 'BTC').value).toBe(120000)
       const eurusd = digest.marketRow.find((q: any) => q.symbol === 'EURUSD')
       expect(eurusd.value).toBeCloseTo(1 / 0.9)

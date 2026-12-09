@@ -18,7 +18,7 @@ function nextDecision(bank: 'ecb' | 'fed', today: Date, calendarPath?: string): 
       .sort((a, b) => a.getTime() - b.getTime())
     const next = rows[0]
     if (!next) return undefined
-    return `Entscheidung ${next.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })}`
+    return next.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })
   } catch {
     return undefined // Kalender nicht vorhanden → Zins ohne note
   }
@@ -246,8 +246,8 @@ export async function fetchMarket(opts: MarketOptions = {}): Promise<{ row: Mark
     () => eurusdQuote(fetchedAt, fetchImpl),
     () => goldQuote(fetchedAt, fetchImpl),
     () => oilQuote(fetchedAt, fetchImpl),
-    () => us10yQuote(fetchedAt, fetchImpl),
     () => sp500Quote(fetchedAt, fetchImpl),
+    () => us10yQuote(fetchedAt, fetchImpl),
     () => bundQuote(fetchedAt, fetchImpl),
     () => daxQuote(fetchedAt, fetchImpl),
     () => policyRates(fetchedAt, opts, fetchImpl)

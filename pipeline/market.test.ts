@@ -205,7 +205,7 @@ describe('fetchMarket', () => {
     const fed = row.find(q => q.symbol === 'FEDRATE')
     expect(fed?.value).toBe(4.0)
     expect(fed?.label).toBe('Fed-Zins')
-    expect(fed?.note).toBe('Entscheidung 09.12.2026')
+    expect(fed?.note).toBe('09.12.2026')
   })
 
   it('ECB DFR → EZB-Zins mit nächstem Entscheidungstermin', async () => {
@@ -216,7 +216,7 @@ describe('fetchMarket', () => {
     const ecb = row.find(q => q.symbol === 'ECBRATE')
     expect(ecb?.value).toBe(2.5)
     expect(ecb?.label).toBe('EZB-Zins')
-    expect(ecb?.note).toBe('Entscheidung 04.02.2027') // nächste Zukunft, nicht die 12.09 in der Vergangenheit
+    expect(ecb?.note).toBe('04.02.2027') // nächste Zukunft, nicht die 12.09 in der Vergangenheit
   })
 
   it('Kalender fehlt → Zinsquotes ohne note', async () => {

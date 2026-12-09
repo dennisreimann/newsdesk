@@ -34,21 +34,22 @@ function useTheme(): [boolean, () => void] {
 
 export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
   if (marketRow.length === 0) return null
-  // Zweizeilig: BTC, EUR/USD, Gold oben, der Rest darunter —
-  // umbrechend (kein Scroll). Reihenfolge kommt aus fetchMarket.
+  // Reihenfolge kommt aus fetchMarket.
   // Einheiten: $/€ vorangestellt, % als Suffix (Zins-Konvention).
   const value = (q: MarketQuote) => (
-    <span className="market-value">
-      {q.unit && q.unit !== '%' ? `${q.unit}` : ''}
-      {q.value.toLocaleString('de-DE', { maximumFractionDigits: 2 })}
-      {q.unit === '%' ? ' %' : ''}
+    <>
+      <span className="market-value">
+        {q.unit && q.unit !== '%' ? `${q.unit}` : ''}
+        {q.value.toLocaleString('de-DE', { maximumFractionDigits: 2 })}
+        {q.unit === '%' ? ' %' : ''}
+      </span>
       {q.changePct !== undefined && (
-        <span className={q.changePct >= 0 ? 'up' : 'down'}>
-          {q.changePct >= 0 ? ' +' : ' '}
+        <span className={`market-note market-change ${q.changePct >= 0 ? 'up' : 'down'}`}>
+          {q.changePct >= 0 ? '+' : ''}
           {q.changePct.toFixed(2)} %
         </span>
       )}
-    </span>
+    </>
   )
   return (
     <div className="market-row" data-testid="market-row">

@@ -14,11 +14,12 @@ const latest: Digest = {
     { symbol: 'EURUSD', label: 'EUR/USD', value: 1.1, source: 'frankfurter', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'GOLD', label: 'Gold', value: 2700, unit: '$', source: 'gold-api', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'WTI', label: 'Öl (WTI)', value: 86.72, unit: '$', changePct: 4.77, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
-    { symbol: 'US10Y', label: 'US-10Y', value: 5.08, unit: '%', changePct: 0.2, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'SP500', label: 'S&P 500', value: 7406, changePct: 0.06, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
+    { symbol: 'US10Y', label: 'US-10Y', value: 5.08, unit: '%', changePct: 0.2, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'DE10Y', label: 'Bund 10Y', value: 3.24, unit: '%', changePct: -1.19, source: 'ecb', fetchedAt: '2026-12-07T12:00:00Z' },
-    { symbol: 'ECBRATE', label: 'EZB-Zins', value: 2.5, unit: '%', source: 'ecb', fetchedAt: '2026-12-07T12:00:00Z', note: 'Entscheidung 16.12.2026' },
-    { symbol: 'DAX', label: 'DAX', value: 25799, unit: '€', changePct: -0.45, source: 'yahoo', fetchedAt: '2026-12-07T12:00:00Z' }
+    { symbol: 'DAX', label: 'DAX', value: 25799, unit: '€', changePct: -0.45, source: 'yahoo', fetchedAt: '2026-12-07T12:00:00Z' },
+    { symbol: 'ECBRATE', label: 'EZB-Zins', value: 2.5, unit: '%', source: 'ecb', fetchedAt: '2026-12-07T12:00:00Z', note: '16.12.2026' },
+    { symbol: 'FEDRATE', label: 'Fed-Zins', value: 4.0, unit: '%', source: 'fred', fetchedAt: '2026-12-07T12:00:00Z', note: '09.12.2026' }
   ],
   items: [
     {
@@ -134,10 +135,13 @@ describe('App', () => {
     const row = document.querySelector('.market-row') as HTMLElement
     const symbols = Array.from(row.querySelectorAll('.market-label')).map(el => el.textContent)
     // Zeile 1: BTC, EUR/USD, Gold, Öl — Zeile 2: US-10Y, S&P 500, Bund, EZB-Zins, DAX
-    expect(symbols).toEqual(['Bitcoin', 'EUR/USD', 'Gold', 'Öl (WTI)', 'US-10Y', 'S&P 500', 'Bund 10Y', 'EZB-Zins', 'DAX'])
+    expect(symbols).toEqual(['Bitcoin', 'EUR/USD', 'Gold', 'Öl (WTI)', 'S&P 500', 'US-10Y', 'Bund 10Y', 'DAX', 'EZB-Zins', 'Fed-Zins'])
+    // changePct in eigener Zeile
+    const sp500 = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'S&P 500') as HTMLElement
+    expect(sp500.querySelector('.market-change')?.textContent).toMatch(/\+0\.06 %/)
     // note (Entscheidungstermin) unter dem Wert
     const ecb = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'EZB-Zins') as HTMLElement
-    expect(ecb.querySelector('.market-note')?.textContent).toBe('Entscheidung 16.12.2026')
+    expect(ecb.querySelector('.market-note')?.textContent).toBe('16.12.2026')
   })
 
   it('initialData gesetzt → kein Fetch, Direktrender', async () => {

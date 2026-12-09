@@ -50,6 +50,20 @@
         "changePct": -1.2993116398768345
       },
       {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
+      },
+      {
         "symbol": "DAX",
         "label": "DAX",
         "value": 25799.36,
@@ -111,6 +125,20 @@
         "changePct": -1.2993116398768345
       },
       {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
+      },
+      {
         "symbol": "DAX",
         "label": "DAX",
         "value": 25799.36,
@@ -163,6 +191,20 @@
         "value": 7222.54,
         "unit": "$",
         "changePct": -1.0213688507853118
+      },
+      {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
       },
       {
         "symbol": "DAX",
@@ -226,6 +268,20 @@
         "changePct": -1.2993116398768345
       },
       {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
+      },
+      {
         "symbol": "DAX",
         "label": "DAX",
         "value": 25938.87,
@@ -285,6 +341,20 @@
         "value": 3.2408609553,
         "unit": "%",
         "changePct": -1.2993116398768345
+      },
+      {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
       },
       {
         "symbol": "DAX",
@@ -348,6 +418,20 @@
         "changePct": -1.2993116398768345
       },
       {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
+      },
+      {
         "symbol": "DAX",
         "label": "DAX",
         "value": 25758.99,
@@ -407,6 +491,20 @@
         "value": 3.2318987414,
         "unit": "%",
         "changePct": -0.2765380565106729
+      },
+      {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%",
+        "note": "16.12.2026"
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4,
+        "unit": "%",
+        "note": "09.12.2026"
       },
       {
         "symbol": "DAX",
@@ -476,7 +574,7 @@
         "unit": "%",
         "source": "ecb",
         "fetchedAt": "2026-12-09T09:40:28.156Z",
-        "note": "Entscheidung 16.12.2026"
+        "note": "16.12.2026"
       },
       {
         "symbol": "FEDRATE",
@@ -485,7 +583,7 @@
         "unit": "%",
         "source": "fred",
         "fetchedAt": "2026-12-09T09:40:28.156Z",
-        "note": "Entscheidung 09.12.2026"
+        "note": "09.12.2026"
       },
       {
         "symbol": "DAX",

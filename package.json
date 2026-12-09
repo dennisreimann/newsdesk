@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "start": "vite preview",
+    "start": "node scripts/copy-content.mjs && vite",
     "test": "vitest run",
     "build": "node scripts/copy-content.mjs && vite build && tsx scripts/generate-static.mjs && node scripts/build-feeds.mjs"
   },
