@@ -67,6 +67,24 @@
       "fetchedAt": "2026-12-08T17:00:20.156Z"
     },
     {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-09T09:40:28.156Z",
+      "note": "Entscheidung 16.12.2026"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-09T09:40:28.156Z",
+      "note": "Entscheidung 09.12.2026"
+    },
+    {
       "symbol": "DAX",
       "label": "DAX",
       "value": 25758.99,
