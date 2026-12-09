@@ -81,12 +81,14 @@ describe('runWire', () => {
       const contentDir = join(root, 'content')
       await mkdir(join(contentDir, 'wire'), { recursive: true })
       await writeFile(join(contentDir, 'wire', 'published-titles.json'), JSON.stringify([
-        { title: 'EZB senkt Leitzins um 25 Basispunkte gestern', dateISO: '2026-12-06T10:00:00+01:00' }
+        { title: 'EZB senkt Leitzins um 25 Basispunkte gestern', dateISO: '2026-12-06T10:00:00+01:00' },
+        { title: 'Meldung A der drittletzten Ausgabe', dateISO: '2026-12-06T06:00:00+01:00' },
+        { title: 'Meldung B der viertletzten Ausgabe', dateISO: '2026-12-05T22:00:00+01:00' }
       ]))
       await expect(runWire({
         now: slot10, dataDir: join(root, 'data'), contentDir,
         fetchImpl: happyFetch, sourcesPath: 'sources.yaml', callLlmFn: vi.fn().mockResolvedValue(validDigestJson)
-      })).rejects.toThrow(EmptyWireError) // alle Items sind die gedoppelte Story
+      })).rejects.toThrow(EmptyWireError) // alle Items sind die gedoppelte Story (in den letzten 3 Ausgaben)
     } finally {
       await rm(root, { recursive: true, force: true })
     }
@@ -98,6 +100,7 @@ describe('runWire', () => {
       const contentDir = join(root, 'content')
       await mkdir(join(contentDir, 'wire'), { recursive: true })
       await writeFile(join(contentDir, 'wire', 'published-titles.json'), JSON.stringify([
+        { title: 'EZB senkt Leitzins um 25 Basispunkte (4. Ausgabe)', dateISO: '2026-12-05T22:00:00+01:00' }, // außerhalb der 3 neuesten Ausgaben
         { title: 'Vollkommen andere Meldung über Börsen in Tokio', dateISO: '2026-12-06T10:00:00+01:00' }
       ]))
       const result = await runWire({

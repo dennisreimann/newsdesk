@@ -43,17 +43,19 @@ export interface RunWireResult {
   slot?: string
 }
 
-// Published-Dedupe: Cluster aussieben, deren Titel einer in den letzten 24 h
-// bereits veröffentlichten Meldung ähnlich ist (max aus Trigramm-/Wort-Jaccard;
+// Published-Dedupe: Cluster aussieben, deren Titel in den letzten 3 Ausgaben
+// bereits veröffentlicht wurde (max aus Trigramm-/Wort-Jaccard;
 // Kalibrierung: echte Dupes ≥ 0.30, Negativfälle ≤ 0.08 → Threshold 0.28).
 const PUBLISHED_DEDUPE_THRESHOLD = 0.28
-const PUBLISHED_DEDUPE_HOURS = 24
+const PUBLISHED_DEDUPE_EDITIONS = 3
 
 async function dedupeAgainstPublished(clusters: Cluster[], deps: RunWireDeps): Promise<Cluster[]> {
   const published = await readPublishedTitles(deps.contentDir)
   if (published.length === 0) return clusters
-  const cutoff = deps.now.getTime() - PUBLISHED_DEDUPE_HOURS * 60 * 60 * 1000
-  const recent = published.filter(p => new Date(p.dateISO).getTime() >= cutoff)
+  const editions = [...new Set(published.map(p => p.dateISO))]
+    .sort((a, b) => (a < b ? 1 : -1))
+    .slice(0, PUBLISHED_DEDUPE_EDITIONS)
+  const recent = published.filter(p => editions.includes(p.dateISO))
   if (recent.length === 0) return clusters
   return clusters.filter(c =>
     !recent.some(p => similarTitles(c.title, p.title) >= PUBLISHED_DEDUPE_THRESHOLD)

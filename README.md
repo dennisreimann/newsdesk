@@ -130,8 +130,12 @@ npx tsx pipeline/cli.ts run
   (Core, LND, Electrum, BTCPay Server, Mempool u. a.). Bei jedem Lauf checkt
   die Pipeline die Release-Listen (GitHub-API, keylos); Repos ohne Releases
   fallen auf Tags zurück (z. B. GrapheneOS). Neue Releases/Tags der letzten
-  3 Tage werden als **eine Batch-Meldung „Code-Updates"** pro Ausgabe
+  3 Tage werden als **eine Batch-Meldung „Code-Updates“** pro Ausgabe
   angekündigt (Dedupe über `data/gh-announced.json`).
+- **Doppelungen:** Meldungen der letzten **3 Ausgaben** werden gegen neue
+  Cluster gefiltert (`content/wire/published-titles.json`, Titelsimilarity
+  ≥ 0.28) — dieselbe Story erscheint nicht mehr in aufeinanderfolgenden
+  Ausgaben.
 
 ## Wartung
 
