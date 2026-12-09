@@ -15,9 +15,9 @@ const latest: Digest = {
     { symbol: 'GOLD', label: 'Gold', value: 2700, unit: '$', source: 'gold-api', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'WTI', label: 'Öl (WTI)', value: 86.72, unit: '$', changePct: 4.77, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'SP500', label: 'S&P 500', value: 7406, changePct: 0.06, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
+    { symbol: 'DAX', label: 'DAX', value: 25799, unit: '€', changePct: -0.45, source: 'yahoo', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'US10Y', label: 'US-10Y', value: 5.08, unit: '%', changePct: 0.2, source: 'fred', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'DE10Y', label: 'Bund 10Y', value: 3.24, unit: '%', changePct: -1.19, source: 'ecb', fetchedAt: '2026-12-07T12:00:00Z' },
-    { symbol: 'DAX', label: 'DAX', value: 25799, unit: '€', changePct: -0.45, source: 'yahoo', fetchedAt: '2026-12-07T12:00:00Z' },
     { symbol: 'ECBRATE', label: 'EZB-Zins', value: 2.5, unit: '%', source: 'ecb', fetchedAt: '2026-12-07T12:00:00Z', note: '16.12.2026' },
     { symbol: 'FEDRATE', label: 'Fed-Zins', value: 4.0, unit: '%', source: 'fred', fetchedAt: '2026-12-07T12:00:00Z', note: '09.12.2026' }
   ],
@@ -76,8 +76,11 @@ describe('App', () => {
     vi.stubGlobal('fetch', mockFetch())
     render(<App />)
     await waitFor(() => expect(screen.getByText('Morning Brief')).toBeTruthy())
+    // Tagesgruppierung: Datum als Gruppen-Header, links nur die Uhrzeit
+    const heads = Array.from(document.querySelectorAll('.wire-day-head')).map(el => el.textContent)
+    expect(heads).toEqual(['Heute · 07.12.2026', 'Gestern · 06.12.2026'])
     const link = screen.getByText('Morning Brief').closest('a') as HTMLElement
-    expect(link.querySelector('.wire-date')?.textContent).toMatch(/06\.12\.2026 · 06:00/)
+    expect(link.querySelector('.wire-date')?.textContent).toMatch(/^06:00$/)
     // Blockzeit pro Eintrag (aus dem Post), nicht die von latest
     const blocks = Array.from(document.querySelectorAll('.wire-block')).map(el => el.textContent)
     expect(blocks).toEqual(['979170', '977500'])
@@ -135,7 +138,7 @@ describe('App', () => {
     const row = document.querySelector('.market-row') as HTMLElement
     const symbols = Array.from(row.querySelectorAll('.market-label')).map(el => el.textContent)
     // Zeile 1: BTC, EUR/USD, Gold, Öl — Zeile 2: US-10Y, S&P 500, Bund, EZB-Zins, DAX
-    expect(symbols).toEqual(['Bitcoin', 'EUR/USD', 'Gold', 'Öl (WTI)', 'S&P 500', 'US-10Y', 'Bund 10Y', 'DAX', 'EZB-Zins', 'Fed-Zins'])
+    expect(symbols).toEqual(['Bitcoin', 'EUR/USD', 'Gold', 'Öl (WTI)', 'S&P 500', 'DAX', 'US-10Y', 'Bund 10Y', 'EZB-Zins', 'Fed-Zins'])
     // changePct in eigener Zeile
     const sp500 = Array.from(row.querySelectorAll('.market-quote')).find(el => el.querySelector('.market-label')?.textContent === 'S&P 500') as HTMLElement
     expect(sp500.querySelector('.market-change')?.textContent).toMatch(/\+0\.06 %/)

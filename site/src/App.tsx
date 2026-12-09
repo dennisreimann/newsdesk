@@ -64,24 +64,38 @@ export function MarketRow({ marketRow }: { marketRow: MarketQuote[] }) {
   )
 }
 
-/** Startseiten-Liste: nur die letzten 5 Tage; Älteres → Archiv. */
-export const LIST_WINDOW_DAYS = 5
+/** Startseiten-Liste: nur die letzten 3 Tage, tageweise gruppiert; Älteres → Archiv. */
+export const LIST_WINDOW_DAYS = 3
 
 export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHeight?: number }) {
   const newest = index[0]?.publishedAt
   const cutoff = newest ? new Date(newest).getTime() - LIST_WINDOW_DAYS * 24 * 60 * 60 * 1000 : 0
   const entries = index.filter(e => new Date(e.publishedAt).getTime() >= cutoff)
+  // Tagesgruppen: relativ zum neuesten Eintrag (Heute/Gestern), sonst Wochentag + Datum
+  const dayOf = (iso: string) => new Date(iso).toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })
+  const groups: Array<{ label: string; entries: IndexEntry[] }> = []
+  for (const e of entries) {
+    const key = dayOf(e.publishedAt)
+    let label: string
+    if (key === dayOf(newest!)) label = `Heute · ${key}`
+    else if (key === dayOf(new Date(new Date(newest!).getTime() - 86_400_000))) label = `Gestern · ${key}`
+    else label = `${new Date(e.publishedAt).toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', weekday: 'long' })} · ${key}`
+    let g = groups.find(x => x.label === label)
+    if (!g) { g = { label, entries: [] }; groups.push(g) }
+    g.entries.push(e)
+  }
   return (
     <section className="wire-list" data-testid="wire-list">
-      <ul>
-        {entries.map(e => (
-          <li key={e.slug}>
-            <a href={`/posts/${e.slug}/`}>
-              <span className="wire-date">
-                {new Date(e.publishedAt).toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', day: '2-digit', month: '2-digit', year: 'numeric' })}
-                {' · '}
-                {new Date(e.publishedAt).toLocaleTimeString('de-DE', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' })}
-              </span>
+      {groups.map(g => (
+        <div className="wire-day" key={g.label}>
+          <div className="wire-day-head">{g.label}</div>
+          <ul>
+            {g.entries.map(e => (
+              <li key={e.slug}>
+                <a href={`/posts/${e.slug}/`}>
+                  <span className="wire-date">
+                    {new Date(e.publishedAt).toLocaleTimeString('de-DE', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' })}
+                  </span>
               <span className="wire-title">
                 {(e.blockHeight ?? blockHeight) !== undefined && (
                   <>
@@ -92,9 +106,11 @@ export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHei
                 {e.title}
               </span>
             </a>
-          </li>
-        ))}
-      </ul>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
       <a className="archive-link" href="/posts/">→ Archiv</a>
     </section>
   )
