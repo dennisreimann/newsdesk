@@ -7,6 +7,7 @@
 - { name: ftmarkets,       feed: "https://www.ft.com/markets?format=rss",  categories: [macro] }
 - { name: ftworld,       feed: "https://www.ft.com/world?format=rss",  categories: [macro] }
 - { name: ftcompanies,       feed: "https://www.ft.com/companies?format=rss",  categories: [macro] }
+- { name: zerohedge,          feed: "https://cms.zerohedge.com/fullrss2.xml",    categories: [macro] }
 # bitcoin (weight default 3)
 - { name: citadelwire,     feed: "https://citadelwire.com/feed/briefings.xml",     categories: [macro, bitcoin, security, ai] }
 - { name: theblock,        feed: "https://www.theblock.co/rss.xml",       categories: [bitcoin] }
@@ -15,6 +16,8 @@
 - { name: bitcoinmagazine, feed: "https://bitcoinmagazine.com/feed",      categories: [bitcoin] }
 - { name: blockworks,      feed: "https://blockworks.com/feed",           categories: [bitcoin, macro] }
 - { name: cointelegraph,   feed: "https://cointelegraph.de/rss",         categories: [bitcoin], weight: 1 } # DE-Version, 30 Items
+- { name: bitcoincom-de,    feed: "https://news.bitcoin.com/de/feed/",    categories: [bitcoin] } # DE-Version
+- { name: coindesk,         feed: "https://www.coindesk.com/arc/outboundfeeds/rss/", categories: [bitcoin] } # aktuell 429-Bot-Schutz → wird übersprungen, bis erreichbar
 # security (weight default 3)
 - { name: golem-security,  feed: "https://rss.golem.de/rss.php?tp=sec&mrss=1", categories: [security] }
 - { name: heise,           feed: "https://www.heise.de/rss/heise-top-atom.xml",        categories: [security, ai] } # DE-General; redaktionell themengefiltert (pipeline/themes.ts)
@@ -34,5 +37,4 @@
 # deaktiviert (Dokumentation):
 # reuters:      öffentliches RSS eingestellt (arc-outboundfeeds → 404); Google-News-Bridge liefert nur Redirect-Links → bewusst nicht aktiviert
 # ap:           Cloudflare-Challenge (403) für Datacenter-IPs
-# coindesk:     429-Bot-Schutz auf allen Feed-Pfaden
 # nostr-primal: kein standardisierter RSS-Feed (Spec: „ausgewählte Nostr-Primal-Wires")
