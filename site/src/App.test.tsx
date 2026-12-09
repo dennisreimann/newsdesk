@@ -78,7 +78,7 @@ describe('App', () => {
     await waitFor(() => expect(screen.getByText('Morning Brief')).toBeTruthy())
     // Tagesgruppierung: Datum als Gruppen-Header, links nur die Uhrzeit
     const heads = Array.from(document.querySelectorAll('.wire-day-head')).map(el => el.textContent)
-    expect(heads).toEqual(['Heute · 07.12.2026', 'Gestern · 06.12.2026'])
+    expect(heads).toEqual(['Heute', 'Gestern'])
     const link = screen.getByText('Morning Brief').closest('a') as HTMLElement
     expect(link.querySelector('.wire-date')?.textContent).toMatch(/^06:00$/)
     // Blockzeit pro Eintrag (aus dem Post), nicht die von latest

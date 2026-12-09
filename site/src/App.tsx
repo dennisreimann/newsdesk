@@ -77,9 +77,9 @@ export function WireList({ index, blockHeight }: { index: IndexEntry[]; blockHei
   for (const e of entries) {
     const key = dayOf(e.publishedAt)
     let label: string
-    if (key === dayOf(newest!)) label = `Heute · ${key}`
-    else if (key === dayOf(new Date(new Date(newest!).getTime() - 86_400_000))) label = `Gestern · ${key}`
-    else label = `${new Date(e.publishedAt).toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', weekday: 'long' })} · ${key}`
+    if (key === dayOf(newest!)) label = `Heute`
+    else if (key === dayOf(new Date(new Date(newest!).getTime() - 86_400_000))) label = `Gestern`
+    else label = new Date(e.publishedAt).toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin', weekday: 'long' })
     let g = groups.find(x => x.label === label)
     if (!g) { g = { label, entries: [] }; groups.push(g) }
     g.entries.push(e)

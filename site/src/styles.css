@@ -36,7 +36,7 @@ body {
 .rss-button:hover { color: var(--accent); }
 
 /* Werteband: Grid 2×4 — vier Einträge je Zeile, exakt gleiche Spaltenbreiten */
-.market-row { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 1.5rem; row-gap: .8rem; padding: .9rem 0; border-bottom: 1px solid var(--border); margin-bottom: .5rem; }
+.market-row { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 1.5rem; row-gap: .8rem; padding: .9rem 0; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
 .market-quote { display: flex; flex-direction: column; font-variant-numeric: tabular-nums; min-width: 0; }
 .market-label { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
 .market-note { color: var(--muted); font-size: .825em; white-space: nowrap; }
@@ -50,7 +50,9 @@ body {
 .wire-list a:hover .wire-title { color: var(--accent); }
 .wire-type { font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); min-width: 4.5rem; }
 .wire-title { flex: 1; }
-.wire-date { color: var(--muted); font-size: .95rem; white-space: nowrap; min-width: 8.25rem; }
+.wire-day { margin-bottom: 1.5rem; }
+.wire-day-head { font-weight: 600; }
+.wire-date { color: var(--muted); font-size: .95rem; white-space: nowrap; min-width: 3rem; }
 .wire-block { color: var(--accent); font-variant-numeric: tabular-nums; }
 .wire-dot { color: var(--muted); }
 .wire-date-line { padding-top: .5rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border); }
