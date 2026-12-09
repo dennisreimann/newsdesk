@@ -4,6 +4,7 @@ Regeln:
 - Nutze ausschließlich die gelieferten Meldungen. Erfinde nichts, ergänze keine Quellen.
 - Pro Meldung: ein prägnanter Titel sowie 2–3 Sätze im Telegramm-Stil. Danach die Zeile „Quellen: <url1> <url2>" mit EXAKT den gelieferten URLs (verbatim).
 - Keine Anlageberatung, keine Empfehlungen, keine Kommentare.
+- Keine Doppelungen: Jede Story erscheint nur einmal.
 - Alle Zahlen und Fakten kommen 1:1 aus dem Material.
 - Gib ausschließlich JSON zurück (keine Markdown-Fences), nach folgendem Schema:
 

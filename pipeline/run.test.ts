@@ -75,6 +75,42 @@ describe('runWire', () => {
     }
   })
 
+  it('(e) Published-Dedupe: Cluster ähnlich zu gestern veröffentlichter Meldung wird ausgesiebt', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const contentDir = join(root, 'content')
+      await mkdir(join(contentDir, 'wire'), { recursive: true })
+      await writeFile(join(contentDir, 'wire', 'published-titles.json'), JSON.stringify([
+        { title: 'EZB senkt Leitzins um 25 Basispunkte gestern', dateISO: '2026-12-06T10:00:00+01:00' }
+      ]))
+      await expect(runWire({
+        now: slot10, dataDir: join(root, 'data'), contentDir,
+        fetchImpl: happyFetch, sourcesPath: 'sources.yaml', callLlmFn: vi.fn().mockResolvedValue(validDigestJson)
+      })).rejects.toThrow(EmptyWireError) // alle Items sind die gedoppelte Story
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
+  it('(f) Published-Dedupe: unähnlicher Titel bleibt unberührt', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const contentDir = join(root, 'content')
+      await mkdir(join(contentDir, 'wire'), { recursive: true })
+      await writeFile(join(contentDir, 'wire', 'published-titles.json'), JSON.stringify([
+        { title: 'Vollkommen andere Meldung über Börsen in Tokio', dateISO: '2026-12-06T10:00:00+01:00' }
+      ]))
+      const result = await runWire({
+        now: slot10, dataDir: join(root, 'data'), contentDir,
+        fetchImpl: happyFetch, sourcesPath: 'sources.yaml', callLlmFn: vi.fn().mockResolvedValue(validDigestJson),
+        ghReposPath: 'pipeline/fixtures/gh-repos.yaml', stateDir: join(root, 'data')
+      })
+      expect(result.published).toBe(true)
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
   it('(d) Validierungsfehler → 1 Compose-Retry mit Fehlermeldung, dann publish', async () => {
     const root = await mkdtemp(join(tmpdir(), 'runwire-'))
     try {

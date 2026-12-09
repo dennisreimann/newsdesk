@@ -97,6 +97,30 @@ async function readIndexRaw(contentDir: string): Promise<IndexEntry[]> {
   }
 }
 
+const PUBLISHED_TITLES_DAYS = 7
+
+async function readPublishedTitlesRaw(contentDir: string): Promise<Array<{ title: string; dateISO: string }>> {
+  try {
+    return JSON.parse(await readFile(`${contentDir}/wire/published-titles.json`, 'utf8'))
+  } catch {
+    return []
+  }
+}
+
+/** Meldungstitel der letzten 7 Tage — Basis für das Published-Dedupe in runWire. */
+export async function readPublishedTitles(contentDir: string) {
+  return readPublishedTitlesRaw(contentDir)
+}
+
+async function updatePublishedTitles(d: Digest, contentDir: string): Promise<void> {
+  const existing = await readPublishedTitlesRaw(contentDir)
+  const cutoff = Date.now() - PUBLISHED_TITLES_DAYS * 24 * 60 * 60 * 1000
+  const kept = existing.filter(e => new Date(e.dateISO).getTime() >= cutoff)
+  const entries = d.items.map(i => ({ title: i.title, dateISO: d.dateISO }))
+  await mkdir(`${contentDir}/wire`, { recursive: true })
+  await writeFile(`${contentDir}/wire/published-titles.json`, JSON.stringify([...kept, ...entries], null, 2), 'utf8')
+}
+
 export async function publishLatest(d: Digest, contentDir: string): Promise<void> {
   const wireDir = `${contentDir}/wire`
   await mkdir(wireDir, { recursive: true })
@@ -116,6 +140,7 @@ export async function publish(d: Digest, opts: PublishOptions): Promise<Publishe
   await writeFile(mdPath, digestMarkdown(d), 'utf8')
   await publishLatest(d, opts.contentDir)
   await updateMarketHistory(d, opts.contentDir)
+  await updatePublishedTitles(d, opts.contentDir)
 
   const entry: IndexEntry = {
     slug,

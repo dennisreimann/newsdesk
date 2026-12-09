@@ -32,6 +32,21 @@ function jaccard(a: Set<string>, b: Set<string>): number {
   return inter / (a.size + b.size - inter)
 }
 
+const DEDUPE_STOPWORDS = new Set([
+  'der', 'die', 'das', 'und', 'ist', 'von', 'mit', 'auf', 'fuer', 'um', 'im', 'in', 'an', 'am',
+  'den', 'dem', 'des', 'ein', 'eine', 'sich', 'nicht', 'auch', 'noch', 'nur', 'seit', 'gegen',
+  'zum', 'zur', 'vom', 'beim', 'es', 'man', 'aus', 'bei', 'nach', 'ueber', 'the'
+])
+
+/** Ähnlichkeit 0..1 für Published-Dedupe: max(Trigramm-Jaccard, Inhaltswort-Jaccard). */
+export function similarTitles(a: string, b: string): number {
+  const ta = trigrams(a)
+  const tb = trigrams(b)
+  const wa = new Set(normalizeTitle(a).split(' ').filter(w => w && !DEDUPE_STOPWORDS.has(w)))
+  const wb = new Set(normalizeTitle(b).split(' ').filter(w => w && !DEDUPE_STOPWORDS.has(w)))
+  return Math.max(jaccard(ta, tb), jaccard(wa, wb))
+}
+
 export function slugify(title: string): string {
   return normalizeTitle(title).replace(/\s+/g, '-').slice(0, 60) || 'meldung'
 }

@@ -1,15 +1,15 @@
-import type { Digest, MarketQuote, RawItem } from '../shared/types.js'
+import type { Cluster, Digest, MarketQuote, RawItem } from '../shared/types.js'
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { loadSources } from './sources.js'
 import { fetchFeeds } from './fetch.js'
 import { fetchReleases, loadGhRepos } from './gh-releases.js'
 import { filterThemedSources } from './themes.js'
 import { saveRaw } from './raw-store.js'
-import { clusterItems, rankClusters } from './cluster.js'
+import { clusterItems, rankClusters, similarTitles } from './cluster.js'
 import { fetchMarket } from './market.js'
 import { composeWire, berlinISO, type ComposeContext } from './compose-wire.js'
 import { validateDigest } from './validate.js'
-import { publish, publishLatest, readIndex, readMarketHistory } from './publish.js'
+import { publish, publishLatest, readIndex, readMarketHistory, readPublishedTitles } from './publish.js'
 import { shouldPublish, lastDueSlot } from './schedule.js'
 
 export class EmptyWireError extends Error {
@@ -41,6 +41,23 @@ export interface RunWireResult {
   reason?: 'outside-slot' | 'already-published'
   digest?: Digest
   slot?: string
+}
+
+// Published-Dedupe: Cluster aussieben, deren Titel einer in den letzten 24 h
+// bereits veröffentlichten Meldung ähnlich ist (max aus Trigramm-/Wort-Jaccard;
+// Kalibrierung: echte Dupes ≥ 0.30, Negativfälle ≤ 0.08 → Threshold 0.28).
+const PUBLISHED_DEDUPE_THRESHOLD = 0.28
+const PUBLISHED_DEDUPE_HOURS = 24
+
+async function dedupeAgainstPublished(clusters: Cluster[], deps: RunWireDeps): Promise<Cluster[]> {
+  const published = await readPublishedTitles(deps.contentDir)
+  if (published.length === 0) return clusters
+  const cutoff = deps.now.getTime() - PUBLISHED_DEDUPE_HOURS * 60 * 60 * 1000
+  const recent = published.filter(p => new Date(p.dateISO).getTime() >= cutoff)
+  if (recent.length === 0) return clusters
+  return clusters.filter(c =>
+    !recent.some(p => similarTitles(c.title, p.title) >= PUBLISHED_DEDUPE_THRESHOLD)
+  )
 }
 
 async function enrichChangePct(row: MarketQuote[], contentDir: string, now: Date): Promise<MarketQuote[]> {
@@ -138,7 +155,10 @@ export async function runWire(deps: RunWireDeps): Promise<RunWireResult> {
   await saveRaw(deps.dataDir, deps.now.toISOString(), allItems)
   // Rohdaten bleiben unbegrenzt erhalten (auditierte Historie, kein Prune).
 
-  const clusters = clusterItems(allItems, { now: deps.now })
+  const clusters = await dedupeAgainstPublished(
+    clusterItems(allItems, { now: deps.now }),
+    deps
+  )
   if (clusters.length === 0) throw new EmptyWireError()
 
   const { row, blockHeight } = await fetchMarket({ now: deps.now, fetchImpl: deps.fetchImpl })

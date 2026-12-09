@@ -55,6 +55,19 @@ describe('publish', () => {
     }
   })
 
+  it('publish führt die Meldungstitel als published-titles (Dedupe-Basis)', async () => {
+    const dir = await tempDir()
+    try {
+      await publish(digest, { contentDir: dir, now: new Date('2026-12-07T09:00:32Z') })
+      const titles = JSON.parse(await readFile(join(dir, 'wire', 'published-titles.json'), 'utf8'))
+      expect(titles.length).toBe(1)
+      expect(titles[0].title).toBe(digest.items[0].title)
+      expect(titles[0].dateISO).toBe(digest.dateISO)
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
+  })
+
   it('publish schreibt zusätzlich content/wire/latest.json', async () => {
     const dir = await tempDir()
     try {
