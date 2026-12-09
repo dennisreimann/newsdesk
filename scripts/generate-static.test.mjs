@@ -98,7 +98,10 @@ describe('generateStatic', () => {
       expect(postHtml).toContain('site-footer') // gleicher Footer wie Startseite
       expect(postHtml).toContain('Datenschutz')
       expect(postHtml).toContain('class="market-row"') // Werteband auch auf Detailseite
-      expect(postHtml).toContain('Einträge von') // Meta-Zeile der Detailseite
+expect(postHtml).toContain('Einträge von') // Meta-Zeile der Detailseite
+      // Header wie Startseite: RSS-Button + Theme-Toggle
+      expect(postHtml).toContain('rss-button')
+      expect(postHtml).toContain('theme-toggle')
       expect(postHtml).toContain('<link rel="alternate" type="application/rss+xml" title="NewsDesk — alle Ausgaben" href="/feed.xml" />')
       expect(postHtml).toContain('href="/feed.json"')
       const archivHtml = await readFile(join(distDir, 'posts', 'index.html'), 'utf8')

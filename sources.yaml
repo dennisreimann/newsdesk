@@ -7,14 +7,15 @@
 - { name: ftmarkets,       feed: "https://www.ft.com/markets?format=rss",  categories: [macro] }
 - { name: ftworld,       feed: "https://www.ft.com/world?format=rss",  categories: [macro] }
 - { name: ftcompanies,       feed: "https://www.ft.com/companies?format=rss",  categories: [macro] }
-# bitcoin (weight default 3; Cointelegraph „gefiltert laut Spec" → weight 1)
+# bitcoin (weight default 3)
+- { name: citadelwire,     feed: "https://citadelwire.com/feed/briefings.xml",     categories: [macro, bitcoin, security, ai] }
 - { name: theblock,        feed: "https://www.theblock.co/rss.xml",       categories: [bitcoin] }
 - { name: bitbo,           feed: "https://bitbo.io/news/feed.xml",         categories: [bitcoin] }
 - { name: nobsbitcoin,     feed: "https://www.nobsbitcoin.com/rss/",       categories: [bitcoin] }
 - { name: bitcoinmagazine, feed: "https://bitcoinmagazine.com/feed",      categories: [bitcoin] }
 - { name: blockworks,      feed: "https://blockworks.com/feed",           categories: [bitcoin, macro] }
 - { name: cointelegraph,   feed: "https://cointelegraph.de/rss",         categories: [bitcoin], weight: 1 } # DE-Version, 30 Items
-# security (weight default 3; IT-Security-Spur)
+# security (weight default 3)
 - { name: golem-security,  feed: "https://rss.golem.de/rss.php?tp=sec&mrss=1", categories: [security] }
 - { name: heise,           feed: "https://www.heise.de/rss/heise-top-atom.xml",        categories: [security, ai] } # DE-General; redaktionell themengefiltert (pipeline/themes.ts)
 - { name: golem,           feed: "https://rss.golem.de/rss.php?mrss=1",                categories: [security, ai] } # DE-General; themengefiltert
@@ -26,7 +27,7 @@
 # cryptobriefing:   403 Cloudflare auf allen Feed-Pfaden (/feed/, /artificial-intelligence/feed/)
 # FT-RSS: nur 1 Teaser-Item je Feed (markets/world/companies/technology) — bewusst drin, geringer Ertrag
 # ai (weight default 3)
-- { name: fttech,           feed: "https://www.ft.com/technology?format=rss",            categories: [ai] } # nur 1 Teaser-Item (FT)
+- { name: fttech,           feed: "https://www.ft.com/technology?format=rss",       categories: [ai] } # nur 1 Teaser-Item (FT)
 - { name: arstechnica,     feed: "https://feeds.arstechnica.com/arstechnica/index", categories: [ai] }
 - { name: theverge,        feed: "https://www.theverge.com/rss/index.xml",          categories: [ai] }
 - { name: hackernews,      feed: "https://news.ycombinator.com/rss",                categories: [ai] }

@@ -35,8 +35,22 @@ ${cssHref ? `<link rel="stylesheet" href="${cssHref}" />` : ''}
 <div id="root"><div class="app">
 <header class="site-header">
 <h1 class="brand"><a href="/?back=1" class="brand-link">NEWSDESK</a></h1>
-<div class="header-actions"><a class="rss-button" href="/feed.xml" aria-label="RSS-Feed" title="RSS-Feed">RSS</a></div>
+<div class="header-actions">
+<a class="rss-button" href="/feed.xml" aria-label="RSS-Feed" title="RSS-Feed"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.18 20.82a2.18 2.18 0 1 1-4.36 0 2.18 2.18 0 0 1 4.36 0zM1.82 9.64v3.27c5.06 0 9.18 4.12 9.18 9.18h3.27c0-6.88-5.57-12.45-12.45-12.45zM1.82 3.09v3.27c8.89 0 16.09 7.2 16.09 16.09h3.27c0-10.7-8.66-19.36-19.36-19.36z"/></svg></a>
+<button class="theme-toggle" id="theme-toggle" aria-label="Farbschema wechseln">☀</button>
+</div>
 </header>
+<script>
+(function(){
+  try {
+    if (localStorage.getItem('newsdesk-theme') === 'light') document.documentElement.classList.add('light');
+    document.getElementById('theme-toggle').addEventListener('click', function(){
+      var light = document.documentElement.classList.toggle('light');
+      localStorage.setItem('newsdesk-theme', light ? 'light' : 'dark');
+    });
+  } catch (e) {}
+})();
+</script>
 <main>
 ${body}
 </main>

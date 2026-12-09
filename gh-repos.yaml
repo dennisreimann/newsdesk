@@ -1,4 +1,3 @@
-# Tägliche Release-Checks: GitHub-Repos, deren neue Releases in den Wire kommen.
 - bitcoin/bitcoin
 - bitcoin-core/secp256k1
 - bitcoin-core/HWI
@@ -25,3 +24,5 @@
 - lnbits/lnbits
 - sparrowwallet/sparrow
 - GrapheneOS/platform_manifest
+- anomalyco/opencode
+- earendil-works/pi

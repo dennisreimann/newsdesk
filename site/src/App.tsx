@@ -154,13 +154,17 @@ export function PostView({ digest }: { digest: Digest }) {
             <p key={j}>
               {line.startsWith('Quellen:') ? (
                 <span className="sources">
-                  {line.split(/\s+/).filter(Boolean).map((token, k) =>
-                    token.startsWith('https://') ? (
-                      <a key={k} href={token}>{token.replace(/^https:\/\/([^/]+).*$/, '$1')}</a>
-                    ) : (
-                      <span key={k}>{token} </span>
+                  {line.split(/\s+/).filter(Boolean).map((token, k, tokens) => {
+                    if (!token.startsWith('https://')) return <span key={k}>{token} </span>
+                    // Mehrere Quellen: ' · ' getrennt
+                    const prevIsLink = tokens[k - 1]?.startsWith('https://')
+                    return (
+                      <span key={k}>
+                        {prevIsLink && <span className="wire-dot"> · </span>}
+                        <a href={token}>{token.replace(/^https:\/\/([^/]+).*$/, '$1')}</a>
+                      </span>
                     )
-                  )}
+                  })}
                 </span>
               ) : (
                 line

@@ -30,7 +30,7 @@ describe('loadSources', () => {
 
   it('echte sources.yaml lädt gegen Schema', () => {
     const s = loadSources('sources.yaml')
-    expect(s.length).toBe(24)
+    expect(s.length).toBe(25)
     expect(s.every(x => x.feed.startsWith('https://'))).toBe(true)
     expect(s.find(x => x.name === 'cointelegraph')?.weight).toBe(1)
   })

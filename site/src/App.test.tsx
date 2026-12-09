@@ -22,8 +22,9 @@ const latest: Digest = {
   items: [
     {
       title: 'Bitcoin übersteigt 120000 Dollar',
-      summary: 'Der Kurs ist über die Marke geklettert.\n\nQuellen: https://theblock.co/post/1',
-      sources: ['https://theblock.co/post/1']
+      summary: 'Der Kurs ist über die Marke geklettert.\n\nQuellen: https://theblock.co/post/1 https://theverge.com/a',
+      sources: ['https://theblock.co/post/1', 'https://theverge.com/a'],
+      theme: 'bitcoin'
     }
   ],
   blockHeight: 979170
@@ -115,6 +116,15 @@ describe('App', () => {
     expect(article.innerHTML.indexOf('market-row')).toBeLessThan(article.innerHTML.indexOf('kicker'))
     expect((document.querySelector('.post-view .meta-label') as HTMLElement).textContent).toBe('Einträge von')
     expect((document.querySelector('.post-view .meta-value') as HTMLElement).textContent).toMatch(/07\.12\.2026, 10:00 CET · Block 979170/)
+    // Themen-Badge an der Meldung
+    const badge = document.querySelector('.digest-item .wire-badge') as HTMLElement
+    expect(badge?.textContent).toBe('Bitcoin')
+    expect(badge?.dataset.theme).toBe('bitcoin')
+    // Mehrere Quellen mit ' · ' getrennt
+    const sources = document.querySelector('.digest-item .sources') as HTMLElement
+    const linkTexts = Array.from(sources.querySelectorAll('a')).map(a => a.textContent)
+    expect(linkTexts).toEqual(['theblock.co', 'theverge.com'])
+    expect(sources.textContent).toMatch(/theblock\.co · theverge\.com/)
   })
 
   it('Marktzeile: 2×4 gleiche Spalten (Grid, kein Scroll)', () => {
