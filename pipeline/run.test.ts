@@ -75,6 +75,28 @@ describe('runWire', () => {
     }
   })
 
+  it('(d) Validierungsfehler → 1 Compose-Retry mit Fehlermeldung, dann publish', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const llmFn = vi.fn()
+        .mockResolvedValueOnce(JSON.stringify({ headline: 'X', items: [{ title: 'T', summary: 'Prices surged above resistance', sources: ['https://theblock.co/post/1'] }] }))
+        .mockResolvedValueOnce(validDigestJson)
+      const result = await runWire({
+        now: slot10, dataDir: join(root, 'data'), contentDir: join(root, 'content'),
+        fetchImpl: happyFetch, sourcesPath: 'sources.yaml', callLlmFn: llmFn,
+        ghReposPath: 'pipeline/fixtures/gh-repos.yaml', stateDir: join(root, 'data')
+      })
+      expect(result.published).toBe(true)
+      expect(llmFn).toHaveBeenCalledTimes(2)
+      // Fehlermeldung als Zusatzkontext im Retry
+      const retryUser = llmFn.mock.calls[1][0].user
+      expect(retryUser).toMatch(/ungültig|fehlgeschlagen/i)
+      expect(retryUser).toMatch(/items\[0\]\.summary/)
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
   it('(c) Happy Path → published, Dateien geschrieben', async () => {
     const root = await mkdtemp(join(tmpdir(), 'runwire-'))
     const llmFn = vi.fn().mockResolvedValue(validDigestJson)

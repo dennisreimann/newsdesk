@@ -12,6 +12,8 @@ export interface ComposeContext {
   /** Wird normalerweise von shouldPublish/runWire gesetzt; Default aus Typ. */
   slot?: '06' | '10' | '14' | '18' | '22'
   callLlmFn?: typeof callLlm
+  /** Validierungsfehler des Vorlaufs — als Kontext im Retry. */
+  previousError?: string
 }
 
 const DEFAULT_SLOT: Record<WireType, '06' | '10' | '14' | '18' | '22'> = {
@@ -89,10 +91,14 @@ export async function composeWire(
 
   const attempt = (extraUser?: string) =>
     callLlmFn({ system, user: extraUser ? `${user}\n\n${extraUser}` : user }, ctx.llmEnv)
+  // Validierungsfehler des Vorlaufs (runWire-Retry) als Zusatzkontext.
+  const retryNote = ctx.previousError
+    ? `Deine vorherige Ausgabe war ungültig: ${ctx.previousError}\nErzeuge die Ausgabe erneut, ausschließlich gültiges JSON nach dem Schema. Schreibe die Zusammenfassungen in vollständigen deutschen Sätzen.`
+    : undefined
 
   let rawJson: string
   try {
-    rawJson = await attempt()
+    rawJson = await attempt(retryNote)
   } catch (err) {
     throw new Error(`LLM-Aufruf fehlgeschlagen: ${(err as Error).message}`, { cause: err })
   }

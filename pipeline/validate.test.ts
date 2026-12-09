@@ -68,6 +68,14 @@ describe('validateDigest', () => {
     expect(() => validateDigest(bad, market)).toThrow(ValidationError)
   })
 
+  it('Telegramm-Stil ohne Artikel, mit erweiterten Stopwörtern → ok', () => {
+    const items = [
+      { title: 'T1', summary: 'Bitcoin fällt unter 100.000-Dollar-Marke — Abverkauf an Börsen um 5 %.', sources: ['https://theblock.co/post/1'] },
+      { title: 'T2', summary: 'EZB senkt Zins. Sparer verlieren Milliarden, Banken stocken Reserven auf.', sources: ['https://theblock.co/post/1'] }
+    ]
+    expect(() => validateDigest({ ...valid, items }, market)).not.toThrow()
+  })
+
   it('headline mit NEWSDESK-Kopfzeile → throw (Kopfzeile macht die Seite, nicht das LLM)', () => {
     expect(() => validateDigest({ ...valid, headline: 'NEWSDESK EVENING BRIEF | 07.12.2026 18:00 CET | BLOCK 979170 | BTC …' }, market)).toThrow(ValidationError)
   })

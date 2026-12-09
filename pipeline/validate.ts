@@ -10,7 +10,15 @@ export class ValidationError extends Error {
   }
 }
 
-const GERMAN_STOPWORDS = ['der', 'die', 'das', 'und', 'ist', 'von', 'mit', 'auf', 'für', 'wird', 'wurde', 'haben']
+// Funktionswörter inkl. Telegramm-Stil-Ersatz: Artikel können im Telegramm-Stil
+// wegfallen — deshalb auch Präfix-/Kurzformen ('zum', 'vom', 'beim', 'um'),
+// Pronomen und Negationen. Keine englischen False-Positives ('in', 'an', 'hat' bewusst weggelassen).
+const GERMAN_STOPWORDS = [
+  'der', 'die', 'das', 'und', 'ist', 'von', 'mit', 'auf', 'für', 'wird', 'wurde', 'haben',
+  'ein', 'eine', 'einem', 'einen', 'einer', 'eines', 'des', 'dem', 'den',
+  'sich', 'nicht', 'wie', 'auch', 'noch', 'nur', 'seit', 'gegen',
+  'zum', 'zur', 'vom', 'beim', 'um', 'man', 'es'
+]
 
 function hasGermanStopword(summary: string): boolean {
   const words = summary.toLowerCase().replace(/[^\p{L}\s]/gu, ' ').split(/\s+/)

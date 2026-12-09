@@ -147,19 +147,31 @@ export async function runWire(deps: RunWireDeps): Promise<RunWireResult> {
   // der LLM berührt Marktwerte weiter nicht, validate prüft gegen diese Zeile.
   const rowWithChange = await enrichChangePct(row, deps.contentDir, deps.now)
 
-  const digest = await composeWire(guard.type, rankClusters(clusters), rowWithChange, {
-    now: deps.now,
-    slot: guard.slot || undefined,
-    ...(blockHeight !== undefined ? { blockHeight } : {}),
-    ...(deps.callLlmFn ? { callLlmFn: deps.callLlmFn } : {}),
-    llmEnv: {
-      apiKey: deps.env?.OPENCODE_API_KEY,
-      ...(deps.env?.NEWSDESK_LLM_BASE_URL ? { baseUrl: deps.env.NEWSDESK_LLM_BASE_URL } : {}),
-      ...(deps.env?.NEWSDESK_LLM_MODEL ? { model: deps.env.NEWSDESK_LLM_MODEL } : {})
+  // Compose + Validate mit 1 Retry: Validierungsfehler (z. B. Deutsch-Heuristik)
+  // gehen als Kontext zurück ans LLM, statt den Lauf hart zu beenden.
+  let validated: Digest | undefined
+  let lastError: string | undefined
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const digest = await composeWire(guard.type, rankClusters(clusters), rowWithChange, {
+      now: deps.now,
+      slot: guard.slot || undefined,
+      ...(blockHeight !== undefined ? { blockHeight } : {}),
+      ...(deps.callLlmFn ? { callLlmFn: deps.callLlmFn } : {}),
+      ...(lastError ? { previousError: lastError } : {}),
+      llmEnv: {
+        apiKey: deps.env?.OPENCODE_API_KEY,
+        ...(deps.env?.NEWSDESK_LLM_BASE_URL ? { baseUrl: deps.env.NEWSDESK_LLM_BASE_URL } : {}),
+        ...(deps.env?.NEWSDESK_LLM_MODEL ? { model: deps.env.NEWSDESK_LLM_MODEL } : {})
+      }
+    })
+    try {
+      validated = validateDigest(digest, rowWithChange)
+      break
+    } catch (err) {
+      lastError = (err as Error).message
+      if (attempt === 1) throw err
     }
-  })
-
-  const validated = validateDigest(digest, rowWithChange)
+  }
   await publish(validated, { contentDir: deps.contentDir, now: deps.now })
   await publishLatest(validated, deps.contentDir)
   markReleasesAnnounced(deps, releaseItems)
