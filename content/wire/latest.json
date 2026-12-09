@@ -1,17 +1,17 @@
 {
   "type": "main",
-  "slot": "10",
-  "dateISO": "2026-12-09T12:08:19+01:00",
-  "headline": "KI-Börsendruck, kritische Windows-Lücken und Fed-Entscheidung",
+  "slot": "14",
+  "dateISO": "2026-12-09T14:00:26+01:00",
+  "headline": "Nvidia-Druck an den Märkten, Chrome-Lücken und OpenWRT-Support-Kürzung",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 48556,
+      "value": 49611,
       "unit": "$",
-      "changePct": 1.753693227187967,
+      "changePct": 4.143898529429587,
       "source": "coingecko",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0845986984815619,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3779.820068,
+      "value": 3777.590088,
       "unit": "$",
-      "changePct": -0.04283746470324009,
+      "changePct": -0.05899698821325134,
       "source": "gold-api",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 4.772260480850553,
       "source": "fred",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "SP500",
@@ -55,16 +55,16 @@
       "unit": "$",
       "changePct": -1.0213688507853118,
       "source": "fred",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25915.63,
+      "value": 25893.97,
       "unit": "€",
-      "changePct": 0.6080983765279594,
+      "changePct": 0.5240112287011236,
       "source": "yahoo",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": -0.8224103855582582,
       "source": "ecb",
-      "fetchedAt": "2026-12-09T11:08:19.813Z"
+      "fetchedAt": "2026-12-09T13:00:26.745Z"
     },
     {
       "symbol": "FEDRATE",
@@ -82,7 +82,7 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-09T11:08:19.813Z",
+      "fetchedAt": "2026-12-09T13:00:26.745Z",
       "note": "09.12.2026"
     },
     {
@@ -92,91 +92,85 @@
       "unit": "%",
       "changePct": 0,
       "source": "ecb",
-      "fetchedAt": "2026-12-09T11:08:19.813Z",
+      "fetchedAt": "2026-12-09T13:00:26.745Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "NemesIIS: Kritische .Net-Lücke gefährdet Millionen Windows-Systeme",
-      "summary": "Über .Net-Anwendungen und IIS-Webserver lässt sich Schadcode auf Windows-Systeme einschleusen. Erste Attacken laufen bereits, die Angriffsfläche ist riesig.\n\nQuellen: https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html",
+      "title": "Tech-Aktien erneut unter Druck vor Fed-Entscheidung",
+      "summary": "Nasdaq-Futures geben nach, während Anleger auf die Frist für Nvidias verschobenen Quartalsbericht warten. Die Fed-Entscheidung steht bevor. An den US-Börsen verflacht die Erholung, Nvidia fällt weiter.\n\nQuellen: https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1 https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
       "sources": [
-        "https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "Microsoft schließt mehr als 1.300 Sicherheitslücken",
-      "summary": "Im Dezember-Update behebt Microsoft über 1.300 Lücken in Windows, Office und Exchange. Zwei Lücken werden bereits aktiv ausgenutzt, die Updates sollten zügig eingespielt werden.\n\nQuellen: https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html",
-      "sources": [
-        "https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "Anthropic begrenzt Claude bei Kryptografie",
-      "summary": "Anthropic hat neue Schutzmaßnahmen eingeführt, die verhindern sollen, dass Claude beim Brechen von Verschlüsselung hilft. Damit reagiert das Unternehmen auf Risiken durch KI im Bereich Kryptografie.\n\nQuellen: https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html",
-      "sources": [
-        "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "Nscale verwirft 1,65-Milliarden-Dollar-Übernahme",
-      "summary": "Die Nvidia-finanzierte Gruppe zieht die Übernahme zurück, um die eigenen Finanzen zu stabilisieren. Nscale hatte zuvor versucht, die Nachfrage nach Rechenzentren für den KI-Boom zu bedienen.\n\nQuellen: https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Tech-Aktien vor Fed-Entscheidung erneut unter Druck",
-      "summary": "Eine Zinserhöhung um einen Viertelpunkt gilt als weitgehend erwartet. Der Fokus der Märkte richtet sich auf die Erwartungen für 2027.\n\nQuellen: https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
-      "sources": [
-        "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main"
+        "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+        "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
       ],
       "theme": "macro"
     },
     {
-      "title": "Nvidia-Rücksetzer bremst US-Börsen",
-      "summary": "Die Erholung an den US-Börsen verpufft, Nvidia fällt weiter zurück. Nach der jüngsten Volatilität im KI-Handel bewegen sich die Wall-Street-Kurse nur moderat.\n\nQuellen: https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Nvidia-Chefs Comeback beruhigt Anleger nicht",
-      "summary": "Der Auftritt des Nvidia-CEOs vermag die nervösen Investoren nicht zu beruhigen. Die KI-Aktien bleiben unter Druck.\n\nQuellen: https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+      "title": "Nvidias Comeback beruhigt Anleger nicht",
+      "summary": "Der Auftritt des Nvidia-Chefs schafft es nicht, die nervösen Investoren zu beruhigen. Der KI-Handel bleibt von erneuter Volatilität geprägt.\n\nQuellen: https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Polymarkets Milliarden-Runde stockt",
-      "summary": "Die 1-Milliarden-Dollar-Finanzierungsrunde des Prognosemarktanbieters verzögert sich, weil Investoren politische Gegenreaktionen fürchten. US-Demokraten haben eine Verschärfung gegen den Sektor angekündigt, während Konkurrent Kalshi aufholt.\n\nQuellen: https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+      "title": "Nscale stoppt 1,65-Milliarden-Übernahme zur Sanierung der Finanzen",
+      "summary": "Die von Nvidia unterstützte Gruppe will ihre Finanzen stärken und hat die 1,65 Mrd. $ schwere Übernahme gestoppt. Nscale hatte versucht, die Nachfrage nach Rechenzentren für den KI-Boom zu nutzen.\n\nQuellen: https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+        "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1"
       ],
-      "theme": "tech"
+      "theme": "ai"
+    },
+    {
+      "title": "273 Sicherheitslücken in Google Chrome entdeckt",
+      "summary": "Google hat ein wichtiges Chrome-Update veröffentlicht. Es schließt zahlreiche Sicherheitslücken in wichtigen Komponenten des Browsers, darunter insgesamt 273 entdeckte Schwachstellen.\n\nQuellen: https://www.golem.de/news/webbrowser-273-sicherheitsluecken-in-google-chrome-entdeckt-2612-216177.html",
+      "sources": [
+        "https://www.golem.de/news/webbrowser-273-sicherheitsluecken-in-google-chrome-entdeckt-2612-216177.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "OpenWRT schränkt Security-Support für Router ein",
+      "summary": "Bei Routern mit OpenWRT bleibt nur noch wenig Zeit für den Wechsel auf neue Releases. Künftig soll der Support für ältere Versionen immer sofort enden.\n\nQuellen: https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html",
+      "sources": [
+        "https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html"
+      ],
+      "theme": "security"
     },
     {
       "title": "Britischer Staatsbürger wegen Spionage für den Iran angeklagt",
-      "summary": "Ein Brite mit doppelter Staatsbürgerschaft ist angeklagt, dem Iran beim Ausspionieren von Mitarbeitern des britischen Außenministeriums geholfen zu haben. Es ist der jüngste in einer Reihe von Fällen mutmaßlicher Spionage Teherans.\n\nQuellen: https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+      "summary": "Ein britischer Staatsbürger ist angeklagt, dem Iran beim Ausspionieren von Mitarbeitern des Foreign Office geholfen zu haben. Es ist der jüngste in einer Serie von Fällen mutmaßlicher Spionage Teherans.\n\nQuellen: https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "KI und Verschlüsselung: Chancen und Risiken",
-      "summary": "KI kann Schwachstellen in der Kryptografie aufdecken, aber auch zeigen, was sicher ist und wie Abwehrmaßnahmen aufgebaut werden. Die Technologie könnte so die Wahrheit über die Kryptografie offenlegen.\n\nQuellen: https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+      "title": "KI zeigt die Wahrheit über Kryptografie",
+      "summary": "Die Technologie wird Schwachstellen aufzeigen, aber auch zeigen, was sicher ist und wie Abwehr aufgebaut werden kann. Dazu findet heute ein schriftliches Live-Q&A mit den FT-Korrespondenten Tom Wilson und Tim Bradshaw statt.\n\nQuellen: https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862 https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862"
+        "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+        "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1"
       ],
       "theme": "ai"
+    },
+    {
+      "title": "Polymarkets Milliarde-Runde stockt wegen politischem Gegenwind",
+      "summary": "Die 1-Mrd.-$-Finanzierungsrunde des Prognosemarktanbieters Polymarket verzögert sich, Investoren fürchten einen politischen Rückschlag. US-Demokraten haben eine schärfere Regulierung des Sektors angekündigt, während Polymarket hinter der Konkurrenz Kalshi zurückfällt.\n\nQuellen: https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Strategy kauft 3 von 4 Firmen-Bitcoin, Privatanleger verkaufen",
+      "summary": "Laut dem Bitcoin-Finanzdienstleister River entfielen rund 203.000 der 275.006 BTC, um die Unternehmen ihre Bestände in den vergangenen zwölf Monaten aufbauten, auf Strategy. Privatanleger verkaufen derweil.\n\nQuellen: https://news.bitcoin.com/de/finance/strategy-kauft-3-von-4-firmen-bitcoin-privatanleger-verkaufen/",
+      "sources": [
+        "https://news.bitcoin.com/de/finance/strategy-kauft-3-von-4-firmen-bitcoin-privatanleger-verkaufen/"
+      ],
+      "theme": "bitcoin"
     }
   ],
-  "blockHeight": 979411
+  "blockHeight": 979426
 }
