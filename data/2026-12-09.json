@@ -1,5 +1,1069 @@
 [
   {
+    "id": "https://www.theverge.com/?p=1052944",
+    "source": "theverge",
+    "title": "The 6G hype cycle has just begun",
+    "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+    "summary": "The Federal Communications Commission and all the major cellular carriers have started to drum up support for the next big upgrade to our airwaves: 6G. On Wednesday, FCC Commissioner Olivia Trusty announced a new \"6G Now Innovation Series\" that invites wireless carriers, satellite operators, chipmakers, universities, and researchers to share their input on 6G throughout [&#8230;]",
+    "publishedAt": "2026-12-09T16:59:24.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004127072",
+    "source": "wsj-markets",
+    "title": "Apollo Elevates John Zito in CEO Succession Plan",
+    "url": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+    "summary": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
+    "publishedAt": "2026-12-09T16:54:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108567329",
+    "source": "cnbc-top",
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+    "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+    "publishedAt": "2026-12-09T16:52:43.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389686",
+    "source": "marketwatch",
+    "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+    "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+    "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
+    "publishedAt": "2026-12-09T16:50:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108567124",
+    "source": "cnbc-top",
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+    "publishedAt": "2026-12-09T16:47:59.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "b9db0d53d7ddcc58c19a703c603e1d564c6ca27d17300c3c47e00b8d45b3bbce",
+    "source": "hackernews",
+    "title": "AI's water use is colossal – scientists are now revealing just how big",
+    "url": "https://www.nature.com/articles/d41586-026-04017-8",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T16:43:20.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "b2fcc765-1259-5a31-8086-707bc9f64610",
+    "source": "theblock",
+    "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+    "summary": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
+    "publishedAt": "2026-12-09T16:42:24.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "67e5eced73feb0ea305ceebbbbcfa5f7c7ac1267c807ecacdd842e42ddc22fa9",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Developer Ben Carman open-sources Spellbreaker, a surgical uncensoring framework for open-weight…",
+    "url": "https://citadelwire.com/posts/2026-12-09-164027",
+    "summary": "Compute for the original development was sponsored by privacy-focused inference provider Maple AI. While the headline leaderboard numbers remain author self-evaluations pending wider third-party replication, the release lands as closed frontier labs — including Anthropic this…",
+    "publishedAt": "2026-12-09T16:40:27.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216191.html",
+    "source": "golem",
+    "title": "Anzeige: Samsung Galaxy Book 6 mit 14'' reduziert bei Amazon",
+    "url": "https://www.golem.de/news/anzeige-samsung-galaxy-book-6-mit-14-reduziert-bei-amazon-2612-216191.html",
+    "summary": "Das Samsung Galaxy Book mit 14''-IPS-Display, Intel-Core-5-Prozessor und Galaxy AI gibt es zum Aktionspreis bei Amazon! (Samsung Galaxy, Notebook)",
+    "publishedAt": "2026-12-09T16:35:02.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "1135590 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Supreme Court Appears Split Over Arizona's Proof-Of-Citizenship Voting Laws, With Two Conservatives Holding The Swing Votes",
+    "url": "https://www.zerohedge.com/political/supreme-court-appears-split-over-arizonas-proof-citizenship-voting-laws-two-conservatives",
+    "summary": "Supreme Court Appears Split Over Arizona's Proof-Of-Citizenship Voting Laws, With Two Conservatives Holding The Swing Votes\n\n            \nAuthored by Joseph Lord, Sam Dorman, Troy Myers and Matthew Vadum via The Epoch Times,\nThe Supreme Court seemed divided during oral argument over whether Arizona violated federal law with its attempts to keep noncitizens from voting.\n\n\nPeople gather outside the Supreme Court as justices hear oral arguments about whether Arizona violated federal law in its attempts to prevent noncitizens from voting in federal elections in Washington on Dec. 8, 2026. Madalina Kilroy/The Epoch Times\n\nIn RNC v. Mi Familia Vota, the justices considered two Arizona provisions. One required documentary proof of citizenship for registration in Arizona's voter rolls. The second entailed attempts to remove noncitizens from the voter rolls in the lead-up to election day.\nAn appeals court held that both provisions conflicted with the National Voter Registration Act (NVRA), which regulates how states conduct voter registration for federal elections. Among other things, the law requires states to abide by a quiet period, avoiding any systematic removals of individuals from voter rolls 90 days before an election, with some exceptions.\nThe appeals court said Arizona was violating that provision and exceeding its authority by requiring more than federal law did to demonstrate U.S. citizenship. The RNC intervened in the case to support Arizona's laws.\nDuring oral arguments Dec. 8, the justices probed the meaning of the NVRA, including whether noncitizens should even be considered the type of \"ineligible voter\" that would be protected by the 90-day quiet period. They also considered whether Arizona was violating an agreement on voter registration that it entered into in 2018.\nHere are the key takeaways from the arguments.\nDefinition of 'Ineligible Voters'\nMuch of the justices' questioning focused on what the NVRA meant when it forbade systematic removals of \"ineligible voters\" 90 days before an election.\nJustice Department attorney Hashim Mooppan said the NVRA should be understood to exclude noncitizens, meaning they can be systematically removed from voter rolls within the quiet period as they were never properly eligible in the first place.\n\"This case is about adhering to the plain text of the NVRA,\" attorney Danielle Lang, arguing on behalf of Mi Familia Vota, told the court in her opening remarks. \"As to the NVRA's 90-day provision, this Court's interpretation should begin and end with the ordinary meaning of the text. Any systematic program to remove ineligible voters must end 90 days before a federal election.\"\nWhile questioning RNC attorney Gilbert Dickey, Justice Elena Kagan suggested the more natural reading of \"ineligible voters\" would include noncitizens.\n\"If you walked out in the street and said to people, ... are noncitizens ineligible voters, you know, 99 of a hundred of them are going to say, yeah, of course, noncitizens are the paradigmatic ineligible voters,\" she told Dickey.\nChief Justice John Roberts offered his own analogy during the discussion of the phrase \"ineligible voter.\" If a fan runs onto a football field and catches a pass, \"would you say he's an ineligible receiver?\" he asked. \"No, you wouldn't say he's a receiver at all. You'd say he's a fan.\"\nJustice Samuel Alito made a similar point. \"Suppose we asked ordinary people on the street, 'Is Vladimir Putin an ineligible voter?' I think they'd be nonplussed by the question,\" he said.\n\nToday, the Supreme Court had oral arguments on whether states can require proof of citizenship to vote.\nJustice Gorsuch:\n\"If we agree that someone here unlawfully cannot be, is not an eligible registrant... we agree on that, right?\"\nDanielle Lang (voting rights attorney):\n\"We do.\"... pic.twitter.com/vmALd0f3Qk\n— Conservative Momma (@conmomma) December 8, 2026\n\nLiberals Skeptical of Arizona Laws\nThe liberal justices offered multiple comments indicating they were skeptical of the RNC's case.\nJustice Ketanji Brown Jackson suggested at one point that the RNC may not have standing to challenge a particular aspect of the case.\n\"The state has not taken a position on the 90-day provision ... you're the only one who raises it,\" she said.\nDickey responded that he thought the RNC had standing, or faced a legal harm sufficient enough to bring a claim before the court.\nLike Kagan, Justice Sonia Sotomayor questioned the RNC's framing of \"ineligible voter.\"\n\"Aren't you trying to say yes, they're an ineligible voter for some other purposes, I don't know what they might be, but they're not for the 90-day quiet period?\" Sotomayor asked Dickey.\nConservatives Uncertain\nEven if each of the three liberal justices votes against Arizona's laws, Mi Familia Vota would still need at least two of the more conservative justices to vote in their favor.\nAt least four justices - Roberts, Alito, Justice Clarence Thomas, and Justice Neil Gorsuch - seemed sympathetic to the RNC's defense of Arizona's laws. Two other justices, often considered swing votes, were harder to read.\nJustice Brett Kavanaugh, while questioning Dickey, raised concerns about the removal of eligible voters from states' voter rolls.\n\"On the 90-day provision, why did Congress put that into the law?\" Kavanaugh asked. \"Isn't the background history of voter purges that, historically, it had removed eligible citizens from the rolls, creating confusion in the last period?\"\nKavanaugh also pressed both sides on the purpose of the 90-day quiet period. It bars states from systematically removing voters from the rolls in the final 90 days before a federal election, a safeguard the challengers say Congress added to prevent last-minute purges from disenfranchising voters.\nRoberts indicated skepticism that states cannot remove noncitizen voters from their voter rolls within 90 days of an election.\n\"Isn't it a little bit of a stretch to argue that Congress meant to prohibit states from removing noncitizens from the voter rolls when everybody agrees noncitizens can't vote in the first place?\" Roberts asked.\nJustice Neil Gorsuch seemed sympathetic to the idea of documentary proof of citizenship. He suggested that voter registration could require the same documentation as employment.\nUnder one section of the law, state governments are restricted from removing \"the name of a registrant ... from the official list of eligible voters except\" at the registrant's request, for a criminal conviction or mental incapacity, \"the death of the registrant,\" or \"a change in the residence of the registrant.\"\nJustice Amy Coney Barrett noted that it lists exceptions for change of address, criminal convictions, and mental incapacity, but not citizenship.\n\"So what's your understanding of how a state then removes a noncitizen from the roll?\" she asked Dickey.\n\"Our position is that - and I think this is common ground among the parties now - that you cannot read \"registrant\" in 205(a)(3) to reach people who were ineligible at the time they were added to the rolls,\" he said. \"Because, if you read it that way, the statute would be both absurd and facially unconstitutional.\"\nConcerns About Consent Decree\nThe justices addressed Arizona's 2018 consent decree, in which the state agreed to accept registration forms without documentary proof of citizenship.\nThere was dispute over whether the decree still applied after Arizona passed its law that required residents to provide proof of their citizenship to register to vote in federal elections.\nSotomayor said Arizona could not simply cease complying with the consent decree, noting that the state still believed it was bound by it. She also suggested the state should have gone through a court to relieve itself of the agreement.\n\"Why didn't [Arizona] seek, as it should have ... to be relieved from its obligations?\"\nShortly after Sotomayor's exchange with Mooppan, Kavanaugh also pressed the DOJ attorney on whether the consent decree had been invalidated.\n\"Just so I understand your position, is it that a significant change in statutory law allows a government party to unilaterally disregard a consent decree?\" he asked.\n\n      Tyler Durden\nWed, 12/09/2026 - 11:35",
+    "publishedAt": "2026-12-09T16:35:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1e012e04-7ca9-4868-8d2b-0555cd3f945f",
+    "source": "coindesk",
+    "title": " Crypto Long & Short: Crypto had a head start on last week’s security scare",
+    "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+    "summary": "Reports that AI models had found a weakness in the cryptography securing Bitcoin and Ethereum helped send bitcoin from nearly $60,000 to just over $40,000 in five days. David Lawant of Anchorage Digital argues the coverage missed the industry’s head start on quantum-resistant signatures and how fast developers moved to deploy them.",
+    "publishedAt": "2026-12-09T16:34:25.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108567123",
+    "source": "cnbc-top",
+    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+    "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+    "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+    "publishedAt": "2026-12-09T16:34:23.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1bc85065-d556-54bd-aca3-9f064215eff8",
+    "source": "theblock",
+    "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+    "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+    "summary": "Cboe and Ondo will explore bringing Cboe-listed equities and ETFs on-chain for non-US investors and a possible U.S. tokenized stock venue.",
+    "publishedAt": "2026-12-09T16:34:20.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388839",
+    "source": "marketwatch",
+    "title": "AI agents are now communicating with each other in a language humans don’t understand, Microsoft executive warns",
+    "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+    "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
+    "publishedAt": "2026-12-09T16:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135493 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Feds Quietly Subpoenaed Records On Ilhan Omar's Husband's Cannabis Deal Months Before The Raid",
+    "url": "https://www.zerohedge.com/political/feds-quietly-subpoenaed-records-ilhan-omars-husbands-cannabis-deal-months-raid",
+    "summary": "Feds Quietly Subpoenaed Records On Ilhan Omar's Husband's Cannabis Deal Months Before The Raid\n\n            \nFederal prosecutors in Washington sent a grand jury subpoena in July to a South Dakota medical marijuana company, demanding records from its fraud lawsuit against a venture capital firm co-owned by Tim Mynett, the husband of Rep. Ilhan Omar (D-MN), The New York Times reported late last week.\n\n\nIlhan Omar and husb\n\nThe subpoena to 605 Cannabis came from the fraud and public corruption section of the US Attorney's Office for the District of Columbia, and its listed contact is a special agent in the IRS's Criminal Investigation division, according to the Times. The agent is based in Duluth, the Star Tribune reported. The July date puts it about three months before federal agents searched Omar's Washington home on Oct. 12.\nIt sought \"documents and correspondence\" backing the lawsuit's claims of breach of contract and fraud, along with communications involving Mynett, his business partner Will Hailer, or their associates. 605 Cannabis founder Ned Horsted said his lawyer has already handed the records over.\nWhether the subpoena belongs to the Justice Department's wider investigation of Omar's immigration history and finances is unclear. A person briefed on the matter told the Times that prosecutors have spent years examining whether the couple broke campaign finance laws through their consulting firm. Neither Omar nor Mynett has been charged, and Omar denies any wrongdoing.\n\nBREAKING: New details have emerged in the federal probe involving Rep. Ilhan Omar, with reports that a grand jury subpoena sought records related to her husband's medical marijuana business. pic.twitter.com/2LKMM3rmIX\n— Breaking911 (@Breaking911) December 7, 2026\n\n605 Cannabis, Dakota Natural Growers and about two dozen investors sued Hailer, eST Ventures and two other Hailer companies, Badlands Fund GP and Badlands Ventures, in Hennepin County District Court in December 2022. According to the complaint, the investors had lined up about $3.5 million when Hailer promised he could grow it with outside money if they turned it over to eST Ventures. The suit says about $1.68 million of it was never accounted for.\nHailer and his companies denied the fraud claims. He returned $1.86 million in August 2022 and $500,000 in October 2023, when a judge entered a $1.2 million judgment against the four defendants, and he paid it off in August 2024. Hailer's lawyer told the Times that \"investors received 100 percent of their investment.\"\nMynett, a co-founder of eST Ventures, is not a defendant. The complaint calls him Hailer's \"associate\" and says the two co-managed Badlands Fund GP. Mynett told the Minnesota Reformer in 2024 that he left eST Ventures in early 2022 \"because I wasn't active in any of the work.\" An Omar spokesman said in 2023 that \"Rep. Omar or her family have no involvement in this lawsuit whatsoever.\"\n\nHailer, a former Democratic operative, and Mynett were also partners in eStCru, the California winery founded in 2021 that shut down in April as House Republicans dug into Omar's financial disclosures. Omar's disclosure for 2024 valued her husband's eStCru stake at between $1 million and $5 million, up from $15,001 to $50,000 two years earlier, and put the couple's net worth at as much as $30 million.\nShe then amended it, as we reported, to put the couple's assets at between $18,004 and $95,000 in total, blaming an \"accounting error.\" The day after Homeland Security Investigations agents searched her home, US Attorney Jeanine Pirro said her office was investigating the discrepancy.\nAgents seized Omar's phone, laptop and passport in that search. Unsealed warrant records show prosecutors told a judge they believe she committed crimes \"over decades - beginning long before she was ever in Congress,\" and sought evidence going back to 1980.\nRep. Tom Emmer (R-MN) told Fox News that Minnesota voters are waking up to the fact that \"maybe this particular person has violated the law repeatedly and flouted the law repeatedly and should be held accountable.\"\nHouse Oversight Chairman James Comer, whose committee has been digging into Mynett's business dealings since February, predicted last month that \"an indictment's coming. They've got her on two fronts.\"\n\n      Tyler Durden\nWed, 12/09/2026 - 11:20",
+    "publishedAt": "2026-12-09T16:20:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "b841e030597b1c81d10e57155e09650edb60ac4770f012a16b562e0dce8d2ac3",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Markets brace for 19:00 UTC Fed rate hike to 4.00%-4.25% with 2027 dot plot and Warsh presser in focus",
+    "url": "https://citadelwire.com/posts/2026-12-09-161237",
+    "summary": "The decision arrives under extraordinary political pressure after The New York Times and CNBC reported late Tuesday that President Donald Trump directly emailed Fed governors over the weekend via aide Natalie Harp to demand rate cuts, while publicly calling for a \"giant\" cut…",
+    "publishedAt": "2026-12-09T16:12:37.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "108566823",
+    "source": "cnbc-top",
+    "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+    "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+    "summary": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
+    "publishedAt": "2026-12-09T16:11:40.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135558 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Revolving Door: Most Arrested For Major NYC Subway Crimes Had 3+ Prior Arrests As Felony Assaults Soar 88%",
+    "url": "https://www.zerohedge.com/political/revolving-door-most-arrested-major-nyc-subway-crimes-had-3-prior-arrests-felony-assaults",
+    "summary": "Revolving Door: Most Arrested For Major NYC Subway Crimes Had 3+ Prior Arrests As Felony Assaults Soar 88%\n\n            \nAuthored by AG News Staff via American Greatness,\nFelony assaults on New York City's subway system have soared since before the pandemic, and most of the people arrested for serious crimes underground this year are repeat offenders, a CBS News correspondent said Monday.\n\nAppearing on \"CBS Mornings,\" correspondent Shanelle Kaul laid out the numbers while covering the deadly beating of Jacky Liang, the Brooklyn man attacked on a subway platform the night before Thanksgiving.\n\n\"A CBS News analysis of NYPD data found that reported felony assaults on the subway system are up 88% since 2019,\" Kaul said. \"More than 60 percent of people taken into custody for major crimes in the subway system this year have been arrested at least three times before.\"\nThe network's analysis also found that more than a third of those arrested for major subway crimes have been arrested three or more times in 2026 alone.\nThe written CBS News report behind the segment, by Anna Schecter and Elliott Ramos, put hard numbers on the problem. Felony assaults in the subway climbed from 337 in 2019 to at least 633 so far this year, an 18 percent jump over the same period in 2025.\nOf the 815 people arrested for major crimes in the subway so far this year, 513, or 62.9 percent, had been arrested at least three times before. Of those, 293 had been arrested three or more times in 2026 alone.\nCitywide, reported felony assaults rose 41 percent from 2019 to 2025, from 20,864 to 29,474, according to the analysis. Assaults on city streets rose 36 percent over the same span. CBS found that overall violent crime is down only slightly this year, largely because drops in robberies and homicides are offsetting increases in felony assaults and rapes.\nCity officials have suggested that much of the rise in subway felonies is tied to repeat offenders and people with mental health problems, which they linked to growing homelessness. An NYPD spokesperson told the network that felony assaults and nonviolent grand larcenies are \"driving crime in transit.\"\nLiang, 42, died nine days after the attack. Police said a 17-year-old and a 12-year-old allegedly carried out the beating with help from a 15-year-old girl. All three were initially charged with attempted murder and assault.\n[ZH: The charges have since been upgraded: a Brooklyn grand jury indicted the 17-year-old on second-degree murder, and the boy, who has since turned 13, was charged with second-degree murder in Family Court, as we reported.]\nVideo from the start of the confrontation shows Liang throwing a punch before he jumps off the train, with two of the youths chasing him. Another video shows a teenager jumping on Liang's head.\nPolice are not investigating the case as a hate crime, CBS reported.\n\n      Tyler Durden\nWed, 12/09/2026 - 11:05",
+    "publishedAt": "2026-12-09T16:05:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1028004",
+    "source": "theverge",
+    "title": "The Verge’s guide to the best gifts under $100",
+    "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+    "summary": "Even in an era of inflation like the one we're living through now, $100 can still buy a lot… if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to leave you with lingering guilt or lead to insurmountable debt. As reviewers, [&#8230;]",
+    "publishedAt": "2026-12-09T16:00:34.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052717",
+    "source": "theverge",
+    "title": "Microsoft is on a mission to improve PC gaming with Windows",
+    "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+    "summary": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS [&#8230;]",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389325",
+    "source": "marketwatch",
+    "title": "The affordability crisis is barreling down on retirees. Here’s what might help. ",
+    "url": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
+    "summary": "As costs rise, the old rules of saving for retirement no longer apply. Lawmakers should pay attention.",
+    "publishedAt": "2026-12-09T15:59:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108567225",
+    "source": "cnbc-top",
+    "title": "November home sales plunge nearly 15%, even as prices finally fall",
+    "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+    "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
+    "publishedAt": "2026-12-09T15:58:44.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "7257148166012cac621dc335719ed22538bdc434e802f7a392c200b7735aef6b",
+    "source": "hackernews",
+    "title": "Hetzner threatened to lock out BetterStack",
+    "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T15:41:11.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "SB10721526185989163821104593620422675310986",
+    "source": "wsj-markets",
+    "title": "Opinion | Closing the Racial Gap in Accredited Investing",
+    "url": "https://www.wsj.com/opinion/closing-the-racial-gap-in-accredited-investing-37a159b3?mod=rss_markets_main",
+    "summary": "Replacing wealth thresholds with a knowledge exam makes sense, but only if it doesn’t erect another barrier.",
+    "publishedAt": "2026-12-09T15:40:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135589 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "WTI Dips After Big Product Draws, Record Production; Strategic Petroleum Reserve Plunges To 'Cave Bottoms'",
+    "url": "https://www.zerohedge.com/energy/wti-dips-after-big-product-draws-record-production-strategic-petroleum-reserve-plunges-cave",
+    "summary": "WTI Dips After Big Product Draws, Record Production; Strategic Petroleum Reserve Plunges To 'Cave Bottoms'\n\n            \nOil prices are modestly higher this morning despite persistent tanker attacks in the Persian Gulf, as resilient exports and expectations of a global supply surplus next year weigh on the market.\n\n\"Markets may initially react sharply to geopolitical headlines, but sustaining an upward price trend requires tangible evidence of declining exports, disrupted production, or reduced capacity among major producing nations to meet their supply commitments,\" said Simon-Peter Massabni, head of business development at brokerage XS.com.\n\nNegotiations to end the Iran war have so far shown little sign of progress, while tensions across the Middle East remain high.\nWhich leaves short-term focus on the inventory/supply data (and most notably the SPR level)...\nDOE\n\nCrude +2.36mm\nCushing -532k\nGasoline +4.42mm\nDistillates +5.89mm - biggest build since Jan 2025\n\nWhile Cushing saw another small draw, crude and products saw major builds...\n\nThe Strategic Petroleum Reserve (SPR) saw its 5th straight large weekly drain...\n\n...dragging the total SPR to record lows - 'cave bottoms' as some have called it, raising questions about the sustainability of the caves where it is maintained...\n\nUS Crude production also surged to a new record high...\n\nWTI prices dipped after the DOE report, back below $83...\n\nFinally, senior Trump administration officials said a U.S. naval blockade was close to cutting off Iran's oil exports entirely, as Washington stepped up pressure on Tehran to abandon its nuclear program.\nTreasury Secretary Scott Bessent said Iran had no oil shipments at sea for the first time since it began exporting crude more than a century ago. He had earlier warned that the country would lose its remaining oil revenue by the end of the month.\nMeanwhile, attacks on oil tankers around the Strait of Hormuz intensified in October and November. International Maritime Organization data show nearly one tanker attack a day on average during those two months, compared with around three a week over August and September.\nAnd we note that a growing number of banks and analysts have joined the International Energy Agency in forecasting a supply surplus for 2027, helping to push prices lower.\n\n      Tyler Durden\nWed, 12/09/2026 - 10:40",
+    "publishedAt": "2026-12-09T15:40:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "SB10721526185989163821104593620414142753612",
+    "source": "wsj-world",
+    "title": "Opinion | ‘Trust, but Verify’ Should Apply to Azerbaijan",
+    "url": "https://www.wsj.com/opinion/trust-but-verify-should-apply-to-azerbaijan-2d436804?mod=rss_worldnews",
+    "summary": "Don’t reward Baku with U.S. aid and defense cooperation until it verifies it has met clear conditions.",
+    "publishedAt": "2026-12-09T15:39:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "SB10721526185989163821104593620390085769554",
+    "source": "wsj-world",
+    "title": "Opinion | Will Gazans Reject Hamas?",
+    "url": "https://www.wsj.com/opinion/will-gazans-reject-hamas-c8d4bbea?mod=rss_worldnews",
+    "summary": "International leaders can talk all they want about rebuilding Gaza, but it won’t work until enough Gazans oppose the terrorist organization.",
+    "publishedAt": "2026-12-09T15:38:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135584 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Siniciz(AI)tion",
+    "url": "https://www.zerohedge.com/ai/sinicizaition",
+    "summary": "Siniciz(AI)tion\n\n            \nBy Molly Schwartz, cross-asset macro strategist at Rabobank\nOver the weekend, the White House highlighted the construction of TSMC’s Arizona campus as part of its strategy to maintain US leadership in AI. It noted that the USD 365 billion project represents the largest foreign direct investment on record and said that expanding domestic chipmaking capacity would help the US maintain its lead over China.\nHowever, leadership in AI is not necessarily synonymous with leadership in the technologies required to deploy it. While the US maintains a considerable advantage in frontier AI models and advanced computing, China has established a commanding position in robotics manufacturing and industrial automation and also has its own strategies to protect its lead.\n\n\nThe AI Race In One Chart: America Owns The Chip, China Owns Everything You Plug It Into https://t.co/GO6q6K7lBC\n— zerohedge (@zerohedge) December 7, 2026\n\n\nLate last month, China announced new export licensing requirements for certain “advanced legged robots,” integrated joints, and related technologies, set to take effect on December 29. China Daily reports that “a Commerce Ministry spokesperson said that such items have clear dual-use characteristics, with potential military applications, including reconnaissance and explosive ordnance disposal.”\nThe article cites Counterpoint’s claim that “Chinese manufacturers accounted for nearly 90 percent of the global market for quadruped robots, with Unitree Robotics leading the industry with a 37 percent share in H2 2026 alone.” The export licensing requirements are presented as supporting nonproliferation. They are not export bans and do not mean that “Chinese robotics companies should abandon overseas markets,” but this framework could still be used to restrict Western access to Chinese robot technology, and nonproliferation abroad means nothing about whether the technology will be used for military purposes at home.\nNathanael Cheng of Taiwan’s DSET think tank said that “the new export controls illustrate how China is gaining confidence in flexing its economic statecraft muscle, in part by learning from the United States in how to set up and frame and export control regime.” But the US is learning from China as well, as the trend toward greater US Siniciz(AI)tion continues. \n\nThe exchange of ideas has not only played a role with respect to national strategy—tech and robotics companies have benefited from globalization for the past few years and have formed a codependency. Many US robots are dependent on Chinese hardware, while many Chinese robots are reliant on American chips. And just like China, the US can enforce export controls on these chips at any time.\nUS export controls are already hard at work. CNBC reports that “some sellers of Nvidia’s artificial intelligence chips are prioritizing orders for US data centers as tighter export controls can add compliance restrictions on shipments outside of the country,” and that “some sellers are imposing tighter restrictions than the new US rules require.” But this is not a perfect system. The FT reported yesterday that “the DOJ has accused a Chinese businessman of conspiring with the co-founder of US-listed Super Micro to smuggle advanced Nvidia AI chips to China on behalf of Megaspeed” in violation of US export rules.\nThe race for AI dominance is dependent on technological developments but also on the speed at which national strategy can align with the pace of technological developments. China already has a firm lead with the CCP’s firm grasp on its country’s technology sector, but how quickly can the US sinicize, and how effective will it be? \nHigher Treasury yields and demand for US equities continued to support the dollar, with the DXY Index trading around 104, near its one-year highs. Treasury yields rose yesterday afternoon ahead of today’s Fed decision, with markets pricing in more than 25bp of hikes. The S&P 500 recovered 0.51% and the Nasdaq rose 0.95%, even as the Philadelphia Semiconductor Index continued its slide through the second half of the year. Nvidia traded lower at around $130.26, more than 37% below its October highs but still above recent lows.\n\n      Tyler Durden\nWed, 12/09/2026 - 10:30",
+    "publishedAt": "2026-12-09T15:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/bitcoin-weg-konto-gesperrt-ex-ufc-kampfer-greift-revolut-an/",
+    "source": "bitcoincom-de",
+    "title": "Bitcoin weg, Konto gesperrt: Ex-UFC-Kämpfer greift Revolut an",
+    "url": "https://news.bitcoin.com/de/crypto-news/bitcoin-weg-konto-gesperrt-ex-ufc-kampfer-greift-revolut-an/",
+    "summary": "Der britische MMA-Profi Muhammad Mokaev wirft Revolut vor, seine Bitcoin aus einem eingeschränkten Konto verkauft zu haben. Er habe bei…",
+    "publishedAt": "2026-12-09T15:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216192.html",
+    "source": "golem",
+    "title": "Personalisierte Anzeigen: EU-Gericht best�tigt Datenschutzauflagen gegen Meta",
+    "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
+    "summary": "Facebook und Instagram d�rfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. (DSGVO, Soziales Netz)",
+    "publishedAt": "2026-12-09T15:27:02.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126879",
+    "source": "wsj-markets",
+    "title": "Natural Gas Higher Even With Weaker Fundamentals",
+    "url": "https://www.wsj.com/finance/commodities-futures/natural-gas-higher-even-with-weaker-fundamentals-10a4bae9?mod=rss_markets_main",
+    "summary": "Natural gas futures were up 1.2% ahead of the EIA’s weekly storage report due out this morning.",
+    "publishedAt": "2026-12-09T15:18:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108567253",
+    "source": "cnbc-top",
+    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+    "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+    "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
+    "publishedAt": "2026-12-09T15:16:07.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135580 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "The CIA Has Been Quietly Feeding Top-Secret China Intel To Big AI, Breaking A Decades-Old Taboo: Report",
+    "url": "https://www.zerohedge.com/ai/cia-has-been-quietly-feeding-top-secret-china-intel-big-ai-breaking-decades-old-taboo-report",
+    "summary": "The CIA Has Been Quietly Feeding Top-Secret China Intel To Big AI, Breaking A Decades-Old Taboo: Report\n\n            \nThe CIA is sharing some top-secret intelligence and analysis on China's artificial intelligence push with America's leading AI companies to help them keep their lead over China, according to one current and two former US officials who spoke to the Washington Post on Tuesday.\n\nA current and a former official said the recipients include the big large-language-model labs: OpenAI, Anthropic, Google, Meta and Elon Musk's xAI. One of the former officials said the agency has set up a new internal unit to handle the sharing, and the current official said Congress has been notified.\nThe briefings cover China's strategy for frontier AI models, where Beijing is making headway and where it's stuck, and which American technologies Chinese spy agencies are going after.\nThe arrangement appears to break with a rule two presidents signed to keep US spy agencies from handing American companies a commercial edge. Barack Obama's January 2014 directive on signals intelligence says the collection of foreign commercial information or trade secrets is authorized only to protect national security, and that \"it is not an authorized foreign intelligence or counterintelligence purpose to collect such information to afford a competitive advantage to U.S. companies and U.S. business sectors commercially.\"\nJoe Biden's October 2022 executive order put it more bluntly: \"It is not a legitimate objective to collect foreign private commercial information or trade secrets to afford a competitive advantage to United States companies and United States business sectors commercially.\"\nThe 'Height of Irony'\n\nFrench commentator Arnaud Bertrand called it \"the height of irony in the context of the Nvidia 'Chinese spy' story,\" describing the new unit as dedicated to stealing \"trade secrets\" from Chinese AI firms and sharing them with American ones.\nHe called the Post's line about a break with long-standing policy \"completely false,\" pointing to the 1995 case in which France expelled five Americans, including the CIA station chief, for trying to obtain trade secrets, and to US intelligence spying on Airbus to win contracts for Boeing, both reported by the Post at the time. He also noted that Ellis said in May 2025 that the CIA's top China priority was helping US companies keep \"a decisive technological advantage\" in AI.\n\"That's yet another perfect case of projection,\" Bertrand wrote: the US accuses Chinese companies of not being \"truly private,\" while \"America's AI firms literally have a whole CIA unit set up specially to help them out.\" With the Journal finding no evidence that China directed Alice Huang to spy on Jensen Huang, he concluded, \"the only country in this whole saga actually shown to have its spies working for its AI companies is... the United States.\"\n\n\nThis is the height of irony in the context of the Nvidia \"Chinese spy\" story: WaPo reveals that the CIA \"has set up a new internal unit\" dedicated to stealing \"trade secrets\" from Chinese AI firms and sharing them with American AI firms, including \"OpenAI, Anthropic, Google, Meta… pic.twitter.com/smahCu04cw\n— Arnaud Bertrand (@RnaudBertrand) December 9, 2026\n\n\nAI commentator Andrew Curran read it the other way: not projection, but convergence. The report, he noted, came after Anthropic and OpenAI went to the government with the cryptography weaknesses their models had uncovered. \"Information is now moving between the frontier labs and the intelligence community in a two-way loop,\" he wrote. \"As AI capabilities move to the center of national security, the labs and the U.S. government are being increasingly drawn into each other's embrace.\"\n\n\nThe CIA is sharing top-secret foreign intelligence and analysis with leading U.S. AI companies to help them maintain their lead over China -  confirmed to The Washington Post by one current U.S. official with direct knowledge and two former officials briefed on the policy.… pic.twitter.com/CO50NEahvU\n— Andrew Curran (@AndrewCurran_) December 9, 2026\n\n\nAsked how the sharing squares with Biden's order, the CIA declined to say. But its deputy director has already laid out the case: Chinese firms aren't truly independent, private companies.\nMichael Ellis told the Billington Cybersecurity Summit on Sept. 8 that the agency had widened its espionage to Chinese companies, not just the Chinese state, in fields like AI and computer chips. \"China poses a fundamentally different type of threat than past geopolitical rivals, in that it is an economic competitor,\" he said. He made no mention then of passing what the CIA collects to American firms.\nThe shift is part of a broader Trump administration campaign of economic warfare, at the Pentagon as well as the CIA, that turns espionage and other tools of statecraft on China. Former officials who back it say Beijing's spies have for years targeted American companies' technology and handed it to Chinese firms, which in China's system ultimately answer to the state, from data on the F-35 fighter to microchip designs and genetically modified corn seeds.\nDavid Cohen, the CIA's deputy director from 2015 to 2017 and again from 2021 to 2025, argued in Foreign Affairs in October that the ban on economic espionage should be scrapped outright, pointing to China's push in AI, semiconductors and bioengineering, and to a national security that now rides on breakthroughs at private firms rather than government labs. \"Although economic espionage is not without risk, unilaterally renouncing the practice in the current global environment is far more dangerous,\" he wrote.\nCohen wanted it fenced in, with oversight by Congress and guardrails so secrets aren't handed to companies to serve a political or personal agenda.\nDuring the Cold War, the CIA stole Soviet weapons plans and passed them to US defense contractors to help design aircraft and missiles that could beat Moscow's. US agencies also routinely brief companies on cyber threats to their intellectual property, often drawing on secret collection and scrubbing the sources first.\nThe labs getting the CIA's China briefings build the models that Chinese hackers have been turning on the US government. US officials told The New York Times that hackers tied to China were most likely behind recent intrusions into networks used by the CIA and the FBI, using ARTEX, a Chinese-built AI hacking framework that runs on outside models, from Anthropic's Claude and OpenAI's GPT to DeepSeek and Grok.\n\nNvidia CEO Jensen Huang's affair with Alice Huang (no relation), whose Singapore company has faced Commerce Department investigations over the black market for Nvidia's chips in China, has put the AI race at the center of a spy scandal. The Wall Street Journal has walked back its reporting that she was passing information to Beijing, with sources saying nothing shows she was \"actively tasked by Beijing.\" But CIA Director John Ratcliffe said on Dec. 5: \"we became aware of this and it is a concern.\"\nThe current official told the Post that whether briefings like these hand private firms a competitive edge is \"open to debate.\"\n\n      Tyler Durden\nWed, 12/09/2026 - 10:15",
+    "publishedAt": "2026-12-09T15:15:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+    "source": "arstechnica",
+    "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+    "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+    "summary": "Review calls emissions an “indisputable danger to human health.”",
+    "publishedAt": "2026-12-09T15:13:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "1135582 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Existing Home Sales Plummet Near Record Lows In November, Prices Dip",
+    "url": "https://www.zerohedge.com/personal-finance/existing-home-sales-plummet-near-record-lows-november-prices-dip",
+    "summary": "Existing Home Sales Plummet Near Record Lows In November, Prices Dip\n\n            \nHaving crashed to a record low SAAR in October, analysts expected things to go from worst to worst-er in November...\nAnd they were right with existing home sales collapsing 6.2% MoM (vs -2.7% MoM exp) and October's 5.5% MoM decline revised down to -6.6% MoM, dragging sales down 14.7% YoY...\n\nThat inches the existing home sales SAAR to its record lows in July 2010 and leaves it as the second slowest pace of sales in history...\n\nHome resales in the West hit the slowest pace in data back to 1999, while sales in the Midwest and South dropped to 16-year lows. Purchases in the Northeast also ebbed.\nOver the past two months, sales have dropped more than 12%. \nThe extended slowdown in activity has prompted owners to finally cut prices. \nThe median sales price of a previously owned home slipped 0.1% from a year ago to $409,400. That marked a second straight annual decline, snapping a string of consecutive gains that started in mid-2023.\n\n“Home prices are no longer rising nationwide, and sellers are recognizing that they may need to lower their asking price if a home has been on the market for a while and they need to sell,” NAR Chief Economist Lawrence Yun said in a statement. \n\nAnd judging by the recent rise in mortgage rates, things are about to get even worster-er...\n\nHouses sat on the market for 39 days on average, up from 36 days a year ago. Yun said on a call with reporters that price discounts will be required to get deals closed. \nA buildup in inventory of previously owned homes has helped cool prices recently. \nThe supply of previously owned homes climbed 4.2% from a year ago to 1.5 million - the most for any November in seven years - NAR data show. At the current sales pace, that equals 5.2 months of supply.\nNovember’s poor sales reflect a housing market limping along and seeking a catalyst to spur sales, with too many Americans locked into the sub-4% mortgage rates they got in the pandemic years. \n\nNo wonder Trump and his lackeys are demanding The Fed slash rates (though their belief that moving the short-end will do anything but steepen the curve and worsen affordability is very naive and myopic).\nThe question is - what will/can The Democrats do that would change any of this?\n\n      Tyler Durden\nWed, 12/09/2026 - 10:05",
+    "publishedAt": "2026-12-09T15:05:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052817",
+    "source": "theverge",
+    "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
+    "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
+    "summary": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong. Full stop,\" Vigna said, speaking to Italian outlet Il Sole 24 Ore, as reported earlier by Reuters. Vigna added, \"I would have chosen darker, more elegant [&#8230;]",
+    "publishedAt": "2026-12-09T15:00:52.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+    "source": "bitcoinmagazine",
+    "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+    "url": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+    "summary": "▶\n\nBitcoin Magazine\n\nBitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown\nFinney Foundation Executive Director Conner Brown says Bitcoin is closer to a quantum fix than people think.\nThis post Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "publishedAt": "2026-12-09T15:00:34.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "1135485 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "\"GTA6 In Real Life\": Suspected Teen Burglary Spree Hits 22 Baltimore City Stores In Hours",
+    "url": "https://www.zerohedge.com/political/gta6-real-life-suspected-teen-burglary-spree-hits-22-baltimore-city-stores-hours",
+    "summary": "\"GTA6 In Real Life\": Suspected Teen Burglary Spree Hits 22 Baltimore City Stores In Hours\n\n            \nMaybe it's time for the Trump administration to use every lawful federal tool available to help restore public safety in crime-ridden Democrat-run cities nationwide.\nThe killing of a Brooklyn chef by a 13-year-old delivered a horrifying image for the nation to see, and even some Democrats have awoken from their CNN-induced daze and recognized that these criminal and social justice reforms have been nothing but a disaster.\nFor years, we have warned about the public safety nightmare unfolding in Democratic-run cities, but with a special focus on Baltimore City - more specifically, the youth crisis - because it best exemplifies how these lefty policies have backfired.\nThe byproduct of failed lefty policies is crazed youths, likely from fatherless homes, who feel emboldened because they know the local DA won't prosecute.\nThis leads us to a fresh story from Fox Baltimore, where city police are investigating burglaries at 22 businesses during a four-hour crime spree that has left owners demanding answers.\n\n\nNearly a week after 22 Baltimore businesses were burglarized in a single night, questions remain about who is responsible and what can be done to prevent another crime spree. https://t.co/AlUVqX6QoH\n— FOX Baltimore (@FOXBaltimore) December 7, 2026\n\n\nThe break-ins occurred between 1 a.m. and 5 a.m. local time last Tuesday across neighborhoods usually described as safe, including Federal Hill, Downtown, Hampden, and Canton.\n\nBusiness owners said police have indicated that three juveniles driving a stolen vehicle may have carried out the burglaries. Baltimore Police have not confirmed those accounts.\n\n\"It definitely has a big impact on local businesses,\" said Eric Crepas, owner of Boa Di in Canton.\n\"It's just like it's constantly happening. But the people aren't caught,\" said Cia Carter, owner of Miss Carter's Place, whose restaurant has been burglarized three times.\nCrepas compared the youth crime spree to a video game: \"I guess they were doing GTA 6 in real life.\"\n\n\nFrustration is mounting among Baltimore City small business owners after police say 22 businesses were burglarized in a matter of hours Tuesday morning.\nDETAILS: https://t.co/3zeVBFZype pic.twitter.com/VzakHIVHqx\n— FOX Baltimore (@FOXBaltimore) December 2, 2026\n\n\nFox Baltimore noted, \"The burglary spree comes less than two weeks after four teenagers, ages 14 and 15, were arrested in connection with a string of commercial armed robberies in Hampden.\"\nIn early fall, a local report said even hipster business owners had had enough of out-of-control crime and were moving elsewhere.\nAnd now Baltimore's Inner Harbor area has been transformed into a ghost town. \n\n\nI can vouch for this. \nDowntown Baltimore is completely empty on the weekends.  \nEvery store is gone at Harborplace.  \nMost of the restaurants have gone out of business near Pratt St\nIt’s literally a ghost town pic.twitter.com/unNy7NPxop\n— QE Infinity (@StealthQE4) December 6, 2026\n\n\nThe public safety crisis sparked by crazed youths in Democratic-run cities is clearly not being dealt with at the local level, as lefty politicians push endless policies that only embolden the criminals, and this is leading to the death of blue cities as people flee. \n\n      Tyler Durden\nWed, 12/09/2026 - 10:00",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052441",
+    "source": "theverge",
+    "title": "What we predict will happen in 2027",
+    "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
+    "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. From Apple creating its first foldable phone to the popularity of home robots and [&#8230;]",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/gamestop-verkauft-alle-bitcoin-3-858-btc-bringen-328-7-millionen-dollar/",
+    "source": "bitcoincom-de",
+    "title": "Gamestop verkauft alle Bitcoin: 3.858 BTC bringen 328,7 Millionen Dollar",
+    "url": "https://news.bitcoin.com/de/crypto-news/gamestop-verkauft-alle-bitcoin-3-858-btc-bringen-328-7-millionen-dollar/",
+    "summary": "Der Videospiel- und Sammlerartikelhändler Gamestop hat sein gesamtes Bitcoin-Portfolio verkauft und dabei 328,7 Millionen Dollar (rund 302,6 Millionen Euro) in…",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+    "source": "hackernews",
+    "title": "Theta. The first foundation model of neural networks",
+    "url": "https://weightspacelabs.ai/theta/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T14:59:58.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+    "source": "arstechnica",
+    "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+    "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+    "publishedAt": "2026-12-09T14:58:49.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126725",
+    "source": "wsj-world",
+    "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+    "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+    "summary": "The denial from Alice Huang’s former company comes a day after federal officials charged Shuwei Shao with contravening U.S. export-control laws.",
+    "publishedAt": "2026-12-09T14:57:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005388860",
+    "source": "marketwatch",
+    "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+    "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+    "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+    "publishedAt": "2026-12-09T14:56:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "source": "thehackernews",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+    "publishedAt": "2026-12-09T14:54:01.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389625",
+    "source": "marketwatch",
+    "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+    "url": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+    "summary": "Madrigal’s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
+    "publishedAt": "2026-12-09T14:51:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389648",
+    "source": "marketwatch",
+    "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+    "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+    "summary": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
+    "publishedAt": "2026-12-09T14:50:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126135",
+    "source": "wsj-world",
+    "title": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
+    "url": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews",
+    "summary": "Oil prices were little changed despite persistent tanker attacks in the Persian Gulf, as resilient exports and expectations of a global supply surplus next year weigh on the market.",
+    "publishedAt": "2026-12-09T14:47:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "c218a7e0-2489-48ff-a047-84c5a8b85f06",
+    "source": "ftworld",
+    "title": "UK tech entrepreneur Lawrence Jones loses appeal over rape convictions",
+    "url": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06?syn-25a6b1a6=1",
+    "summary": "Founder of tech company UKFast was found guilty three years ago of the rape of two women",
+    "publishedAt": "2026-12-09T14:42:38.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/polymarket-raise-delay-concerns-mount-report",
+    "source": "cointelegraph",
+    "title": "Polymarket erklärt, dass die gesicherten Mittel das angestrebte Fundraising-Ziel übertreffen",
+    "url": "https://cointelegraph.de/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Die Financial Times berichtete zuvor, dass Bedenken von Investoren hinsichtlich der Konkurrenz durch Kalshi und politischer Gegenreaktionen Polymarkets geplante Finanzierungsrunde über 1 Milliarde US-Dollar verzögert haben.",
+    "publishedAt": "2026-12-09T14:41:15.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566544",
+    "source": "cnbc-top",
+    "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players ",
+    "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+    "summary": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+    "publishedAt": "2026-12-09T14:35:51.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135505 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Ninth Circuit Reverses Itself, Upholds California's Open-Carry Ban In Blow To Gun Owners",
+    "url": "https://www.zerohedge.com/political/ninth-circuit-reverses-itself-upholds-californias-open-carry-ban-blow-gun-owners",
+    "summary": "Ninth Circuit Reverses Itself, Upholds California's Open-Carry Ban In Blow To Gun Owners\n\n            \nAuthored by Zachary Stieber via The Epoch Times,\nCalifornia's ban on openly carrying guns in the more populous parts of the state is constitutional, a federal appeals court ruled on Dec. 8.\n\nA state that generally allows the concealed carry of guns may restrict openly carrying firearms, a majority of an en banc compilation of 11 judges of the U.S. Court of Appeals for the Ninth Circuit ruled, citing a 2022 U.S. Supreme Court ruling that said \"the manner of public carry [is] subject to reasonable regulation.\"\nThe ruling concerns a state law that only allows local authorities to issue open-carry licenses in counties with a population of fewer than 200,000.\nA lawsuit challenged the effective ban in higher-population counties, alleging it violated the U.S. Constitution's Second Amendment, which prohibits infringement of the people's right to bear arms.\nA U.S. district judge in 2023 upheld the ban, ruling that under Supreme Court precedent, officials must show that restrictions burdening Second Amendment rights are consistent with the nation's historical tradition of firearm regulation, and California presented sufficient evidence of such a tradition.\nA majority of a Ninth Circuit three-judge panel in January overturned that decision as it applied to larger population counties, finding that the ban violated the plaintiff's Second Amendment rights and the Supreme Court's 2022 ruling. Circuit Judge Lawrence VanDyke, writing for the majority, said the ban violated the Supreme Court's 2022 ruling.\n[ZH: As we reported in January, the three-judge panel had shot the ban down.]\n\"The historical record makes unmistakably plain that open carry is part of this Nation's history and tradition,\" VanDyke wrote.\nThe case was then taken up by an en banc group of Ninth Circuit judges, composed of 10 randomly assigned judges and the circuit's chief judge.\nThe majority of that group said in the per curiam opinion on Tuesday that the ban implicates Second Amendment rights but is consistent with historical regulations that regulate the manner of carrying, including other state restrictions on concealed carry.\nJust as previous regulations banned concealed carry because of fears about its risks, California judged that one mode of carry, or open carry, presents greater risks to public safety, the majority said.\n\"Because California's laws pursue the same goal as the historic concealed-carry statutes, and pursue it in the same way (by prohibiting one form of carry while leaving the other available), those statutes demonstrate that California's laws accord with the historical understanding of the Second Amendment right - namely, 'that the manner of public carry was subject to reasonable regulation,'\" the opinion reads. \"We conclude that California's ban on the open carry of handguns in more-populous counties does not violate the Second Amendment.\"\nMark Baird, the gun owner who challenged the law, did not respond to a request for comment sent to his attorney.\nCalifornia Attorney General Rob Bonta, a Democrat, said in a statement: \"This is an important step forward toward a safer California. The court's correct decision in this case affirms the truth that constitutional rights and public safety can go hand in hand.\"\nIn a dissent joined by one other judge, Circuit Judge Kenneth Kiyul Lee said that the country traditionally allowed open carry of firearms until the 1960s.\n\"That should end the analysis - California's law banning open carry of firearms violates the Second Amendment,\" Lee wrote. \"The majority's approach does not give due deference to history and tradition: It inverts the historical basis for public carry, allowing California to ban open carry so long as concealed carry is theoretically allowed.\"\nBaird also challenged the licensing system for openly carrying in less-populous counties. The Ninth Circuit majority said Tuesday that because California allows concealed carry across the state, it could ban open carry altogether, and impose licensing requirements on open carry.\n\n      Tyler Durden\nWed, 12/09/2026 - 09:30",
+    "publishedAt": "2026-12-09T14:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052532",
+    "source": "theverge",
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]",
+    "publishedAt": "2026-12-09T14:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "b7038898-3d17-49fd-a619-8093cab65a36",
+    "source": "ftworld",
+    "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+    "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+    "summary": "Attempt set to reignite concerns that US central bank’s independence is under threat from White House",
+    "publishedAt": "2026-12-09T14:29:43.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "source": "thehackernews",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\n\nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+    "publishedAt": "2026-12-09T14:27:04.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "108565761",
+    "source": "cnbc-top",
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+    "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+    "publishedAt": "2026-12-09T14:24:02.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
+    "source": "hackernews",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T14:23:33.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58192",
+    "source": "bitcoinmagazine",
+    "title": "Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below",
+    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
+    "summary": "Bitcoin Magazine\n\nBitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below\nThe bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke below $50,000 on Friday, as spot bitcoin ETFs posted their biggest inflow since Oct. 21.\nThis post Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-09T14:19:31.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126690",
+    "source": "wsj-markets",
+    "title": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
+    "url": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=rss_markets_main",
+    "summary": "Apollo Global Management announced leadership appointments, five-year executive contract extensions and a compensation overhaul as the alternative asset manager prepares for its next phase of growth under Chief Executive Marc Rowan.",
+    "publishedAt": "2026-12-09T14:17:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052757",
+    "source": "theverge",
+    "title": "Vevo is shutting down",
+    "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
+    "summary": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard. In a press release viewed by the outlet, Vevo says the company will end its sales and video operations by March 30th, 2027, but its videos will remain on YouTube. Vevo [&#8230;]",
+    "publishedAt": "2026-12-09T14:15:53.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "1135564 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Here's What Jefferies Is Saying About Lululemon And It's All About 'The Bottom' ",
+    "url": "https://www.zerohedge.com/markets/heres-what-jefferies-saying-about-lululemon-and-its-all-about-bottom",
+    "summary": "Here's What Jefferies Is Saying About Lululemon And It's All About 'The Bottom' \n\n            \nLululemon Athletica slashed its annual sales and profit forecasts for a third consecutive quarter as new CEO Heidi O'Neill warned that a turnaround plan will take another year.\nO'Neill told analysts on a call that \"2027 will be a reset year,\" as Jefferies retail analyst Randal Konik told clients after the call that next year will likely \"get worse before it gets better\" but noted that a \"bottom\" in the stock price could materialize then. \n\n\"Heidi's first call was a candid diagnosis: product issues are structural, the assortment is too broad, and the cost base is too heavy,\" Konik wrote in the note.\nProduct issues:\n\nLululemon Restructures Fabric Team After See-Through Leggings Complaints And Stock Collapse\n\nKonik forecasts 2027 revenue of $9.79 billion and earnings of $7 a share, below consensus estimates of $10.27 billion and $8.23. He has a 12-month price target of $96.12, implying roughly % downside from the stock's previous close. \n\"The plan targets the right levers, including deep SKU cuts, a faster product engine, and an enterprise-wide cost review, but revenue benefits are not expected until '28 and '27 margins see more pressure. Valuation is getting there, though negative revisions loom. We stay Hold and give the new team a fair shot to prove the plan,\" Konik continued. \nCircling back to nearly one year ago ... \n\nKonik's takeaways from the earnings call: \n\nClearing The Decks On Product. Heidi called LULU's product problems structural and systemic, not a missed season or trend. Icons went stale, innovation slowed, and the assortment drifted too far from sweat. Design, merchandising, innovation and materials now report to one leader, CPO Maggie Gauger. Noticeable SKU cuts start in spring '27 and continue into '28, with the longest tails in lifestyle and accessories. Refreshes of Align, Groove, Scuba, Pace Breaker and Metal Vent land in summer and fall, but spring '28 is the first season the new team fully shapes.\nKeep Chopping On Speed And Cost. The mainline development cycle moves from 90 weeks to 70 for spring '28 and 60 for fall '28, with a goal of 50 or less. A new 30-week fast track for net new product delivers first concepts in winter '27, and teams will work two seasons at a time vs four to six. On cost, an enterprise-wide review is underway, '26 capex was cut to $635M from $680-700M, net new stores trimmed to 30 from 35, and every store must now earn its place, w/ some lease flexibility.\n2027 Gets Worse Before It Gets Better. Mgmt framed '27 as a reset, w/ rev benefits not expected until '28. Mgmt flagged another year of OM pressure given the rev waterline, and the hit from SKU cuts is still being sized. Exit rates are tough: leggings deteriorated further vs 2Q, North America is guided down in the low 20s in 4Q, and 4Q markdowns rise ~60bps. We see '27 as the likely trough, but depth will not be known until the March plan.\nValuation Getting There, Revisions Loom. Underlying earnings trail the headline. '26 EPS guidance includes a $1.43 tariff refund benefit, leaving ~$8.24 at the midpoint ex refunds. 3Q GM ex the 360bp refund fell ~210bps, with 370bps of fixed cost deleverage, and the 4Q GM guide of +30bps includes ~200bps of tariff benefit. A $1.2B cash balance and $1.3B authorization offer support, but we think '27 estimates have further to fall.\nA Credible Framework, Execution Is Next. The five priorities of product, guest experience, brand, operations and getting fit to grow are logical. A Sweat Reset in select North American key city stores starts summer '27, a new Global Store Experience team will support educators, the site and app redesign completes in '27, and the brand team is reimagining the Muse and reinvesting in ambassadors. Heidi was clear LULU must win in women's leggings and North America, our key proof points. We give Heidi and team a fair shot, with the March three-year framework the next checkpoint. \n\nOver the last several years, Lululemon has lost appeal among younger consumers as alternative brands have emerged, such as Alo Yoga, Vuori, Athleta, and, of course, all the cheap Chinese knockoff brands on Amazon.\n\n. . .\n\n      Tyler Durden\nWed, 12/09/2026 - 09:15",
+    "publishedAt": "2026-12-09T14:15:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052759",
+    "source": "theverge",
+    "title": "Spotify added a new catalog of unlimited audiobooks",
+    "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+    "summary": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles that don't count towards their monthly allotment, according to USA Today. Spotify's Premium Individual, Premium Duo, and Premium Family [&#8230;]",
+    "publishedAt": "2026-12-09T14:09:16.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108567157",
+    "source": "cnbc-top",
+    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+    "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+    "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
+    "publishedAt": "2026-12-09T14:06:17.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "20e9977d-65ca-4691-962a-cb6efdfae8c1",
+    "source": "ftcompanies",
+    "title": "Saudi tycoon sells part of Four Seasons hotel stake to Bill Gates",
+    "url": "https://www.ft.com/content/20e9977d-65ca-4691-962a-cb6efdfae8c1?syn-25a6b1a6=1",
+    "summary": "Sale by Prince Alwaleed bin Talal comes as outlook for Saudi Arabia’s economy worsens following attacks by Yemen’s Houthi rebels",
+    "publishedAt": "2026-12-09T14:02:19.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135556 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Biden Judge Orders TSA To Let A Transgender Biological Man Pat Down Women At Dulles Airport",
+    "url": "https://www.zerohedge.com/political/biden-judge-orders-tsa-let-transgender-biological-man-pat-down-women-dulles-airport",
+    "summary": "Biden Judge Orders TSA To Let A Transgender Biological Man Pat Down Women At Dulles Airport\n\n            \nAuthored by Jeff Charles via Townhall,\nA federal judge in Virginia ruled Monday that the Transportation Security Administration (TSA) broke federal civil rights law when it barred a transgender screening officer at Washington Dulles International Airport from performing pat-down searches of female passengers.\n\nJudge Michael S. Nachmanoff, a Biden appointee, ruled in favor of Danielle Mittereder, a biological male who identifies as a woman. He ruled that the policy amounted to sex discrimination prohibited by Title VII of the Civil Rights Act of 1964, according to the Washington Times. Mittereder has worked as a screening officer at Dulles since 2024.\n\nNEW: Virginia-based federal judge Michael Nachmanoff (Biden appointee) has ordered DHS to allow a transgender TSA officer (biological male) to pat down female passengers at Washington's Dulles airport after he sued DHS and argued that his civil rights were being violated by not being allowed to conduct the pat downs. Background on the case: When President Trump took office last year, he issued an executive order that the US would recognize two sexes only, male and female. In response to this, DHS/TSA reversed the policy that the Biden administration had used, which was to allow transgender TSA officers to conduct pat downs of passengers that correspond with their preferred gender identity, meaning a transgender female could pat down women, and a transgender male could pat down men. A transgender TSA agent named \"Danielle Mittereder\" at Washington Dulles International Airport then sued DHS in November 2025 over this policy, arguing it was a violation of Title VII of the Civil Rights Act of 1964 - leading to this case. Judge Nachmanoff just sided with Mittereder, ordering that DHS allow him to pat women down on the job. Judge Nachmanoff writes in part: \"Danielle Mittereder wants to do her job. All of it. Her employer discriminated against her because of her sex. Title VII plainly forbids such discrimination.\" The judge notes that passengers do have the legal right to ask for another TSA officer to pat them down if they feel uncomfortable.\n— Bill Melugin (@BillMelugin_) December 8, 2026\n\nThe legal battle began when President Donald Trump issued an executive order on his first day back in office declaring that the federal government only recognizes two sexes. The order's purpose was to \"defend women's rights and protect freedom of conscience by using clear and accurate language and policies that recognize women are biologically female, and men are biologically male.\"\nThe TSA issued a directive in February 2025 banning trans-identified officers from patting down females and scrapped a Biden-era rule that assigned officers by gender identity instead of biological sex.\n\n🚨 IT'S OFFICIAL: Biden-appointed Judge Michael Nachmanoff just ruled that TSA must let a biological man who identifies as \"transgender\" pat down WOMEN at airport security ABSOLUTELY NUTS. DHS is vowing to REVERSE it DHS General Counsel James Percival: \"Imagine explaining to the members of Congress who voted for the Civil Rights Act of 1964 that they were creating such a right. Absurd! The courts must correct this. In the meantime, you have the right, 'for any reason,' to request a different officer perform the pat down.\" The case was brought by a trans officer at Dulles who was barred from pat-downs under TSA's policy\n— Eric Daugherty (@EricLDaugh) December 8, 2026\n\nMittereder sued in the Eastern District of Virginia in November 2025, and Nachmanoff denied the government's motion to dismiss the case in March.\nBoth sides then asked the judge to decide the case without a trial. He granted Mittereder's motion for partial summary judgment and denied the government's, according to the Civil Rights Litigation Clearinghouse case file.\nNachmanoff pointed out that the administration had other options than an outright ban, such as allowing a passenger to request a different officer for the pat-down.\nThe government can appeal the ruling to the Fourth Circuit, and DHS General Counsel James Percival said Tuesday that \"the courts must correct this.\" This case is one of three Title VII challenges to Trump's executive order, and legal analysts speculate that the matter could wind up in front of the Supreme Court.\n\nAccording to Judge Michael Nachmanoff in the Eastern District of Virginia, @TSA must allow biological men who identify as \"transgender\" to pat down women in the security line. Imagine explaining to the members of Congress who voted for the Civil Rights Act of 1964 that they were...\n— James Percival (@DHSGenCounsel) December 8, 2026\n\nNachmanoff's contention that passengers can request another officer for a pat-down seems to make sense. But what if a female cannot tell that the officer who is putting his hands on her is really a male? After all, we can't expect women to be like, \"Yo, are you really a woman or are you a dude?\" each time they go through airport security.\n\n      Tyler Durden\nWed, 12/09/2026 - 09:00",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "3fe4be2e-589f-5cb4-9723-4e85d4950ac0",
+    "source": "theblock",
+    "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+    "summary": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052410",
+    "source": "theverge",
+    "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
+    "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
+    "summary": "This year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point, [&#8230;]",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052468",
+    "source": "theverge",
+    "title": "Great, now OLED owners have to worry about edge rot, too",
+    "url": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
+    "summary": "TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast pixel response times. But they're also susceptible to burn-in - where static onscreen elements of a picture [&#8230;]",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/arthur-hayes-die-quanten-panik-war-gewollt-er-kauft-jetzt-zcash/",
+    "source": "bitcoincom-de",
+    "title": "Arthur Hayes: Die Quanten-Panik war gewollt, er kauft jetzt Zcash",
+    "url": "https://news.bitcoin.com/de/featured/arthur-hayes-die-quanten-panik-war-gewollt-er-kauft-jetzt-zcash/",
+    "summary": "Bitmex-Mitgründer Arthur Hayes hält den jüngsten Bitcoin-Absturz für das Werk gezielt geschürter Angst. Bitcoin habe bei 41.000 Dollar (rund 37.750…",
+    "publishedAt": "2026-12-09T14:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "d8547e40-3b1e-4354-93e3-ac672772afcb",
+    "source": "ftworld",
+    "title": "Top New Zealand court finds its climate plans are ‘unlawful’ ",
+    "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+    "summary": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
+    "publishedAt": "2026-12-09T13:58:55.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "131ae184b0b7d99ae8b9037b2606ba023cfbe3e947bef2cd0e6dec2e6e87a539",
+    "source": "hackernews",
+    "title": "SwiftCrossUI",
+    "url": "https://swiftcrossui.dev",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T13:57:57.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58189",
+    "source": "bitcoinmagazine",
+    "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
+    "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
+    "summary": "Bitcoin Magazine\n\nBitcoin ETFs Pull In $418 Million, Their Biggest Day Since October\nU.S. spot bitcoin ETFs took in $418.13 million on Tuesday, led by Fidelity's FBTC, extending a two-day inflow streak after a record $6.2 billion November exodus.\nThis post Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-09T13:55:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108567120",
+    "source": "cnbc-top",
+    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "url": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+    "summary": "It's Fed Day, and we need to talk about encryption standards.",
+    "publishedAt": "2026-12-09T13:49:41.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "ba94cbe7-e432-58f9-a6ec-17c3e5b94b9e",
+    "source": "theblock",
+    "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+    "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+    "summary": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff.",
+    "publishedAt": "2026-12-09T13:45:02.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "1135559 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Afghanistan & Pakistan Trade Heavy Fire After Terror Attack On Barrick Mine Which Killed Foreigners",
+    "url": "https://www.zerohedge.com/geopolitical/afghanistan-pakistan-trade-heavy-fire-after-terror-attack-barrick-mine-which-killed",
+    "summary": "Afghanistan & Pakistan Trade Heavy Fire After Terror Attack On Barrick Mine Which Killed Foreigners\n\n            \nAfghanistan under the Taliban has launched more strikes on southwestern Pakistan (allegedly via drones), following a series of cross-border attacks by both countries which have been ongoing this year.\nThe Afghan Defense Ministry indicated the strikes were launched late Tuesday, described as retaliation for a Pakistani attack the night prior on Afghanistan's territory.\n\n\nGetty Images\n\n\"According to preliminary reports, the operation left 24 Pakistani intelligence and military officers, who had been repeatedly involved in conspiracies and plots against Afghanistan, killed or wounded,\" the Afghan ministry said.\nThe Taliban government further claimed the targeted site was linked to Pakistan's elite Inter-Services Intelligence (ISI) spy agency as well as military installations in the Nushki district of Pakistan's Balochistan province. However, Islamabad is rejecting many of these claims and details:\n\nPakistani authorities, however, rejected the claim as baseless and unsubstantiated. A UAV was successfully neutralized through electronic countermeasures and crashed, without causing any casualties, injuries or damage to property, they said.\n\nPakistan had earlier said it was legitimately responding to a devastating terror attack which left dozens dead and wounded. \nThat prior Tuesday announcement said Paksitan deployed fighter jets and conducted airstrikes in Afghanistan's southwestern Nimroz province, destroying a compound linked to Saturday's deadly attack on the Reko Diq mining project in Balochistan province. According to some of the latest:\n\nThe bodies of three foreigners killed in the attack on Barrick Mining's Reko Diq copper-gold mine project in Pakistan have been flown to Karachi, Pakistan said on Monday, as the separatists behind the ‌assault threatened fresh violence.\nThe three foreigners — two South Africans and an Australian — were among eight killed by separatist militants who attacked the project in the volatile Balochistan province on Saturday and took dozens of hostages, triggering a 24-hour stand-off that ended with the deaths of all seven attackers.\n\nIslamabad said that over 36 militants, which it said were terrorists, were killed in the revenge strikes; however, Afghanistan was outraged, saying the attack also struck a security post and killed three members of their forces.\nTo recount, some ten months ago, or close in time to when the US-Iran war started, a renewed Af-Pak conflict had erupted along the border and even reaching as deep into Afghanistan as far as Kabul (where Pakistani airstrikes have at times rained down).\n\n\nOperation Ghazab Lil Haq Update - \n8 December 2026. \nOn night 7/8 December 2026, Pakistan successfully precisely targeted a terrorist planning and facilitation complex in Nimroz, Afghanistan. More than three dozen terrorists including few high value targets including one of the… pic.twitter.com/vrEZik3TE6\n— Attaullah Tarar (@TararAttaullah) December 8, 2026\n\n\nSince the Taliban returned to power in 2021, relations between Afghanistan and Pakistan, which share the disputed 1,600-mile Durand Line, have shifted from cautious engagement to open hostility.\nThe history has been marked by shifting from one-time allies to on-and-off again enemies. Many analysts are pointing to 'blowback' for Pakistan after sponsoring the Taliban's rise in the first place, decades ago (which also had the help of the CIA in 'Operation Cyclone'). Islamabad accuses Afghanistan of sheltering Tehrik-i-Taliban Pakistan (TTP) militants who carry out cross-border attacks.\n\n      Tyler Durden\nWed, 12/09/2026 - 08:45",
+    "publishedAt": "2026-12-09T13:45:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126497",
+    "source": "wsj-world",
+    "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+    "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+    "summary": "The proposed rules would let the EU swiftly impose tariffs and other trade barriers.",
+    "publishedAt": "2026-12-09T13:35:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "4bf4a322-cf56-4454-bdbf-5ec3df25e8e5",
+    "source": "ftworld",
+    "title": "EU tools up for prolonged trade conflict with China",
+    "url": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
+    "summary": "European trade commissioner Maroš Šefčovič says 27-country bloc is ‘preparing and equipping ourselves’",
+    "publishedAt": "2026-12-09T13:30:10.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
+    "source": "cointelegraph",
+    "title": "Bitcoins Wettlauf zu PQAI: Wird das Upgrade rechtzeitig kommen?",
+    "url": "https://cointelegraph.de/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Der neue Plan von „The Avengers“, Bitcoin postquanten- und post-KI-fähig zu machen, ist technisch umsetzbar … doch rechtzeitig einen Konsens für eine Soft Fork zu erzielen, wird schwierig.",
+    "publishedAt": "2026-12-09T13:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
+    "source": "cointelegraph",
+    "title": "Ethereum Foundation und Bitmine unterstützen eine Dezentralisierungspolitikgruppe, während Regulierer über DeFi diskutieren",
+    "url": "https://cointelegraph.de/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Die Unterstützung des Decentralization Research Center für 2027 erfolgt, während US-amerikanische und europäische Regulierer über Kriterien für Dezentralisierung diskutieren.",
+    "publishedAt": "2026-12-09T13:30:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "1135555 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Futures Slide As Nvidia's Filing Deadline Upstages Fed Hike; Yields Drop",
+    "url": "https://www.zerohedge.com/markets/futures-slide-nvidias-filing-deadline-upstages-fed-hike-yields-drop",
+    "summary": "Futures Slide As Nvidia's Filing Deadline Upstages Fed Hike; Yields Drop\n\n            \nUS futures are lower as the AI trade stumbles again on the day Nvidia must finally file its delayed quarterly report, with Broadcom earnings after the close and the Fed's widely expected 25bp hike sandwiched inbetween, while reports of outages hitting Apple, Cloudflare and Claude users did not help the mood; as a result the bond rally resumed with the 10Y yield sliding back below 5%. As of 8:15am ET, S&P futures are 0.2% lower at about 7,247, rebounding from session lows of about -0.6%, while Nasdaq futures are down 0.3% as are Dow futures, fading Tuesday's rebound when the S&P rose 0.5% to 7,257 and the Nasdaq 100 gained 0.9% even as the Philly semis index fell for a third straight day (as we noted yesterday). Premarket, the Mag 7 is in the red led by Tesla (-2%) and Microsoft (-1%), while Nvidia spiked in the green just before 8am for reasons still unknown, after five straight declines, and chip, memory, optics and AI power names are all weaker; Cloudflare drops 3.7% after users reported problems on Downdetector, while Lululemon slides almost 9% after cutting its outlook for a third straight quarter. The day's driver is Nvidia (again): the chipmaker has until the end of the US day, after the Fed has spoken, to file the 10-Q it delayed over weaknesses in internal controls, and the grace period can't be extended, so for once a Fed rate hike is getting third billing. Treasuries are drawing haven demand, with 10Y yields down 4-5bps to 4.97% and the 2Y down 4bps to 4.79% as traders de-risk into a decision some hope ends up as a \"dovish hike\". The dollar is flat while the kiwi leads G10 after a hawkish RBNZ hike, and the yen hovers near 161. In commodities, Brent is little changed near $90.70 despite a Houthi strike on Riyadh's Kingdom Tower and more tanker attacks near Hormuz, gold rises 0.5% to around $3,783, and silver is up modestly. Bitcoin jumps about 3% to just above $48,000 after Anthropic banned Claude from cryptography-breaking work. US economic data slate includes MBA mortgage applications (7:00am), existing home sales and wholesale inventories (10:00am); the FOMC decision is at 2:00pm followed by Chair Warsh's press conference at 2:30pm. We also get a $75 billion 17-week bill auction at 11:30am.\n\nIn premarket trading, Mag 7 stocks are almost all lower except Nvidia which is expected to file its delayed 10Q before 5:15pm today : (Nvidia (NVDA) +1.5%, Tesla (TSLA) -1.5%, Microsoft (MSFT) -2.7%, Meta Platforms (META) -0.6%, Amazon (AMZN) -0.4%, Alphabet (GOOGL) -0.2%, Apple (AAPL) -0.3%)\n\nAI-related stocks fall ahead of a deadline for Nvidia’s delayed quarterly filing and Broadcom earnings.\nAeroVironment (AVAV) climbs 13% after the drone maker reported second-quarter earnings that beat Wall Street’s consensus and boosted its revenue forecast for the full year.\nChewy (CHWY) climbs 10% after the online pet food company’s third-quarter results topped expectations across major metrics and management boosted the annual net sales guidance.\nCloudflare (NET) falls 5% after users reported issues as per Downdetector.\nDianthus Therapeutics (DNTH) jumps 20% after providing positive neuropathy trial data.\nGameStop (GME) falls 5% after the retailer’s third-quarter net sales declined 9% from the year prior.\nInventiva ADRs (IVA) plunge 81% after the biotech and co-principal investigators in the Phase 3 NATiV trial concluded that liver histology reads from the trial can’t be reliably interpreted.\nLululemon (LULU) drops 7% after new chief executive officer warned that the struggling yogawear company will need another year to bounce back from a protracted slump.\nModexus Solutions (MOD) is up 24% as Samsung Electronics will acquire the cooling-systems maker for $267.35 per share in cash, representing a total value of $14.46b.\nNavan (NAVN) gains 12% after the business travel and expenses software company reported results seen as strong and raised its outlook.\nNurix Therapeutics (NRIX) climbs 9% after the biotech said it will regain full global rights to its STAT6 drug discovery and development programs after Sanofi elected to terminate STAT6 as a collaboration target.\nPetco (WOOF) falls 17% after the pet supplies retailer lowered the top end of its full-year adjusted Ebitda forecast, falling short of analysts’ expectations.\nPhotronics (PLAB) drops 14% after the semiconductor supplier forecast revenue for the first quarter that disappointed.\nSynopsys (SNPS) climbs 4% after the maker of electronic design automation software reported fourth-quarter results that beat expectations and gave an outlook that is seen as strong.\n\nIn other corporate news, Samsung agreed to buy US cooling-systems maker Modexus Solutions for $267.35 a share in cash, or $14.46 billion, the largest overseas takeover ever by a Korean company (and a reminder that someone still has to keep all those GPUs from melting); Nscale dropped its $1.65 billion deal for Anyscale to ease a cash crunch after delays in a crucial credit backstop with Nvidia; Melrose received a takeover bid from a Bain-led consortium of up to 705.4p a share; Clearlake Capital is buying Troon Golf in a deal valued at about $2 billion, according to the WSJ; Nexans is buying Viakable for an enterprise value of $4.4 billion; Spotify is cutting 5% of its global workforce; activist Ancora has a stake in Owens Corning and is pushing for a strategic review; Synopsys rose after revenue and profit topped its forecasts and its backlog swelled to about $14 billion, while Volkswagen cut its revenue and margin outlook on about EUR3.5 billion in job-cut costs.\nThe main event for markets is not in the Eccles building but in Santa Clara: Nvidia has until the end of today to file the quarterly report it delayed over weaknesses in its internal controls, the latest chapter in what Capital.com's Kyle Rodda called the Huang affair, which he said is casting a pall over Nvidia and the broader AI complex. The deadline is 5:30pm ET, after the Fed has spoken, and Rule 12b-25 offers no further extension. A Semafor report said Nvidia's finance team expects to file on time, but that some board members want more time to address reporting and governance concerns, leaving the door open to a miss. Recall that Nvidia missed its original deadline last Friday after identifying material weaknesses in its reporting controls, and the board's probe also covers a relationship between former global field operations head Ajay Puri and a former Super Micro sales executive, following a Muddy Waters short report. JPMorgan (which reiterated its Underweight) notes a miss would make the 10-Q delinquent and typically draw a Nasdaq deficiency notice with 60 days to submit a compliance plan, but would not by itself trigger a bond default, making it a compliance issue rather than an immediate delisting risk. Meanwhile, a Justice Department indictment unsealed Tuesday accuses an executive working on behalf of Megaspeed of diverting Nvidia servers to China (Nvidia itself is not accused of wrongdoing), and the House's annual defense bill carries a chip export measure that would block Blackwell sales to China for 18 months. Nvidia has now fallen for five straight sessions, and as the chart below shows, its 30-day realized volatility has exploded to roughly 100, far above anything seen in the past three years.\n\nOptions traders are leaning toward relief: Before the Bell Asia pointed to about 775,000 contracts of open interest in three January Nvidia calls. Goldman's TMT specialist Sean Johnstone framed the filing as the binary event for the entire AI complex: a clean, on-time 10-Q means relief, while another slip would deepen the export-compliance overhang. And the AI calendar does not end there: after the close Broadcom reports what Bloomberg calls arguably the most important earnings release left in 2026 for AI infrastructure. JPMorgan's Harlan Sur expects solid results and a guide that marks the first step toward more than $125 billion of AI revenue in fiscal 2027, but JPM's buy-side survey found that fewer than half of investors expect Hock Tan to raise the fiscal 2027 AI guide, and almost nobody expects a higher 2028 number. Recall that in October Tan compared some AI investors to casino gamblers. Add in growing cracks in the memory supercycle (the contract price of a commodity memory chip fell last month for the first time in nearly two years) and a looming MATCH Act that could hit ASML, and it is easy to see why semis have now lost almost 40% since June even as analysts start upgrading earnings estimates again.\n“A hike in line with expectations, a clean Nvidia 10-Q and solid Broadcom guidance would remove much of the near-term event risk,” said Ulrich Urbahn at Berenberg. “Even so, we expect volatility to stay high. The deeper questions about funding and returns on AI spending remain open.”\n\nGlobally, the picture is the same one we've had all week: tech is sliding again, with the rebound from November's lows struggling to gain enough momentum for a year-end rally, Asia is following US futures lower with chipmakers leading, and Europe, with its lighter tech weighting, is shrugging it off as UK and Swiss benchmarks head toward records. Treasuries are the haven of choice, and the dollar is going nowhere before 2pm. All this comes after a JPMorgan data breach scare knocked bank shares on Tuesday, and with futures traders on what we called a dip-buying strike as Nvidia chaos sends S&P funding to a 7-month low; as McElligott put it, the market is stuck in the muck.\nJonesTrading's Mike O'Rourke noted that it is unusual for a Fed hike to rank third among the day's events, with Nvidia's filing and Broadcom's earnings overshadowing a widely expected rate increase.\nBloomberg Economics' Anna Wong and Andrew Sacher see deep tensions on a committee where the doves have all but disappeared, and argue the politically astute Warsh will avoid even a hint of dovishness that could trigger a broader FOMC backlash; they warn these abnormal dynamics risk leaving the Fed behind the curve if market dysfunction worsens. They expect the dots to signal two hikes in 2027. That contrasts with Morgan Stanley's Mike Wilson, who sees the meeting as a clearing event that can fuel a stock rally.\nAdding to the political noise, Trump wrote directly to Fed governors demanding a rate cut, according to CNBC and the NYT, after posting that the US should have the lowest interest rate in the world. Good luck with that on a day the Fed is hiking. Meanwhile, Bloomberg's Vassilis Karamanis notes that overnight FX volatility has jumped to multi-month highs ahead of the Fed and Thursday's CPI, with EUR/USD overnight vol at its highest since July; he argues a less hawkish Fed would keep hedging costs elevated by shifting the focus to CPI, while a hawkish hike could see them retreat sharply.\nFlows confirm the defensive crouch: JPMorgan's derivatives strategists note that equity futures saw heavy selling last week, at 2.7 standard deviations from the historical average, while equity ETF inflows were weak and bond futures attracted strong buying.\nJPMorgan's Market Intel desk (Andrew Tyler) remains Tactically Cautious, citing uncertainty in the AI and tech trade despite strong macro fundamentals. JPM rates strategist Jay Barry thinks the risks skew dovishly into the FOMC given how quickly financial conditions have tightened since Jackson Hole, while economist Mike Feroli expects a unanimous 25bp hike, dots showing two hikes in 2027, and nothing incrementally positive from Warsh's press conference. Options are pricing a roughly 1.1% S&P move today and about 1.6% into Thursday's CPI.\nA Goldilocks scenario would be a dovish hike that signals the Fed is closer to the end of the cycle than markets expect, said Stephan Kemper at BNP Paribas Wealth Management Germany. “If this were met with tamer CPI data tomorrow, I would expect a sharp rates repricing,” Kemper said.\nGoldman's Rich Privorotsky would partly look through the dots, arguing Warsh has to keep a hawkish bias or risk a committee revolt, but that the equity market is already signalling a meaningful slowdown, with staples beating cyclicals and real rates punitively high. His \"pivot trade\" scenario has regulation, China curbs and abundant compute slowing AI capex, easing inflation and letting the Fed retreat, with the next big rotation potentially away from both AI and defensives and into geared non-AI cyclicals, gold and metals. He warns that while positioning is set up for a reflexive bounce, positioning alone isn't enough.\nGoldman's derivatives desk adds that the market is back in the max dealer short gamma pocket, where dealer hedging amplifies swings; it likes short-dated hedges into the Nvidia 10-Q and sees an implied move of about 0.98% through today.\nIn Europe, the French government cut its GDP forecasts and said more savings are needed, Marine Le Pen wants budget tweaks before Friday's likely no-confidence votes, and PM Lecornu again used Article 49.3 to force the 2027 social security bill through without a vote; French debt is underperforming as a result. Lagarde, for her part, said the ECB's measured response on rates leaves it well positioned and that fiscal dominance \"shouldn't be in the cards\".\nIn Europe, the Stoxx 600 is up 0.2%-0.3% at around 655.6, set to snap a three-day losing streak as the rotation away from crowded tech continues; the DAX rises 0.6% and the FTSE 100 0.4%, with UK and Swiss benchmarks on track for record highs. Travel and leisure, media, banks and retailers outperform while tech and utilities lag; per JPM, beta and growth lead while momentum and quality trail, and cyclicals beat defensives. Chip names are the drag, with ASML, ASM International and BE Semi down about 3% as the MATCH Act threatens tighter rules on chip-tool exports to China, and the AEX lags. On the upside, Melrose soars 22% after a Bain-led consortium bid up to 705.4p a share, TUI jumps 10% on better-than-expected fourth-quarter EBIT and revenue, and Volkswagen gains 2% even after trimming its revenue guidance, as it raised its net cash flow forecast; Nexans tumbles 20% after agreeing to buy Viakable for an enterprise value of $4.4 billion.\nHere are the biggest European movers:\n\nMelrose Industries shares rise as much as 26%, their biggest gain in a decade, after the GKN Aerospace owner said it received a conditional proposal of a possible cash offer from a consortium controlled by Advent International and Bain Capital.\nTUI jumps as much as 14%, the most since December 2023, after full-year earnings at the German tourism group beat analyst expectations, supported by improving pricing and stronger trading across its hotels and cruise businesses.\nCentrica gains as much as 4.2%, the most in three months, after the energy company was placed on a 30-day upside catalyst watch by Citi ahead of its expected trading update in early January.\nIntegraFin rises as much as 4.2%, the most since July, after the UK investment platform reported pretax profit for the full year that beat analyst estimates, with Peel Hunt pointing to higher interest income and markets as key growth drivers.\nNext climbs as much as 1.5% after the UK retailer was upgraded to outperform from neutral at BNP Paribas, whose analysts see “compelling growth potential” in the international online business.\nSSAB declines as much as 3% following a report in Swedish press that the steelmaker has once again shut down the construction site of its new steel plant in Lulea, northern Sweden, which JPMorgan says adds risk to fourth-quarter report and the 2027 outlook.\nNexans slumps as much as 25%, the steepest drop on record, weighed down by a €2.1 billion capital raising that’s needed to help fund the cable maker’s acquisition of Mexican firm Viakable for $4.4 billion in cash.\n\nAsian stocks fell as tech led declines and caution set in ahead of the Fed, with the MSCI Asia Pacific Index down as much as 1%. Japan's Nikkei 225 dropped 1.1% to 59,355, back below 60,000, as chip-equipment makers got hit (Goldman flags Tokyo Electron -8%, Kokusai -9% and Disco -5%), while the Topix fell 0.3%. Korea's Kospi slid 1.3% after JPMorgan and Citigroup cut their targets (Citi now sees 7,500 for 2027 versus 10,000 previously), Taiwan's Taiex lost about 1% after November exports rose 44.8% y/y, short of the 55% estimate, the Hang Seng fell 0.5% and the CSI 300 slipped as China Resources Land plunged 14% on a discounted rights issue. Australia's ASX 200 dropped 0.3% as Northern Star fell after Gold Fields withdrew its takeover offer, while New Zealand stocks rose 0.8% even as the RBNZ hiked. China's November CPI held at 0.6% y/y and PPI came in at 5.3%, slightly above estimates.\nIn FX, the Bloomberg Dollar Spot Index is little changed as traders wait for the Fed's decision and guidance. The kiwi is the best G10 performer after the RBNZ hiked the cash rate 25bp to 3% and said further increases are likely, raising its OCR track. The yen is weaker, with USD/JPY around 161.2, which has Japan's Chief Cabinet Secretary Kihara back on intervention watch duty. EUR/USD is steady near 1.0863 and cable holds just above 1.30. The Bank of Canada is expected to hike 25bp to 2.75% at 9:45am.\nIn rates, Treasuries rally across the curve as tech slides, with the 10Y yield down 4-5bps to 4.97%, back below 5%, and the 2Y down 4bps to 4.79%, as traders de-risk into the FOMC (where the hike itself is priced and all the focus is on the dots and Warsh) and Thursday's CPI. Tuesday's bond selloff came despite a strong 10-year auction. Futures price further hikes in January and April. Bunds pulled back from Tuesday's peak after the 10Y bund yield closed at 3.18%, its lowest since August, while French OATs underperform on the budget saga. The only Treasury supply today is a $75 billion 17-week bill sale.\nIn commodities, oil is choppy after Tuesday's gains: after briefly hitting fresh session highs in the European morning, Brent is back near $90.70 and WTI around $82.30, both roughly flat. The Houthis struck Riyadh's Kingdom Tower, injuring 13, Iran is mounting almost daily attacks on shipping near Hormuz, and two Japanese-controlled supertankers bound for Fujairah have paused in the Arabian Sea. Offsetting that, Iraq cleared the tanker backlog at Basra, Saudi Arabia will resume loadings from the Mediterranean, API showed a 2.2 million barrel crude build, and Morgan Stanley cut its first-half 2027 Brent forecasts. CENTCOM confirmed a meeting of oil industry leaders on raising Mideast flows. Spot gold is near its session high around $3,784, silver trades around $45.30, and LME copper rose to $12,306/t after China's firmer PPI and Rio Tinto's $2.9 billion Kennecott expansion plan.\nTo the day ahead now, and the US economic data slate includes MBA mortgage applications (7:00am), existing home sales and wholesale inventories (10:00am) and EIA crude inventories (10:30am); the FOMC decision is at 2:00pm, with Chair Warsh's press conference at 2:30pm. We also get the Bank of Canada decision (9:45am) and Brazil's central bank, plus the French Senate vote on the 2027 budget, and hear from the ECB's Lane, Elderson and Nagel and BoC's Macklem. Chewy and Campbell's report before the open, Broadcom and Adobe after the close, and Lowe's, Genuine Parts and Celanese host investor days.\nMarket Snapshot\n\nTop Overnight News\n\nThe CIA is sharing top-secret intelligence and analysis w/leading American AI companies as part of an effort to help the industry maintain its lead vs. Chinese competitors: WaPo\nSaudi Arabia's Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was ​damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the Iran-aligned group ‌on a Saudi landmark: RTRS\nThe U.S. and Canada are nearing a compromise on auto tariffs as they attempt to avoid another escalation in their ongoing trade war: Politico\nDonald Trump wrote directly to members of the Fed’s Board of Governors urging them to cut rates: BBG\nThe House and Senate included measures cracking down on foreign sales of advanced semiconductors (incl. a chip export control measure blocking Nvidia Blackwell sales to China) in separate drafts of an annual defense package released Tuesday: Politico\nNvidia faced fresh scrutiny over chip smuggling to China following a DOJ indictment, fueling unease ahead of its delayed quarterly filing and weighing on Nasdaq futures: BBG\nTaiwan said tariffs and tighter controls on the export of its high-end semiconductors won’t derail its export boom, even as shipments expanded slower than estimated in November, coming in at +44.8% Y/Y (vs. the Street +55% and down from +58.9% in Oct): WSJ\nGerman exports fell more than expected in October, rounding off a run of weak economic data for the month that suggest resilience in the country’s manufacturing sector could be fading: WSJ\nBrazil’s central bank will probably keep its Selic rate steady at 13.75% for the second consecutive meeting and place greater emphasis on the risks of an economic slowdown: BBG\nSince the last FOMC meeting, activity growth has been strong, with Q3 GDP growth revised up to 4.3% and Q4/Q4 growth running at 2.8%, while the labor market remains solid but continues to present little overheating risk: GS\nUS Senate releases text of temporary spending bill to avert government shutdown: AP\nUS Senate blocks effort to stop President Trump’s Saudi civilian nuclear agreement: CNN\n\nA more detailed look at global markets courtesy of Newsquawk\nAPAC stocks were predominantly lower, despite the mostly positive lead from Wall St, with markets turning cautious ahead of a widely expected Fed rate hike. ASX 200 was subdued amid underperformance in consumer staples, miners and materials, while gold stocks were hit as Northern Star Resources shares slumped after Gold Fields withdrew its sweetened takeover bid following a rejection by the Australian gold miner. Nikkei 225 retreated beneath the 60,000 level amid renewed tech selling and with very little in the way of bullish catalysts for Japan, while Japan formally objected to US demands for financing small modular nuclear reactors and critical mineral projects under its USD 550bln investment commitment. KOSPI was pressured by the losses in the tech heavyweights and with sentiment not helped by South Korea's Trade Minister accusing the US of contradictory semiconductor signals, although the downside was relatively contained following upward GDP revisions. Hang Seng and Shanghai Comp conformed to the downbeat mood with weakness seen in tech, real estate and autonames, while frictions lingered after a Chinese executive linked to Megaspeed was charged with diverting NVIDIA (NVDA) chips worth billions to China and the US House annual defence bill contained new prohibitions on US chip exports to China and new rules to ban Chinese vehicles.\nTop European News\n\nGermany's Economic Institute sees German GDP growth at +1.3% in 2026, +0.9% in 2027, +0.4% in 2028.\nFrench Finance Minister said 2027 GDP growth will likely be 0.5%; given slower growth, Govt. needs EUR 3-4bln more savings to meet the 2027 5% deficit target. Budget deficit in 2026 likely at 5.4%.\n\nFX\n\nDXY is little changed intraday but has traded choppily between 104.67 and 104.87, inside yesterday's 104.61-104.94 parameters, as participants await this evening's FOMC. A 25bps hike is the base case, so focus is on the 2027 dot plot and any dissent in favour of a 50bps move, with Governor Waller open to a larger increase. President Trump, meanwhile, urged the Fed to cut rates in a Truth Social post, and CNBC reported that one of his aides emailed Board members to demand a cut.\nEUR/USD is flat at 1.0863 within a tight 1.0851-1.0870 band (vs yesterday's 1.0836-1.0877). German exports fell 2.1% M/M in October (exp. -0.1%), while the French Finance Minister said 2027 growth will likely be 0.5% and the government needs an additional EUR 3-4bln in savings to meet its 5% deficit target. The French Senate votes on the 2027 Budget later today, after PM Lecornu invoked Article 49.3 yesterday to force the 2027 Social Security bill through Parliament without a vote. ECB's Vujcic said gradual hikes should bring inflation back to 2% and expects easing next year as energy prices fall.\nGBP/USD has edged above yesterday's 1.3019 peak to 1.3028, with EUR/GBP slipping beneath yesterday's 0.8344 trough to 0.8338. UK-specific newsflow is light.\nUSD/JPY is back above 161.00, peaking at 161.33 from a 160.65 low (vs yesterday's 160.15-160.85), despite familiar jawboning from Chief Cabinet Secretary Kihara, who said Tokyo is watching FX moves with a high sense of urgency. BoJ Governor Ueda said underlying inflation has reached levels in line with the 2% target, with various upside price risks, and that lifting rates will contribute to achieving the goal sustainably. Meanwhile, North Korea fired two possible ballistic missiles, which appear to have landed outside Japan's EEZ.\nNZD outperforms after the RBNZ hiked by 25bps to 3.00%, as expected, and raised its OCR track to 3.42% for December 2027 (prev. 3.15%), implying two more hikes. Chief Economist Conway said it is not an aggressive hiking cycle. NZD/USD has topped out at 0.5448 from 0.5395 (vs yesterday's 0.5390-0.5415), and AUD/NZD fell to 1.2096, further beneath its 200 DMA (1.2170). AUD/USD is firmer between 0.6571 and 0.6599 (vs yesterday's 0.6550-0.6584).\nUSD/CAD sits at 1.4250 (vs yesterday's 1.4234-1.4281) ahead of the BoC, where a 25bps hike is expected.\n\nCentral Banks\n\nRBNZ hiked OCR by 25bps to 3.00%, as expected, with the decision reached through consensus, while it stated that further interest rate increases are likely to be required but timing and extent are uncertain. Forecasts OCR at 3.23% in June 2027 (prev. 3.07%). Forecasts OCR at 3.42% in December 2027 (prev. 3.15%). Forecasts OCR at 3.47% in June 2028 (prev. 3.20%).\nRBNZ Assistant Governor Silk said in post-meeting press conference that rate hikes guard against persistent inflation and that inflation expectations remain aligned with the target midpoint, adds higher OCR track is a projection not a promise. Risks on both sides for the OCR track. Monitoring the impact of a weaker NZD on inflation. NZD is supporting export sectors. Global factors are significant drivers of the NZD. Today's rise in the NZD is pleasing. Multiple conditions would need to be met before considering intervention in the NZD. FX intervention is not something they are currently considering. Financial conditions overall are accommodative.\nRBNZ chief economist Conway said not entering an aggressive hiking cycle and it is a calibrated increase, adds not trying to squash demand. Don't expect hikes at every meeting.\nRBNZ said Governor Breman was able to take part in the monetary policy committee meeting today but will be absent from the media conference due to illness.\nUS President Trump’s aide Natalie Harp emailed Federal Reserve Board members to demand a rate cut, according to CNBC.\nUS President Trump posted on Truth Social urging the Federal Reserve to cut rates, stating the US should have the lowest interest rate in the world.\nBoJ Governor Ueda said a 25bps rate hike would raise the interest the BoJ pays on reserves piled at the central bank by about JPY 1tln per year. Japan needs to boost supply capacity to achieve sustained growth. Lifting rates will contribute to reaching the 2% inflation goal. Underlying inflation has reached levels in-line with the 2% target, there are also various upside price risks.\nJapan's Chief Cabinet Secretary Kihara said FX moves are determined by various factors and declines to comment on specific currency moves, adds closely watching FX moves with a high sense of urgency. BoJ monetary policy does not target the FX market. Expects the BoJ to conduct appropriate monetary policy to sustainably and stably achieve its 2% inflation target while working closely with the government. Will monitor the FX market in accordance with the Japan-US joint statement.\nOutgoing ECB President Lagarde reiterates the ECB is well positioned on rates.\nECB's Vujcic said gradual rate hikes should bring inflation back to 2% and expects easing next year as energy prices fall.\nPBoC conducts CNY 242.5bln overnight reverse repo operation for a CNY 57bln net injection.\nPBoC set the USD/CNY midpoint at 6.7081 vs exp. 6.6698 (prev. 6.7062).\nCNB's Seidler does not consider further rate increases necessary now, Novinky.cz reported.\nChinese CPI (Nov MM) -0.2% vs. Exp. -0.2% (Prev. 0.0%).\nChinese CPI (Nov YY) 0.6% vs. Exp. 0.6% (Prev. 0.7%).\n\nFixed Income\n\nSnapshot: Global fixed benchmarks are mixed, with trade ultimately tentative ahead of some key risk events, namely the Fed policy decision and NVIDIA’s deadline to file its 10-Q form. USTs (+5 ticks) trade higher by a handful of ticks, whilst Bunds (+2 ticks) and Gilts (-10 ticks) do not perform quite as well.\nUSTs are currently holding within a 105-27+ to 106-05 range, with mild strength facilitated by flattish energy prices and in the aftermath of a strong 10-year auction. Attention swiftly turns to the aforementioned risk events for today. Focusing on the FOMC, policymakers are widely expected to raise rates by 25bps to 4.00-4.25%, with all 93 economists surveyed by Reuters forecasting such a move. Attention will centre on the updated SEPs and dot plot for indications of further tightening in 2027, alongside potential dissents over the rate decision or policy statement. (A detailed preview can be found in the Newsquawk Research Suite).\nYields are lower across the curve, with losses to a similar degree across the horizon. A 25bps hike alone would have no impact on yield dynamics, and will likely require dissent/hawkish SEPs for a material move higher. The 2yr sits around 4.78%, holding at elevated levels but below recent peaks of 4.89% (4 Dec) and 4.96% (29 Sep); a hawkish announcement would likely see a retest of that 4 December high.\nBunds are essentially flat, and hold within a 123.76 to 124.04 range. German data had little impact on the benchmark, whereby Exports fell more than expected. Thereafter, ECB President Lagarde reiterated that the ECB is well positioned on rates.\nOver in France, OATs are off by c. 8 ticks. To remind, sentiment in Paris has been improving over the past couple of weeks as French right-winger David Lisnard grows in polls to challenge RN’s Le Pen into the Presidential election. That sentiment has somewhat slowed today, with attention back on the current government; Finance Minister Lecornu lowered France’s growth forecast, calling for more savings to meet the 2027 5% deficit target.\nAdding to the pressure is the aftermath of Lecornu’s decision to invoke Article 49.3, which has led both the hard-left and the Socialist Party to file no-confidence motions to topple the government. However, RN’s Le Pen and Bardella said that they do not want to be involved in toppling the government and leading the “country in chaos” ahead of the 2027 Presidential elections. Whilst the risk is currently heightened, the government is expected to survive.\nAustralia sold AUD 1bln May 2030 bond, bid‑to‑cover 4.19, average yield 4.4156%.\n\nCommodities\n\nCrude benchmarks pushed to fresh session highs in the European morning, potentially as Middle East tensions persist, but have since given back the upside. A Houthi projectile hit Riyadh's Kingdom Tower overnight, injuring 13, and Saudi air defences intercepted further missiles and drones, while the IRGC said two more tankers caught fire after hitting mines in the Strait of Hormuz. Iranian FM Araghchi said there is no military solution and diplomatic avenues must be pursued, while the Army Deputy Chief of Staff said Iran has \"creative tactics\" to break the siege. In terms of supply elsewhere, US private inventory data showed a larger-than-expected crude build (+2.2mln vs exp. +1.2mln), and Morgan Stanley cut its Q1 and Q2 2027 Brent forecasts to USD 95/bbl and USD 88/bbl.\nWTI Jan'27 briefly topped yesterday's USD 82.65/bbl peak to reach USD 82.94/bbl, before slipping back to around USD 82.30/bbl (vs yesterday's USD 80.80-82.65/bbl). Brent Feb'27 rose to a USD 91.33/bbl high from a USD 90.36/bbl low but now sits near USD 90.70/bbl, marginally beneath yesterday's USD 90.75/bbl settlement (vs yesterday's USD 89.14-90.94/bbl).\nDutch TTF Jan'27 is lower, having slipped to EUR 76.39/MWh from a EUR 79.695/MWh peak (vs yesterday's EUR 75.54-79.625/MWh). The ECMWF 00z run is considerably milder for North-West Europe than the prior 12z for 13th-19th December, by as much as 5°C on some days.\nSpot gold has recovered from an early USD 3,736.67/oz low and is now firmer near its USD 3,784.55/oz peak (vs yesterday's USD 3,754.93-3,801.34/oz), as markets await the FOMC. Spot silver dipped to USD 44.28/oz before recovering to around USD 45.30/oz (vs yesterday's USD 44.94-46.10/oz). 3M LME copper is firmer, reaching USD 12,306/t from USD 12,096/t, after China's PPI came in above expectations and Rio Tinto said it plans a USD 2.9bln investment to extend the life of its Kennecott copper mine in Utah.\nThe largest group in the EU Parliament plans to seek a delay to the vote on carbon market reform.\nMorgan Stanley cuts Brent price forecast for the first two quarters of 2027 by USD 5 and USD 2 per barrel to USD 95/bbl and USD 88/bbl, respectively.\nUSDA said Attorney General Blanche and US Secretary of Agriculture Rollins are to announce an antitrust investigation into meatpackers on Wednesday.\nUS Weekly Private Inventory Data (bbls): Crude +2.2mln (exp. +1.2mln), Gasoline +5.1mln (exp. +1.7mln), Distillate +5.1mln (exp. +1.6mln), Cushing -0.4mln.\n\nTrade/Tariffs\n\nJapan has formally objected to US demands for financing small modular nuclear reactors and critical mineral projects under its USD 550bln investment commitment agreed in exchange for tariff relief, according to the FT. Japanese Trade Minister Akazawa sent two letters to US Commerce Secretary Lutnick challenging the funding demands amid escalating tensions over the agreement.\nUS and Canada are reportedly nearing a compromise on auto tariffs, Politico reported.\nUK Chancellor Healey expects the India trade deal to be implemented in full.\nChina said it is hopeful the EU will refrain from more trade restrictions.\nChina's MOFCOM said it will expand imports from Poland and Europe as the two hold a business council meeting in Beijing.\nUS House annual defence bill contains new prohibitions on US chip exports to China and new rules to ban Chinese vehicles.\nSouth Korea's Trade Minister said US chip investment decisions should be left to firms and accused Washington of contradictory semiconductor signals, according to Nikkei.\n\nGeopolitics: Middle East\n\nIRGC reported two additional tankers caught fire after hitting mines in the Strait of Hormuz, according to Press TV.\nIran Army Deputy Chief of Staff said they have creative tactics to break the enemy's siege, according to Fars.\nIranian Foreign Minister Araghchi said Iran is confident Iraq will not facilitate US sanctions or a blockade against Iran. Iran will not interfere in Iraqi affairs but is willing to help strengthen unity between Baghdad and the Kurdistan region if requested.\nIranian Foreign Minister Araghchi said there is no military solution to the situation in the region and diplomatic avenues must be pursued, Al Qahera News reported.\nIranian Foreign Minister Araghchi met with Iraq's Parliamentary Speaker in Baghdad on Tuesday and said Iraq's stability is key to regional security, while they discussed regional conflicts.\nSaudi-led coalition said air defences intercepted and destroyed two Houthi ballistic missiles targeting Riyadh, although it noted that a tower sustained material damage.\nYemen's Houthis were said to have targeted Riyadh's financial district with at least one ballistic missile.\nSaudi warplanes hit a distribution station in Yemen’s Taiz, while explosions were reported in southern Saudi Arabia after a Yemeni drone attack.\n\nGeopolitics: Ukraine\n\nRussian Deputy Foreign Minister Ryabkov said there is currently no clarity on when talks on Ukraine could resume in Abu Dhabi, TASS reported.\nEstonia's defence minister warns conflict with Russia could erupt by 2028 unless NATO bolsters its readiness.\nUkrainian President Zelensky said he believes US President Trump does not want Ukraine to win the war, while he is frustrated the US is not doing more to help defeat Russia and warned some US decisions have cost Ukrainian lives, according to POLITICO.\nRussia hits defence, metallurgical facilities and transport infrastructure in Ukraine's Zaporizhia and Kiev regions overnight, according to RIA citing the Russian Defence Ministry.\nKremlin said Russia's fuel market is now better than in the summer.\n\nGeopolitics: Other\n\nIsraeli Knesset Speaker Matan Kahana has announced that a special plenary session to swear in the new government will convene on Thursday at 2pm local time / 12:00 GMT, Stein reported.\nNorth Korean missile appears to have landed outside of Japan's EEZ, Kyodo reported citing sources.\n\nCrypto\n\nBitcoin is firmer and trades back above USD 48k; Ethereum remains flat and holds around USD 1.4k.\n\nUS Event Calendar\n\n07:00: Dec. 4 MBA Mortgage Applications, prior -3.6%\n10:00: Nov. Existing Home Sales, est. 3.65m, prior 3.75m\n10:00: Oct. F Wholesale Inventories MoM, est. 0.9%, prior 0.9%\n11:30: $75bn 17-Week Bill Auction\n14:00: FOMC Rate Decision (Upper Bound), est. 4.25%, prior 4.0%; Fed Interest on Reserve Balances Rate; Fed Reverse Repo Rate\n\nCentral Bank Speakers\n\n14:30: Fed Chair Warsh Holds Post-FOMC Press Conference\nAtlanta Fed GDPNow (Q4) update (prior 1.6%)\n\nDB's Jim Reid concludes the overnight wrap\nThis morning we’re launching our 2027 global markets survey, where we want your opinions about the year ahead. We’re interested in what you think are the biggest upside and downside risks for 2027, and we also have our usual questions on how key financial assets will perform next year. It even asks your favourite Christmas movie as we take a break from our annual poll of favourite Christmas songs. All responses are anonymous, it should just take a few minutes to complete, and the link to answer is here.\nMarkets have found some stability so far this week, but nervousness is hanging around with no-one quite sure where the latest left-field story is going to come from. Admittedly, the S&P 500 (+0.48%) managed to recover yesterday after back-to-back declines, but futures on the index are down -0.62% again this morning, whilst Asian equities are also down across-the-board overnight. And all that ahead of the FOMC decision today, and the latest US CPI tomorrow.\nWith regards to those random headlines, JPMorgan saw headlines of a data breach early in yesterday’s US session that saw its shares suddenly move around 2pp lower to -2.99% on the day. The company put out a statement a couple of hours later suggesting that no such breach had taken place. So the stock bounced a bit but was still -1.03% on the day, which highlights the ongoing nervousness right now.\nBy the close, the S&P 500 (+0.48%) managed to avoid a third consecutive decline with the IT sector (+1.39%) outperforming. But the jitters around AI were still there, as the Philly semiconductor index (-0.65%) posted a third consecutive decline, having now shed more than -10% over the last 3 sessions.\nBefore we delve a little deeper, let’s preview the Fed meeting later today. It’s widely expected they’ll deliver another 25bp hike, following on from their initial hike in September. So if realised, that would take the target range for the federal funds rate up to 4.00-4.25%. However, given the 25bp hike is priced in, the focus is likely to be on the latest dot plot for where they signal rates will go over the years ahead. Our US economists expect that will move in a modestly hawkish direction, with the dots for 2027, 2028 and 2029 each shifting up by a hike relative to the September meeting. So in other words, the dot plot would signal that more tightening is likely for 2027, and that today’s hike isn’t the last of this cycle.\nShortly after the announcement, Chair Warsh will hold his latest press conference, which are getting a lot of focus given he’s steered away from forward guidance and has spoken less regularly than former Chair Powell. Our US economists think that he’ll face a tricky communications challenge here, given the volatility of financial conditions in recent weeks. If financial conditions had tightened sustainably towards restrictive levels because of non-monetary factors (e.g. shifts in AI sentiment), then that would mean Warsh could present a case that “the market is doing work for the Fed”. But a meaningful portion of the tightening has now been reversed, and measures of financial conditions don’t look sufficiently restrictive. So they think Warsh is likely to avoid overtly dovish or hawkish interpretations of recent events. For more details, see their full preview here.\nThe topsy-turvy US session came amidst a fresh batch of AI headlines, including the President of Microsoft saying that there “should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.” And separately, the US Department of Justice alleged in an indictment that a Chinese electronics executive working on behalf of Megaspeed had facilitated the diversion of Nvidia chips to China. So there were plenty of headlines around the sector, and the Philly semiconductor index fell -0.65%, whilst Nvidia fell another -0.77%. To be fair, a better performance for the Mag 7 (+0.94%), led by gains for Microsoft (+3.99%), helped the S&P 500 (+0.48%) to stabilize after back-to-back declines. But even so, the broader mood remained cautious, and the small-cap Russell 2000 (-0.32%) retreated to its lowest level since Thanksgiving.\nThat caution was partly due to a fresh rise in yields, with some signs of investor nervousness ahead of today’s Fed decision. In the near term, the residual chance of a larger-than-25bp hike continued to be priced out for today’s decision. But looking into 2027, fed fund futures moved slightly higher, with 84bps of hikes being priced by next September (+3.4bps on the day). So that meant 2yr Treasury yields rose by +4.0bps to 4.83%, whilst the 10yr yield rose +2.9bps to 5.02% despite a solid 10yr auction. That rise in yields was mostly driven by higher inflation breakevens, as oil prices recovered from their two-week low, with Brent crude up +0.92% to $90.72/bbl.\nOvernight in Asia, the major indices have all moved lower this morning, with losses for the KOSPI (-1.40%), Nikkei (-1.16%), the Hang Seng (-0.86%), the CSI 300 (-0.54%) and the Shanghai Comp (-0.41%). And that risk-off tone has been echoed in the US, with futures on the S&P 500 (-0.63%) and the NASDAQ 100 (-1.10%) pointing lower as well, whilst the 10yr Treasury yield is down -2.6bps to 5.00%.\nElsewhere this morning, the Reserve Bank of New Zealand delivered a 25bp hike, in line with expectations. That takes their official cash rate (OCR) up to 3%, and their statement pointed to more tightening ahead, saying that “Further increases in the OCR are likely to be required.” So in turn, the New Zealand dollar is the strongest-performing G10 currency this morning, up +0.25% against the US Dollar. And contrary to the global risk-off move, the country’s 10yr yield is also up +0.8bps overnight to 4.68%. Otherwise, the main data release overnight has been China’s CPI and PPI inflation readings for November. That showed year-on-year CPI falling back slightly to +0.6% as expected, whilst PPI fell a bit less than expected to +5.3% (vs. +5.2% expected).\nEarlier in Europe, markets followed a similar pattern to the US yesterday, but closed before the US edged back in positive territory. So equities posted modest declines, including the STOXX 600 (-0.27%), the DAX (-0.16%) and the CAC 40 (-0.43%). And with investors moving back into sovereign bonds, yields hit their lowest in months across several countries, including Germany. So the 10yr bund yield (-4.2bps) closed at 3.18%, its lowest since August. And there were declines for 10yr OAT (-2.7bps) and BTP (-4.3bps) yields as well.\nOver in Germany, there was also significant political news yesterday, as the AfD took power at the state level for the first time, with Ulrich Siegmund becoming their first state premier in Saxony-Anhalt. The AfD only have 39 seats in the regional legislature, but they secured 44 of the 83 votes in a secret ballot, meaning that 5 non-AfD lawmakers must have voted in favour as well. So this has raised questions about the so-called firewall, whereby the traditional parties in Germany have refused to enter any cooperation or coalition with the AfD.\nLooking at the day ahead now, and the main highlight will be the Federal Reserve’s latest policy decision and Chair Warsh’s subsequent press conference. Otherwise, the Bank of Canada will announce their latest policy decision, and we’ll hear from ECB President Lagarde, and the ECB’s Lane, Sleijpen and Nagel.\n\n      Tyler Durden\nWed, 12/09/2026 - 08:26",
+    "publishedAt": "2026-12-09T13:26:24.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "2268b715-b715-41a8-9d78-bce3e77811af",
+    "source": "ftcompanies",
+    "title": "Cinven tries a high-stakes way to beat the private equity cash drought",
+    "url": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
+    "summary": "Stake sale could signal confidence in firm’s long-term prospects, but if buyer only invests at a low valuation, it could have the reverse effect",
+    "publishedAt": "2026-12-09T13:19:41.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135549 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Photos: Extensive Damage At Riyadh's Kingdom Tower After Houthi Missile Injured 13",
+    "url": "https://www.zerohedge.com/geopolitical/photos-extensive-damage-riyadhs-kingdom-tower-after-houthi-missile-injured-13",
+    "summary": "Photos: Extensive Damage At Riyadh's Kingdom Tower After Houthi Missile Injured 13\n\n            \nThirteen people were wounded in the overnight missile attack on the Saudi capital's iconic Kingdom Tower (formally known as Kingdom Center), authorties have said, while also acknowleding serious damage that they vow will be quickly fixed.\nThe NY Times on Wednesday reports, \"The strike caused significant damage to the base of Kingdom Tower — a landmark in the capital of Riyadh — blowing out rows of windows on both sides of the building, leaving scorch marks on the facade and tearing through part of an adjacent commercial complex.\"\n\n\nVisible damage to the facade observed Wednesday, via Reuters\n\nRegional reports identify among the infjured seven Saudi citizens and six more from elsewhere in the region, including people of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationalities.\nThe kingdom is facing some criticism and backlash over its handling of the crisis, given the Houthis had issued a statement some hours before launching the attack warning that the exact site would be attacked and so bystanders should urgently evacuate. \nBut there doesn't seem to have been a full evacuation, based on most public reporting, and given over a dozen people were hurt.\n\nHouthi military spokesman Yahya Saree has announced, \"It has become a legitimate target for our forces\" on Tuesday evening. \nSmoke engulfed the whole district soon after the attack, which included the Saudis saying they intercepted a couple of missiles.\nBut officials have said that emergency crews responded immediately and appropriately. Damage has been observed to locales surrounding the 99-story skyscraper, with shattered glass documented even several blocks away.\n\nPrince Alwaleed bin Talal, the billionaire chairman of Kingdom Holding Company, owns the building, and has vowed repairs will commense immediately.\nHe in a late-night post on X that \"repair work of the major damage begins tomorrow\" following \"the Houthi attack on Kingdom Tower.\" While the true extent of damage remains unclear, the emerging photographs suggest it could be quite extensive.\nAl Jazeera video shows extensive damage sustained at Kingdom Centre:\n\n\nRiyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis that injured at least 13 people. \nSaudi Arabia said its air defences intercepted and destroyed two ballistic missiles launched towards the capital. pic.twitter.com/zLaCPYZQQ7\n— Al Jazeera English (@AJEnglish) December 9, 2026\n\n\nThe kingdom's censorship laws remain in full effect. \"The Saudi government has warned people not to share photos or footage of strikes in the country, saying it could assist future Houthi attacks,\" BBC notes.\n\"In the early hours of Wednesday, the Saudi-led coalition's spokesman, Maj Gen Turki al-Maliki, said damage to the tower was being assessed,\" the report adds.\nAnd the list grows:\n\n\nRiyadh skyscrapers struck in recent retaliatory attacks:\n• Aramco Tower (KAFD): Cruise missile\n• PIF Tower (KAFD): Cruise missile & drone\n• Tawuniya Towers (Al-Olaya): Cruise missile\n• Faisaliah Tower (Al-Olaya): Kamikaze drone\n• Kingdom Tower (Al-Olaya): Ballistic missile pic.twitter.com/YqZC2s3DTN\n— MenchOsint (@MenchOsint) December 9, 2026\n\n\nBut the Saudi Press Agency, citing civic officials, has indeed confirmed that \"materal damage\" was sustained. Huge questions remain over the country's anti-air defense capabilities, amid reports that Patriot intercepters are running dangerously low.\n\n      Tyler Durden\nWed, 12/09/2026 - 08:15",
+    "publishedAt": "2026-12-09T13:15:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "acc1b97f-b7d8-49e8-8f53-4770d01e8270",
+    "source": "coindesk",
+    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+    "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+    "summary": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key.",
+    "publishedAt": "2026-12-09T13:13:39.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566709",
+    "source": "cnbc-top",
+    "title": "Why this investment could be a 'safe harbor'",
+    "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+    "summary": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
+    "publishedAt": "2026-12-09T13:11:06.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://bitcoinmagazine.com/?p=58184",
+    "source": "bitcoinmagazine",
+    "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+    "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+    "summary": "Bitcoin Magazine\n\nGoogle Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet\nGoogle Quantum AI researchers estimated that up to 13 linked quantum computers could recover a pending bitcoin transaction's key in 21 seconds - no such computers exist. \nThis post Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "publishedAt": "2026-12-09T13:06:59.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108566681",
+    "source": "cnbc-markets",
+    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+    "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+    "publishedAt": "2026-12-09T13:05:01.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135516 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Westinghouse Pitches New Saudi Reactors Hours Before Senate Nuclear Agreement Vote",
+    "url": "https://www.zerohedge.com/energy/westinghouse-pitches-new-saudi-reactors-hours-senate-nuclear-agreement-vote",
+    "summary": "Westinghouse Pitches New Saudi Reactors Hours Before Senate Nuclear Agreement Vote\n\n            \nAbout seven hours before the Senate was set to vote on a Democratic bid to kill President Trump's civil nuclear deal with Saudi Arabia, Westinghouse announced that its board had approved an offer to build two AP1000 reactors in the Kingdom.\n\n\nWe announced today that our Board of Directors has approved submission of a proposal to deploy two AP1000® advanced large reactors for the Duwayhin Nuclear Energy Company (DNEC) in the Kingdom of Saudi Arabia. \nThe multibillion-dollar project is expected to create thousands of… pic.twitter.com/8wmzfrVeDJ\n— Westinghouse Nuclear (@WECNuclear) December 8, 2026\n\n\nThe move was about as subtle as a brick through a window…\nTo ensure the message reached the target audience, the company's press release mentioned the US's civil nuclear agreement with Saudi Arabia (the 123 Agreement) not once, but twice, before CEO Dan Sumner spelled it out.\n\n\"We encourage all Members of Congress to support this historic civil nuclear partnership, which will position American nuclear technology as the solution of choice for our allies for decades to come.\"\n\nThe opportunity to show support was presented later Tuesday night when discussions were scheduled to begin at 5:30 pm.\nAdditional measures to boost the impact of the announcement on the lawmakers' upcoming vote came in the form of including DOE Secretary Wright in the Westinghouse presser.\nWright said Westinghouse's proposal, \"demonstrates the enormous opportunity this agreement unlocks to deploy American nuclear reactors overseas, create thousands of high-paying American jobs, strengthen and secure our domestic nuclear supply chain, and deepen our strategic partnership with Saudi Arabia.\"\nTuesday night’s vote in the Senate was on a motion to take up a resolution of disapproval against the 123 Agreement signed earlier this year between the US and the Kingdom. Opponent’s central disapproval was on the agreement’s lack of restriction on the export of uranium enrichment technology to the Kingdom.\n\n\nHere’s the thing: this would be a great opportunity for Westinghouse and further stimulate the U.S. nuclear sector. \nYet securing a lucrative civil reactor deal must not include exporting U.S. uranium enrichment and conversion technology to Saudi soil — this is critical national… https://t.co/UbYCnUgXxh\n— Andrea Stricker (@StrickerNonpro) December 8, 2026\n\n\nThe Senate opened the vote on Senators Merkley and Markey’s motion to take up the disapproval, and about an hour later it failed 49-50.\nRepublicans Susan Collins, John Kennedy and Rand Paul voted with every Democrat present. Democrat Chris Murphy, out after suffering a stroke, missed the vote, though a 50-50 tie would have sunk the motion anyway.\n\n\nThe resolution to disapprove the U.S.-Saudi nuclear deal has failed in the Senate (49 to 50). Three Republicans voted for the resolution (Collins, J.Kennedy, Paul). This means the deal will take effect this month unless Trump opts to cancel it. \nWork will continue in the next… pic.twitter.com/wdCGQhZyVa\n— Andrea Stricker (@StrickerNonpro) December 8, 2026\n\n\nWhat's actually on the table\nWestinghouse is offering to construct two AP1000s for the Duwayhin Nuclear Energy Company (DNEC), about 2.2 GW of baseload power that Westinghouse pitched as fuel for the Kingdom's Vision 2030 industrial push.\nRiyadh first tendered the Duwayhin plant in 2022, and by mid-2024 China's CNNC, France's EDF, Korea's KEPCO and Russia's Rosatom had reportedly posted bids. Without a 123 agreement, Westinghouse can't ship a reactor to the Kingdom, which is exactly the argument the deal's backers leaned on.\nClearly, as the Kingdom chose not to go with any of the above designs, they were waiting for the opportunity when Westinghouse would have the required 123 Agreement in place to submit and accept their bid.\nExtra conditions for signing the agreement\nIn July, we reported that Trump declared the freshly signed agreement \"totally subject to Saudi Arabia joining the very respected and successful Abraham Accords,\" prompting a Saudi source to fire back that \"Tweets don't overturn signed agreements.\"\nWhen the White House sent the accord to Congress in August, an administration official told the Wall Street Journal it \"will only move forward if Saudi Arabia joins the Abraham Accords.\"\nBut, senators who have read the text say it doesn't address normalization at all.\nThen in September, we flagged a classified intelligence assessment from The Washington Post that concluded Saudi Arabia has not ruled out developing nuclear weapons. That same week, Markey, Merkley and other Democrats warned Secretary of State Marco Rubio in a letter that Westinghouse \"stands to make tens of billions of dollars if this agreement moves forward.\"\nAnd that’s where we found ourselves yesterday, when Westinghouse voiced full-throated support for the agreement and urged the Senate to approve it.\n\nEnrichment is still the sticking point\nThe 30-year agreement doesn't require Riyadh to adopt the IAEA's Additional Protocol, which allows broader inspections, leaving a path to eventual Saudi uranium enrichment after a two-year joint study.\nSenator Kennedy summed up the GOP holdouts' problem last week: \"It doesn't make sense to me that we're trying to stop one Middle Eastern country from getting a weapon, but we would do something to encourage another one.\"\nRound two in January?\nReuters says the Markey-Merkley dynamic duo aren't done yet, and the pair \"would continue to pursue the issue after January 3, when Democrats will hold large majorities in both the Senate and House.\"\nIt’s not a clean path given the current schedule. With the resolution blocked, the agreement can take effect once the 90-day review window closes in mid-December, and Merkley admitted last week it would be impossible for the House to weigh in before then.\nAnything the new majorities pass to claw it back would still need Trump's signature, or two-thirds of both chambers to override his veto.\n\n      Tyler Durden\nWed, 12/09/2026 - 08:05",
+    "publishedAt": "2026-12-09T13:05:00.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "a4ab79a7-d08b-4975-9c69-9b1e5f2ad0a8",
+    "source": "coindesk",
+    "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
+    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+    "summary": "Crypto's gains come as signs of a bottoming process continue to pile up.",
+    "publishedAt": "2026-12-09T13:02:02.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
     "id": "https://news.bitcoin.com/de/strategy-kauft-3-von-4-firmen-bitcoin-privatanleger-verkaufen/",
     "source": "bitcoincom-de",
     "title": "Strategy kauft 3 von 4 Firmen-Bitcoin, Privatanleger verkaufen",
@@ -3145,6 +4209,18 @@
     ]
   },
   {
+    "id": "2789536fd3fde5eb8dac737469385e3f99235a4ac3aa0157c8887fbe1b94e8fa",
+    "source": "hackernews",
+    "title": "How the Telephone Changed the World",
+    "url": "https://newrepublic.com/article/218036/telephone-changed-world",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T21:23:13.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "908eaa19-36c4-443a-9bbb-63083a7e97bf",
     "source": "ftcompanies",
     "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
@@ -3260,6 +4336,18 @@
     "summary": "Comments",
     "publishedAt": "2026-12-08T20:39:37.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "b2efc6cd647cb2f8123ae7892e073125ecba237cdf92297a656305dfd2202b33",
+    "source": "hackernews",
+    "title": "The Unruh effect, without the acceleration",
+    "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T20:36:42.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
     "categories": [
       "ai"
     ]
@@ -4268,6 +5356,18 @@
     "summary": "Comments",
     "publishedAt": "2026-12-08T16:04:57.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "01f0073896727f0949f0601811f7f3f4327fd2e559caffe5b9c522e77b8158f8",
+    "source": "hackernews",
+    "title": "Solving the K8s-1M Problem",
+    "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T15:59:14.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
     "categories": [
       "ai"
     ]
@@ -7703,6 +8803,18 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "ed584aa4d737a276165b60797029be0580478d7a1233de2de669c06d025ad869",
+    "source": "hackernews",
+    "title": "Understanding the VP ≠ VNP Proof",
+    "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+    "summary": "Comments",
+    "publishedAt": "2026-12-05T15:42:57.000Z",
+    "fetchedAt": "2026-12-09T17:00:22.273Z",
+    "categories": [
+      "ai"
     ]
   },
   {
