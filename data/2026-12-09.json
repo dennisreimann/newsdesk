@@ -1,5 +1,927 @@
 [
   {
+    "id": "code-updates-2026-12-09-",
+    "source": "github",
+    "title": "Code-Updates: 2 neues Releases",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+    "summary": "anomalyco/opencode — Release v2.5.0: v2.5.0\nhttps://github.com/anomalyco/opencode/releases/tag/v2.5.0\nanomalyco/opencode — Release v2.4.6: v2.4.6\nhttps://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+    "publishedAt": "2026-12-09T11:08:19.813Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108567034",
+    "source": "cnbc-top",
+    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+    "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+    "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+    "publishedAt": "2026-12-09T11:06:49.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004125464",
+    "source": "wsj-markets",
+    "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+    "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main",
+    "summary": "Plus, Wall Street searches for allies in the changing mix of the Democratic Party, and lobbyists discover a secret weapon: Susie Wiles’s daughters.",
+    "publishedAt": "2026-12-09T11:02:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "b517bd45-334d-5127-ae88-6d24cf63dac7",
+    "source": "theblock",
+    "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+    "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+    "summary": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting.",
+    "publishedAt": "2026-12-09T11:01:37.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389274",
+    "source": "marketwatch",
+    "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+    "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+    "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+    "publishedAt": "2026-12-09T11:00:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "186d74f5-6985-482a-9954-26703723ea21",
+    "source": "ftworld",
+    "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+    "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+    "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+    "publishedAt": "2026-12-09T10:53:45.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "095f378f-3d84-4c3f-ab27-b50da4009bd7",
+    "source": "ftcompanies",
+    "title": "Funding the BBC requires honesty, not clever taxes",
+    "url": "https://www.ft.com/content/095f378f-3d84-4c3f-ab27-b50da4009bd7?syn-25a6b1a6=1",
+    "summary": "Nobody wants another bill from the state, but at least spreading the cost across households could reduce the annual charge",
+    "publishedAt": "2026-12-09T10:50:04.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566996",
+    "source": "cnbc-top",
+    "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+    "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+    "summary": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+    "publishedAt": "2026-12-09T10:48:36.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "16c99fa8-c446-5879-a730-b6942e47d5a3",
+    "source": "theblock",
+    "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+    "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+    "summary": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
+    "publishedAt": "2026-12-09T10:45:27.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "18671d81-22ce-400a-8dad-7aa43706535f",
+    "source": "ftworld",
+    "title": "L&G to make more than 300 compulsory job cuts",
+    "url": "https://www.ft.com/content/18671d81-22ce-400a-8dad-7aa43706535f?syn-25a6b1a6=1",
+    "summary": "FTSE 100 insurer steps up efforts to simplify its business and rein in costs",
+    "publishedAt": "2026-12-09T10:32:22.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004124155",
+    "source": "wsj-markets",
+    "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+    "url": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
+    "summary": "Clearlake has agreed to buy Troon Golf from fellow private-equity firms TPG and Leonard Green, according to people familiar with the matter.",
+    "publishedAt": "2026-12-09T10:30:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108567033",
+    "source": "cnbc-top",
+    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+    "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+    "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+    "publishedAt": "2026-12-09T10:27:38.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "89758dcf-d8c8-4071-94d9-2be101c3eaee",
+    "source": "ftcompanies",
+    "title": "Nscale ditches $1.65bn acquisition to shore up finances",
+    "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
+    "summary": "Nvidia-backed group has sought to tap demand for data centres underpinning AI boom",
+    "publishedAt": "2026-12-09T10:15:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005381186",
+    "source": "marketwatch",
+    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+    "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+    "publishedAt": "2026-12-09T10:15:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "dc396c66-984d-45df-a325-ece36195aad9",
+    "source": "ftworld",
+    "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+    "url": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+    "summary": "Exemptions will make city’s levy for fund managers one of lowest globally",
+    "publishedAt": "2026-12-09T10:14:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126144",
+    "source": "wsj-markets",
+    "title": "Melrose Industries Gets $11.44 Billion Takeover Offer From Advent",
+    "url": "https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=rss_markets_main",
+    "summary": "Share in the aerospace and defense business rose 22% after it received an offer from a consortium led by private-equity group Advent.",
+    "publishedAt": "2026-12-09T10:12:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "lc-wsj-fed-meeting-interest-rates-12-09-2026",
+    "source": "wsj-markets",
+    "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
+    "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+    "summary": "Quarter-point rate hike widely expected; focus will be on 2027 expectations",
+    "publishedAt": "2026-12-09T10:11:52.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "8ad731f6-69cb-4303-882f-8212c6bd884a",
+    "source": "ftmarkets",
+    "title": "Melrose receives £8.8bn bid from private equity firms ",
+    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
+    "summary": "Shares in aerospace company surge more than 20% after approach from Advent and Bain",
+    "publishedAt": "2026-12-09T10:06:23.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005384189",
+    "source": "marketwatch",
+    "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+    "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
+    "summary": "Kristen Wiig has bid farewell to her picturesque Pasadena, Calif., retreat for $4.675 million, less than a year after snapping it up.",
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126116",
+    "source": "wsj-markets",
+    "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+    "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+    "summary": "Stock futures fell ahead of a busy day in markets that will include the Federal Reserve’s policy decision and Nvidia’s anticipated filing of a delayed quarterly report.",
+    "publishedAt": "2026-12-09T09:56:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "24157239-3d14-41c1-920e-e845786f4f5c",
+    "source": "ftmarkets",
+    "title": "US tech stocks under pressure ahead of Fed decision",
+    "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+    "summary": "Nasdaq futures fall as investors await deadline for Nvidia’s delayed quarterly report",
+    "publishedAt": "2026-12-09T09:55:32.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216169.html",
+    "source": "golem",
+    "title": "Satya Nadella: Nicht die st�rkste KI z�hlt, sondern ihr wirtschaftlicher Nutzen",
+    "url": "https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html",
+    "summary": "Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme st�rker mit Hinblick auf Kosten und nachweisbaren Ergebnissen auszuw�hlen. (KI, Microsoft)",
+    "publishedAt": "2026-12-09T09:49:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004126094",
+    "source": "wsj-world",
+    "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
+    "url": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=rss_worldnews",
+    "summary": "A major cancellation is an additional blow to the airline that has already seen a sharp profit drop due partly to a surge in fuel costs caused by the Iran war.",
+    "publishedAt": "2026-12-09T09:45:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389547",
+    "source": "marketwatch",
+    "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+    "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+    "publishedAt": "2026-12-09T09:43:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216167.html",
+    "source": "golem-security",
+    "title": "NemesIIS: Kritische .Net-L�cke gef�hrdet Millionen von Windows-Systemen",
+    "url": "https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html",
+    "summary": "�ber .Net-Anwendungen und IIS-Webserver l�sst sich Schadcode auf Windows-Systeme schleusen. Erste Attacken laufen bereits. Die Angriffsfl�che ist riesig. (Sicherheitsl�cke, Microsoft)",
+    "publishedAt": "2026-12-09T09:33:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "fa9211e8-1bbe-46ae-a5b2-2a535ffc583e",
+    "source": "ftworld",
+    "title": "Adding ‘corridor care’ to list of NHS priorities is a bad idea",
+    "url": "https://www.ft.com/content/fa9211e8-1bbe-46ae-a5b2-2a535ffc583e?syn-25a6b1a6=1",
+    "summary": "Creating a new metric alongside existing A&E and elective surgery targets asks hospitals to reconcile competing things",
+    "publishedAt": "2026-12-09T09:30:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4946",
+    "source": "cybersecurity",
+    "title": "Devolutions Server: Kritische Authentifizierungslücke erlaubt Login ohne gültiges Passwort",
+    "url": "https://cybersecurity-news.de/devolutions-server-cve-2026-138114-login-ohne-gueltiges-passwort/",
+    "summary": "Kurzfassung Devolutions Server enthält mit CVE-2026-138114 eine kritische Schwachstelle in der Anmeldung. Betroffen sind Version 2026.3.15.0 und älter; der CVSS-Basiswert liegt bei 9.1 und damit im kritischen Bereich. Ein nicht […]",
+    "publishedAt": "2026-12-09T09:26:44.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4951",
+    "source": "cybersecurity",
+    "title": "Hitachi JP1: 20 kritische Schwachstellen in IT Desktop Management, Integrated Management und AJS3",
+    "url": "https://cybersecurity-news.de/hitachi-jp1-kritische-schwachstellen-cvss-10/",
+    "summary": "Kurzfassung Hitachi-JP1-Produkte sind von 20 zusammenhängenden, überwiegend aus der Ferne angreifbaren Schwachstellen betroffen. Mehrere Lücken in JP1/IT Desktop Management 2 erreichen CVSS 10.0, kritisch; zusätzlich sind JP1/Integrated Management 2 und […]",
+    "publishedAt": "2026-12-09T09:23:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005389551",
+    "source": "marketwatch",
+    "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+    "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+    "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+    "publishedAt": "2026-12-09T09:19:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4953",
+    "source": "cybersecurity",
+    "title": "Drei neue Microsoft-Schwachstellen: Qlib, WinDbg und Windows-LNK im Überblick",
+    "url": "https://cybersecurity-news.de/microsoft-schwachstellen-qlib-windbg-windows-lnk/",
+    "summary": "Kurzfassung ZDI beschreibt drei getrennte Microsoft-Schwachstellen, die zusammen vor allem für Windows-Umgebungen mit Entwickler-, Analyse- und klassischen Office-Arbeitsplätzen relevant sind: CVE-2026-8065 in Microsoft Qlib, CVE-2026-8064 in Microsoft WinDbg und CVE-2026-8068 […]",
+    "publishedAt": "2026-12-09T09:17:40.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "e5be4850-ffce-58c8-83c4-5d3d92926e88",
+    "source": "theblock",
+    "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+    "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+    "summary": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
+    "publishedAt": "2026-12-09T09:16:31.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "f7946fb6-0a6f-4d52-8594-8ccfee2d0b66",
+    "source": "ftworld",
+    "title": "Joint national charged with helping Iran to spy on UK Foreign Office staff",
+    "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+    "summary": "Charge is latest in series of cases involving suspected espionage by Tehran",
+    "publishedAt": "2026-12-09T09:09:44.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1052696",
+    "source": "theverge",
+    "title": "Spotify is cutting 5 percent of its global workforce",
+    "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+    "summary": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norstr&#246;m and Gustav S&#246;derstr&#246;m announced the layoffs in a blog post today, [&#8230;]",
+    "publishedAt": "2026-12-09T09:03:19.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "e2284d28-b35d-5a02-880e-b43366da4d6a",
+    "source": "theblock",
+    "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+    "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
+    "publishedAt": "2026-12-09T09:01:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/ethereum-foundation-declares-post-quantum-war-mode",
+    "source": "cointelegraph",
+    "title": "Ethereum Foundation erklärt den „Kriegsmodus“, um die Quanten-Sicherheit zu beschleunigen",
+    "url": "https://cointelegraph.de/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Die Ethereum Foundation strebt für das erste Quartal 2027 eine Hegotá-Veröffentlichung an, um die Ausführungsebene des Netzwerks gegen Quanten- und KI-Bedrohungen abzusichern.",
+    "publishedAt": "2026-12-09T08:56:39.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "http://heise.de/-11554223",
+    "source": "heise",
+    "title": "Microsoft-Patchday: Angriffe auf Azure, Exchange nur mit Notlösung abzusichern",
+    "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "summary": "Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS – für die Exchange-Lücke gibt es nur eine Notlösung.",
+    "publishedAt": "2026-12-09T08:50:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "108566139",
+    "source": "cnbc-top",
+    "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+    "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+    "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+    "publishedAt": "2026-12-09T08:47:51.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108566929",
+    "source": "cnbc-top",
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+    "publishedAt": "2026-12-09T08:47:35.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=4948",
+    "source": "cybersecurity",
+    "title": "Drei kritische SAP-Schwachstellen: Commerce Cloud, HANA und Cloud SDK im Überblick",
+    "url": "https://cybersecurity-news.de/sap-schwachstellen-commerce-cloud-hana-cloud-sdk-cve-2026-120166-cve-2026-120171-cve-2026-120172/",
+    "summary": "Kurzfassung SAP-Umgebungen sind von drei kritischen Schwachstellen betroffen: CVE-2026-120166 im SAP Cloud SDK for JavaScript OpenAPI Generator, CVE-2026-120171 in SAP Commerce Cloud und CVE-2026-120172 in SAP HANA. Besonders dringlich ist […]",
+    "publishedAt": "2026-12-09T08:35:19.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "6568c5106e69491b55508a024295d735a6c0d88e7e2fe75f5d881f3ec4b9ee43",
+    "source": "hackernews",
+    "title": "We Are All Playable Characters",
+    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T08:25:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+    "source": "cointelegraph",
+    "title": "Bitcoin-ETFs ziehen nach sechswöchigen Abflüssen von 7,8 Mrd. US-Dollar 632 Mio. US-Dollar an",
+    "url": "https://cointelegraph.de/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "US-Spot-Bitcoin-ETFs verzeichneten an zwei aufeinanderfolgenden Tagen wieder Zuflüsse. Fidelity zog dabei rund 639 Mio. US-Dollar an, während sich Bitcoin von einem Tief am Wochenende erholte.",
+    "publishedAt": "2026-12-09T08:20:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216160.html",
+    "source": "golem-security",
+    "title": "Windows, Office, Exchange: Microsoft schlie�t mehr als 1.300 Sicherheitsl�cken",
+    "url": "https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html",
+    "summary": "Zwei L�cken werden bereits aktiv ausgenutzt. Microsofts Dezember-Updates sollten daher z�gig eingespielt werden. (Patchday, Microsoft)",
+    "publishedAt": "2026-12-09T08:03:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "b07b7109-424e-4886-a457-f5fe7e4db576",
+    "source": "ftworld",
+    "title": "The tax scheme that funded a coal baron’s private jets",
+    "url": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576?syn-25a6b1a6=1",
+    "summary": "Documents reveal two Indonesian cabinet ministers were involved in a tycoon’s suspected tax evasion before they took office",
+    "publishedAt": "2026-12-09T07:59:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216159.html",
+    "source": "golem",
+    "title": "KI und Datenschutz: Apple-Chef weist EU die Schuld an fehlender Siri AI zu",
+    "url": "https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html",
+    "summary": "Apple h�lt Siri AI in der EU wegen Datenschutz und DMA zur�ck. Der Streit mit der EU-Kommission betrifft iPhone, iPad und Privatsph�re. (Siri, Apple)",
+    "publishedAt": "2026-12-09T07:49:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "source": "thehackernews",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
+    "publishedAt": "2026-12-09T07:04:21.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216158.html",
+    "source": "golem",
+    "title": "Ransomware: Hacker fordern von Nestl� 80 Millionen Dollar L�segeld",
+    "url": "https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html",
+    "summary": "Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestl�. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. (Ransomware, Microsoft)",
+    "publishedAt": "2026-12-09T06:59:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "608e1729-05e2-4d06-aa8c-43ff3c371557",
+    "source": "ftcompanies",
+    "title": "Submit your questions: What happens if AI cracks encryption?",
+    "url": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
+    "summary": "Take part in a live written Q&A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw today at 2pm GMT",
+    "publishedAt": "2026-12-09T06:55:18.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216157.html",
+    "source": "golem-security",
+    "title": "KI und Verschl�sselung: Anthropic begrenzt Claude bei Kryptografie",
+    "url": "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html",
+    "summary": "Die neuen Schutzma�nahmen sollen verhindern, dass Claude beim Brechen von Verschl�sselung hilft. (Anthropic, KI)",
+    "publishedAt": "2026-12-09T06:47:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "source": "thehackernews",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+    "publishedAt": "2026-12-09T06:42:54.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "2928582ae7913f4fa967add740a226f67ffe2ebb78392922b2e1f0d0428d75ee",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: CIA reportedly sharing top-secret economic intelligence on China with leading U.S. AI labs",
+    "url": "https://citadelwire.com/posts/2026-12-09-064047",
+    "summary": "The disclosure lands the same day the NSA publicly stated it is collaborating with U.S. AI labs to defend their models, research and personnel against foreign spies while \"advancing research that improves national security,\" and hours after Anthropic tightened safeguards on its…",
+    "publishedAt": "2026-12-09T06:40:47.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216156.html",
+    "source": "golem",
+    "title": "Voxel Series-1: 20.000-Dollar-Roboter soll im Haushalt helfen",
+    "url": "https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html",
+    "summary": "Der Haushaltsroboter Voxel Series-1 soll aufr�umen, Gegenst�nde holen und Pflanzen gie�en. Der US-Start ist f�r 2028 geplant. (Roboter, Smart Home)",
+    "publishedAt": "2026-12-09T06:40:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "933374cc-c765-4413-85d4-3b54b65d9069",
+    "source": "ftmarkets",
+    "title": "Does the Federal Reserve need a bigger balance sheet?",
+    "url": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+    "summary": "Plus, how not to shrink it",
+    "publishedAt": "2026-12-09T06:30:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "11733bba3803af1203135241d4aaa2d6d6ef12422bce0cd6246df91782c4a30d",
+    "source": "hackernews",
+    "title": "The Intel 8087 chip: logarithm algorithms",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T06:28:47.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "108566895",
+    "source": "cnbc-top",
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "publishedAt": "2026-12-09T06:24:15.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "source": "thehackernews",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+    "publishedAt": "2026-12-09T06:22:36.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "source": "thehackernews",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+    "publishedAt": "2026-12-09T06:22:09.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216154.html",
+    "source": "golem",
+    "title": "Anzeige: Microsoft Purview: Sensible Unternehmensdaten sch�tzen",
+    "url": "https://www.golem.de/news/anzeige-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-216154.html",
+    "summary": "Microsoft Purview erm�glicht den gezielten Schutz sensibler Unternehmensdaten. Ein Workshop vermittelt den Einsatz von Datenklassifizierung und Sicherheitsrichtlinien. (Golem Karrierewelt, Server-Applikationen)",
+    "publishedAt": "2026-12-09T06:15:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "018c21f7-3e9e-473c-8da3-2aea1488c505",
+    "source": "ftworld",
+    "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports ",
+    "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+    "summary": "Also in this newsletter: talks stall over the EU’s latest cars deal",
+    "publishedAt": "2026-12-09T06:00:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
+    "source": "ftworld",
+    "title": "Buffett and the lost age of corporate transparency",
+    "url": "https://www.ft.com/content/d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
+    "summary": "There’s still time to save the Sage of Omaha’s signature strategy",
+    "publishedAt": "2026-12-09T06:00:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108565408",
+    "source": "cnbc-top",
+    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+    "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+    "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+    "publishedAt": "2026-12-09T06:00:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "http://heise.de/-11554085",
+    "source": "heise",
+    "title": "KI-Labore finden wohl Lücken in Verschlüsselung, Anthropic zieht nun die Bremse",
+    "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "summary": "Noch ist nicht klar, welche Schwachstellen KI-Labore in Kryptografie gefunden haben. Jetzt passt Anthropic die Nutzungsregeln an, um Angriffe zu verhindern.",
+    "publishedAt": "2026-12-09T05:49:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+    "source": "cointelegraph",
+    "title": "Ethereums Post-Quantum-Testnet läuft 18 Stunden nach dem Start reibungslos",
+    "url": "https://cointelegraph.de/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Entwickler testen, ob das Netzwerk größere quantenresistente Validator-Signaturen verarbeiten kann, ohne die Finalisierung von Blöcken zu verlangsamen.",
+    "publishedAt": "2026-12-09T05:44:07.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "522d2682-8ea6-51ba-ade0-4e7ca4049941",
+    "source": "theblock",
+    "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+    "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+    "publishedAt": "2026-12-09T05:25:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://bitbo.io/news/gamestop-exits-bitcoin-treasury/",
+    "source": "bitbo",
+    "title": "GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price",
+    "url": "https://bitbo.io/news/gamestop-exits-bitcoin-treasury/",
+    "summary": "GameStop has emptied its bitcoin treasury, selling approximately 3,858 BTC for $328.7 million during the quarter ended Oct. 31, according to a Form 10-Q filed with the SEC on Tuesday.\nA full exit from bitcoin\nThe video game retailer also delivered approximately 863.598 BTC to settle its covered call options, transactions that brought in no cash.\nGameStop stated in the filing:\n“At quarter-end, we held no Bitcoin or related receivables.”\nThe company first bought 4,710 BTC for $500 million in May 2025, at an implied price of $106,157 per coin, according to The Block.\nIts latest sales came at an implied average of about $85,200 per coin, nearly 20% below what it originally paid.\nCovered calls with Coinbase\nIn the fourth quarter of fiscal 2025, GameStop pledged 4,709 BTC as collateral to Coinbase Credit under an agreement that allowed it to sell covered call options on its holdings.\nThose contracts produced a net loss of $67.4 million in the quarter, while the company booked a $106.7 million gain on digital assets and related receivables.\nThe filing did not give dates or prices for individual sales, and it does not establish whether GameStop has bought any bitcoin since Oct. 31.\nIts investment policy still lists “certain crypto-currencies, including Bitcoin” as permitted investments.\nA split among corporate holders\nGameStop CEO Ryan Cohen previously called the investment a “hedge against inflation and global money printing,” adding that investors shouldn’t see it as another clone of Michael Saylor’s Strategy.\nThe exit highlights a growing divide among corporate bitcoin holders, with some continuing to accumulate through falling prices while others sell to repay debt or fund other investments.\nBitcoin was trading around $107,000 when GameStop announced its purchase, and it climbed to a record above $126,000 in October 2025 before falling to about $77,400 by Oct. 31, 2026, according to CoinDesk.\nBy Tuesday night, bitcoin was trading around $47,000 after dropping to a low near $41,300 over the weekend.",
+    "publishedAt": "2026-12-09T05:15:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "6225a679-f7fe-4663-94a7-590cf7f396cc",
+    "source": "ftworld",
+    "title": "Pakistan and Afghanistan trade attacks after copper mine assault",
+    "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1",
+    "summary": "Dozens killed after Islamabad blames Taliban for backing attack on Reko Diq project",
+    "publishedAt": "2026-12-09T05:08:30.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "faa08e50f8a386e2c5450d3bba0c8731de2788814e73a8c791d84108637b3058",
+    "source": "hackernews",
+    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T05:08:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "6b0fef7b-8d13-4424-932a-cb49d2072922",
+    "source": "ftworld",
+    "title": "The rating agencies fuelling the AI boom",
+    "url": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922?syn-25a6b1a6=1",
+    "summary": "Investment grade-rated deals are helping private capital pour into AI. How sturdy are the ratings?",
+    "publishedAt": "2026-12-09T05:00:32.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "fe6b5337-3465-45c1-ad9a-70e1f94af8df",
+    "source": "ftworld",
+    "title": "‘Like the Mary Celeste’: English mayoralty’s inactivity sparks concern ",
+    "url": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df?syn-25a6b1a6=1",
+    "summary": "Whitehall officials have launched a formal ‘best value’ probe following complaints of inaction and stonewalling",
+    "publishedAt": "2026-12-09T05:00:25.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "73f28b39-371b-4927-a5fb-f5b454c79864",
+    "source": "ftcompanies",
+    "title": "NatWest to shift £8.5bn in pensions obligations to Rothesay in record deal",
+    "url": "https://www.ft.com/content/73f28b39-371b-4927-a5fb-f5b454c79864?syn-25a6b1a6=1",
+    "summary": "Deal bucks a slowdown in pension risk transfer market where new entrants have put pressure on profit margins",
+    "publishedAt": "2026-12-09T05:00:25.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "465aa0ac-9fb2-4338-9742-a63be7515b94",
+    "source": "ftmarkets",
+    "title": "Scotland’s oil and gas specialists turn to defence as North Sea dries up",
+    "url": "https://www.ft.com/content/465aa0ac-9fb2-4338-9742-a63be7515b94?syn-25a6b1a6=1",
+    "summary": "Industry in Aberdeen has never recovered from an oil price slump in 2014",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "4794d11a-11b6-46c0-b6d6-a0074860a61e",
+    "source": "ftworld",
+    "title": "M&S is giving British board pay a helpful makeover",
+    "url": "https://www.ft.com/content/4794d11a-11b6-46c0-b6d6-a0074860a61e?syn-25a6b1a6=1",
+    "summary": "Directors’ pay in the UK trails peers in most of Europe as well as across the Atlantic",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "f88316d5-78a1-4c3d-89e0-45823000cfcc",
+    "source": "ftworld",
+    "title": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt",
+    "url": "https://www.ft.com/content/f88316d5-78a1-4c3d-89e0-45823000cfcc?syn-25a6b1a6=1",
+    "summary": "AfD expected to focus on culture wars rather than mass deportations, experts say",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "259dcf79-0aec-476c-8e47-1283e2894ee5",
+    "source": "ftworld",
+    "title": "China shock 2.0 is shaking global trade",
+    "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+    "summary": "The dominance of western producers is at an end",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "c1bf71b0-14a0-41da-87c8-cd789648538e",
+    "source": "ftworld",
+    "title": "Young people’s financial desperation is being exploited",
+    "url": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
+    "summary": "Poor financial literacy and predatory products threaten young investors who are locked out of traditional routes to economic security",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "ac867f55-1e5e-44ae-8e6f-cef9e7520d0b",
+    "source": "ftworld",
+    "title": "US budget watchdog chief warns of reckoning over ballooning debt  ",
+    "url": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+    "summary": "Departing Congressional Budget Office director Phillip Swagel is still optimistic that the country has time to avert the worst",
+    "publishedAt": "2026-12-09T05:00:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "2c1aacb3-bc09-496a-b599-cbe311c941e0",
+    "source": "ftworld",
+    "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+    "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+    "summary": "Japanese trade minister sends two letters to US commerce secretary pushing back on demand for cash",
+    "publishedAt": "2026-12-09T05:00:23.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
     "id": "code-updates-2026-12-09-06",
     "source": "github",
     "title": "Code-Updates: 4 neues Releases",
@@ -9,6 +931,126 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "d6b2311a-aafb-4e6d-a596-407183ffa393",
+    "source": "ftmarkets",
+    "title": "The shrinking UK stock market is doing its job",
+    "url": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
+    "summary": "Do we really need further regulatory changes that might be more profitable for market participants than end-investors?",
+    "publishedAt": "2026-12-09T05:00:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "16d2bb74-57a5-4391-8149-ed98c8385c58",
+    "source": "ftmarkets",
+    "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+    "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+    "summary": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
+    "publishedAt": "2026-12-09T05:00:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "44011f93-07c1-452a-8337-cd96a34acab8",
+    "source": "ftworld",
+    "title": "Investors bet on higher interest rates into 2029",
+    "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+    "summary": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing",
+    "publishedAt": "2026-12-09T05:00:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "a594cd60-b92e-4bca-8981-5aa3ea1e60ec",
+    "source": "ftcompanies",
+    "title": "Flutter fights $1.2bn in tax demands as disputes pile up",
+    "url": "https://www.ft.com/content/a594cd60-b92e-4bca-8981-5aa3ea1e60ec?syn-25a6b1a6=1",
+    "summary": "The world’s largest listed online gambling company has been hit with claims in the US, UK, India and Australia",
+    "publishedAt": "2026-12-09T05:00:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "e962f57b-1775-428d-aed1-e78a6e48b1d7",
+    "source": "ftcompanies",
+    "title": "Mystique is not enough for Slaughter and May",
+    "url": "https://www.ft.com/content/e962f57b-1775-428d-aed1-e78a6e48b1d7?syn-25a6b1a6=1",
+    "summary": "Elite City of London law firm has placed partnership cohesion ahead of global expansion",
+    "publishedAt": "2026-12-09T05:00:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "c3d005d6-d140-4d17-80f8-954af1337234",
+    "source": "ftmarkets",
+    "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+    "url": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+    "summary": "The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector",
+    "publishedAt": "2026-12-09T05:00:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "8abadcd7-a204-4f9f-8559-39058dd98bfb",
+    "source": "ftcompanies",
+    "title": "Me and Parkinson’s, by Nick Foulkes",
+    "url": "https://www.ft.com/content/8abadcd7-a204-4f9f-8559-39058dd98bfb",
+    "summary": "Since his diagnosis seven years ago, the writer has tried anything — and everything — to halt its progress. He shares his journey and the team who help him",
+    "publishedAt": "2026-12-09T05:00:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "3d9bfb16-fab1-465a-b06f-94378317f2c9",
+    "source": "ftcompanies",
+    "title": "High energy costs weigh on British cement and chemicals manufacturers",
+    "url": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
+    "summary": "Output declined by 21% in the five years to September 2026 due to plant closures and cuts in production",
+    "publishedAt": "2026-12-09T05:00:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "abce19f9-11c2-4a01-8703-0ff163549fd2",
+    "source": "ftcompanies",
+    "title": "The hottest gas-free innovations to heat your home",
+    "url": "https://www.ft.com/content/abce19f9-11c2-4a01-8703-0ff163549fd2",
+    "summary": "Infrared panels, fungi and a Greta Thunberg robot top the list of wacky and wonderful ways to keep your house warm",
+    "publishedAt": "2026-12-09T05:00:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "07184e6f-0709-4f6c-8615-d0d61c946e14",
+    "source": "ftcompanies",
+    "title": "Europe’s space odyssey to escape Musk’s orbit",
+    "url": "https://www.ft.com/content/07184e6f-0709-4f6c-8615-d0d61c946e14?syn-25a6b1a6=1",
+    "summary": "The third in the series on the continent’s quest for defence autonomy looks at the push to increase control of access to space",
+    "publishedAt": "2026-12-09T05:00:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
     ]
   },
   {
@@ -60,6 +1102,21 @@
     ]
   },
   {
+    "id": "1a58f88ed7800bd4a07725446477f7ea1eee077b6b77e3602e09bf01332db4fc",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Ten Bitcoin developers revise post-quantum upgrade blueprint to add secp256k1 hybrid signature paths",
+    "url": "https://citadelwire.com/posts/2026-12-09-041838",
+    "summary": "Early community reaction split along the same fault lines that drove the 65-reply debate. Several Bitcoin builders welcomed the rapid concession on additive security — addressing warnings from James O'Beirne and others against forcing cold-storage holders exclusively onto…",
+    "publishedAt": "2026-12-09T04:18:38.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "5fe9b77e-497e-58a3-9ab9-8e750cbbfa8f",
     "source": "theblock",
     "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
@@ -96,6 +1153,33 @@
     ]
   },
   {
+    "id": "47e4978a3583b98b6af39d924ed0310f234313c0731adffb357a75460e1834b5",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Trump directly emailed Fed governors demanding rate cuts ahead of Wednesday's expected hike",
+    "url": "https://citadelwire.com/posts/2026-12-09-040638",
+    "summary": "The private outreach lands hours before the Federal Open Market Committee announces its final rate decision of 2026 at 2:00 p.m. ET Wednesday, followed by Chair Kevin Warsh's 2:30 p.m. ET press conference. CME FedWatch pricing puts the probability of a 25-basis-point hike to…",
+    "publishedAt": "2026-12-09T04:06:38.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "e6a936e0a108818611a9bfd591057082fc35b3707bb4f9a90779ffb69d377a8a",
+    "source": "hackernews",
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "url": "https://daemonless.io/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T04:05:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "b86fb1a2-f147-4a71-8da1-8376b93f8bc5",
     "source": "ftmarkets",
     "title": "Surging dollar hits lucrative carry trades",
@@ -105,6 +1189,18 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "38e34383ead4318451abefc55fd3fa8928c146f150d67b861bfe1cc537453018",
+    "source": "hackernews",
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-09T03:59:54.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
     ]
   },
   {
@@ -201,6 +1297,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "4574513b5513da44f7120685b3a359d1af88386de236d9a2b95060374e3ce3c9",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: New upgrades live on citadelwire.com and the Citadel Wire desk: 13-exchange live session bar, AI agent…",
+    "url": "https://citadelwire.com/posts/2026-12-09-023649",
+    "summary": "Explore the live terminal at https://citadelwire.com",
+    "publishedAt": "2026-12-09T02:36:49.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -444,6 +1555,48 @@
     ]
   },
   {
+    "id": "108566798",
+    "source": "cnbc-top",
+    "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+    "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+    "summary": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
+    "publishedAt": "2026-12-09T00:24:32.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "f78a9a6e3326b7465efd609fb8a2b3341ae928888136032d08339e82542c5afc",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Houthi missile attack damages Riyadh's landmark Kingdom Centre hours after evacuation warning",
+    "url": "https://citadelwire.com/posts/2026-12-09-002220",
+    "summary": "Hours before the strike, Houthi military spokesman Yahya Saree warned residents and staff on Telegram to evacuate Kingdom Centre, citing Saudi-led coalition airstrikes across Sanaa and eight Yemeni governorates over the previous 24 hours. The attack follows Sunday's Houthi…",
+    "publishedAt": "2026-12-09T00:22:20.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "a805e6728bb28318684857b0c229adb5223294a2cc37df8f092434ad7391ad7a",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: GameStop sold entire Bitcoin treasury, including 3,858 BTC near $85,200",
+    "url": "https://citadelwire.com/posts/2026-12-09-000939",
+    "summary": "GameStop did not explain why it exited or disclose individual sale dates, and its investment policy still lists Bitcoin as a permitted asset. Even though the cash sale came nearly 20% below its May 2025 purchase price, unwinding near an implied $85,200 before October 31 left…",
+    "publishedAt": "2026-12-09T00:09:39.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "30e1bb0eda30686cf6baa34ca01864624a2b09228b847341422d73066dd3bcc6",
     "source": "hackernews",
     "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
@@ -489,6 +1642,18 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "108565757",
+    "source": "cnbc-top",
+    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+    "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+    "publishedAt": "2026-12-08T23:29:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
     ]
   },
   {
@@ -597,6 +1762,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "b376ca8ab4a5a74e734af4f859795383ffc39a1f2ea16d38db2249797b718aa5",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Tumbler Ridge ChatGPT logs unsealed as OpenAI fights 41 suits, fueling AI policing and privacy debate",
+    "url": "https://citadelwire.com/posts/2026-12-08-225648",
+    "summary": "Beyond the immediate lawsuits, the unsealed record underscores two structural shifts around centralized AI. First, users of closed, hosted models have virtually no durable privacy: Judge Corley noted OpenAI failed to show that even the federal Stored Communications Act protects…",
+    "publishedAt": "2026-12-08T22:56:48.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -849,6 +2029,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "d4475434688d1face5703a8630c22d406d6b835424453aee4823faf6853ca107",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-08 — DOJ Charges Three in $2.5 Billion Nvidia Chip Diversion Linked to Megaspeed",
+    "url": "https://citadelwire.com/posts/2026-12-08-213007",
+    "summary": "Federal agencies opened 401(k) and brokerage channels to digital assets even as AI-assisted cryptanalysis fears drove $15 billion in Bitcoin wallet migrations, frontier-lab cipher curbs, and post-quantum upgrade debates. Record global debt of $372 trillion kept the benchmark…",
+    "publishedAt": "2026-12-08T21:30:07.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -1392,6 +2587,21 @@
     ]
   },
   {
+    "id": "d17000f54198fb6c051d743b7b682972193d6c45d0c2c29e0b79085448b9ff01",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: NSA confirms collaboration with U.S. AI labs against foreign espionage, denies slowing AI development",
+    "url": "https://citadelwire.com/posts/2026-12-08-182531",
+    "summary": "Notably, Tuesday's statement did not name the participating labs and did not directly deny those prior accounts of paused cryptography work or clearance discussions. Instead, it anchors Washington's deeper operational presence inside U.S. frontier AI firms on counterespionage —…",
+    "publishedAt": "2026-12-08T18:25:31.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73",
     "source": "hackernews",
     "title": "I am curious about the anti-AI motivations",
@@ -1424,6 +2634,21 @@
     "publishedAt": "2026-12-08T18:21:20.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "6973a13c855823165e53d8bd6c874a3b7cb27f226315e56b55aab97850c7a099",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Zcash holders vote over 99.8% for post-quantum signatures and shielded-pool safeguards, though core lab…",
+    "url": "https://citadelwire.com/posts/2026-12-08-182101",
+    "summary": "The vote highlights a sharp contrast across cryptocurrency networks scrambling to respond to AI-assisted cryptanalysis and quantum risk: Zcash's coin-weighted polling delivered near-unanimous signaling in three days, while Bitcoin developers remain locked in a contentious…",
+    "publishedAt": "2026-12-08T18:21:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
       "ai"
     ]
   },
@@ -1520,6 +2745,21 @@
     "publishedAt": "2026-12-08T17:42:47.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "441a192a914176bb2a96cc1ec9d8d5f286c40723f2cf0862b1b9f4334c0d2c22",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: DOJ unseals superseding indictment linking $2.5B Nvidia GPU smuggling scheme directly to Megaspeed and…",
+    "url": "https://citadelwire.com/posts/2026-12-08-173804",
+    "summary": "The unsealing marks the Justice Department's most direct public allegation tying Megaspeed to illegal chip smuggling, landing hours after the Times reported U.S. intelligence showed multiple Megaspeed executives maintained contact with China's Ministry of State Security — and…",
+    "publishedAt": "2026-12-08T17:38:04.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
       "ai"
     ]
   },
@@ -1848,6 +3088,21 @@
     ]
   },
   {
+    "id": "10eed7a9377b5cf64c05088fc925af187b9f126b4b8a2dd3c0226618bc9a552c",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bitcoin developers clash over dropping secp256k1 and mandatory Tripwire in post-quantum upgrade blueprint",
+    "url": "https://citadelwire.com/posts/2026-12-08-161114",
+    "summary": "Finally, BitVM creator Robin Linus urged developers to demand a zero-knowledge proof that Anthropic or any other lab has actually weakened secp256k1 before rushing a consensus change, warning that unverified \"cryptographic emergencies\" can be weaponized against Bitcoin's social…",
+    "publishedAt": "2026-12-08T16:11:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
     "source": "ftworld",
     "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
@@ -2001,6 +3256,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "e2e9a6fe8514fc05dee8d4bbc9c590f159bbc48aa05a3824e16da5ccfbb8e457",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: NYT: Multiple Megaspeed executives maintained contact with China's spy agency as Nvidia faces Dec. 9…",
+    "url": "https://citadelwire.com/posts/2026-12-08-152300",
+    "summary": "Nvidia shares (NVDA) traded near $131.79 Tuesday morning after falling 7.8% Friday and 5.7% Monday to close at $130.87 — roughly 20% below their Nov. 23 close following Huang's reinstatement — with no Form 10-Q yet posted on SEC EDGAR.",
+    "publishedAt": "2026-12-08T15:23:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -2423,6 +3693,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "7ef213a33e71a1739acefb9e6c4294f81ea6367418f6d35d46b4fcb353917bbe",
+    "source": "citadelwire",
+    "title": "MORNING WIRE · 2026-12-08 — Markets enter day one of the Federal Reserve policy meeting and a $39 billion…",
+    "url": "https://citadelwire.com/posts/2026-12-08-123249",
+    "summary": "Markets enter day one of the Federal Reserve policy meeting and a $39 billion Treasury note auction with the US 10Y yield holding at 5.02% and S&P 500 futures at $7,255. Oil trades at $89.63 after a projectile struck an outbound LNG tanker near the Strait of Hormuz, while gold…",
+    "publishedAt": "2026-12-08T12:32:49.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -3381,6 +4666,21 @@
     ]
   },
   {
+    "id": "74c567e05998f65b1f34dae5628aefd5debbbada8fffd5c7debc29cbf91c43c4",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: NYT names elliptic curve cryptography in October Anthropic, November OpenAI AI discoveries — and says…",
+    "url": "https://citadelwire.com/posts/2026-12-08-010042",
+    "summary": "Fourth, on the NSA's reported push to restrict private AI cryptanalysis, a U.S. official told the Times the agency does not believe it has legal authority to issue binding rules on private labs — relying instead on voluntary requests to tighten security and keep details…",
+    "publishedAt": "2026-12-08T01:00:42.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://cointelegraph.de/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
     "source": "cointelegraph",
     "title": "Tornado Cash verliert 44 Mio. US-Dollar nach Warnung vor Ethereums Kryptografie",
@@ -3405,6 +4705,21 @@
     ]
   },
   {
+    "id": "e13f6c37830176ab8bc9a53cb5a600e168ca81934e3a309b30df8743475c7ff0",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: State Department global payment breach hits system used for overseas CIA, FBI and Pentagon personnel,…",
+    "url": "https://citadelwire.com/posts/2026-12-08-000712",
+    "summary": "No threat actor has been publicly attributed, and officials have not disclosed whether funds or specific account lists were exfiltrated. Still, both NBC and Reuters placed the SHIFTS breach inside a widening wave of recent cyber intrusions across U.S. federal infrastructure —…",
+    "publishedAt": "2026-12-08T00:07:12.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004121438",
     "source": "wsj-markets",
     "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
@@ -3414,6 +4729,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "4c1403d73f3403693dd93f20eed8c93b2aa3da17852e1f86d9e13812807174bc",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Block's Bitkey discloses customer order-data breach via AfterShip, exposing 8,708 emails and 1,108…",
+    "url": "https://citadelwire.com/posts/2026-12-07-233928",
+    "summary": "Bitkey warned that targeted phishing is the main residual risk, noting that a Bitkey representative will never ask for a verification code or ask users to send bitcoin to an address they provide, and urging customers to type bitkey.world directly rather than following links in…",
+    "publishedAt": "2026-12-07T23:39:28.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -3441,6 +4771,21 @@
     ]
   },
   {
+    "id": "ba83f63f4255c367b9f3d210f4f4fb7e305cfbb5a50ce9de015517926d6bd514",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Ten Bitcoin developers unveil unified cryptography upgrade blueprint: P2MR, SHRINCS and P-521 — dropping…",
+    "url": "https://citadelwire.com/posts/2026-12-07-230656",
+    "summary": "The post is a high-level design blueprint rather than a formal BIP, code merge or activation schedule, and the developers reiterated that they take no stance as a group on the separate, contentious question of freezing or burning existing legacy coins.",
+    "publishedAt": "2026-12-07T23:06:56.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "SB12235076071078073574604593613742043448984",
     "source": "wsj-world",
     "title": "Opinion | Making Netflix Bail Out the BBC",
@@ -3450,6 +4795,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "adb4f8f1922890aa43114460ea86cc13360d5ac2c0d8c15c32e4cb58f3bab297",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Pieter Wuille proposes two-leaf Bitcoin post-quantum design with built-in ECC shutoff — sparking early…",
+    "url": "https://citadelwire.com/posts/2026-12-07-223532",
+    "summary": "Wuille's post is an early design note, not a BIP change, code merge or activation plan — BIP 360 remains a separate draft without a signature scheme. Even so, the thread surfaces the central trade-off developers must settle ahead of January's drafts: how to migrate users…",
+    "publishedAt": "2026-12-07T22:35:32.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -3537,6 +4897,21 @@
     ]
   },
   {
+    "id": "e935354e137bd8d1a2989831c6de8998b246035d8633cc53c38bd60bcbe2166d",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-07 — Trump Threatens Overseas Troop Pullbacks and Ukraine Aid Cutoff Over Shutdown Fight",
+    "url": "https://citadelwire.com/posts/2026-12-07-213006",
+    "summary": "U.S. stocks fell as Wall Street opened 23-hour weekday trading, pulling the S&P 500 to $7,221 as Nvidia dropped 7% on its delayed quarterly filing and Tesla sank 8.7% after ending SpaceX merger talks. The 10-year Treasury yield held at 5.01% ahead of Wednesday's expected…",
+    "publishedAt": "2026-12-07T21:30:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004121219",
     "source": "wsj-markets",
     "title": "SpaceX-Tesla Merger Fails to Launch",
@@ -3546,6 +4921,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "746f97cffb09a8708882d6c817ffb5a664a235b6db1b9e2a1b46e1aad4591b6f",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Coinbase donates $1 million to Localhost Research for Bitcoin post-quantum and AI-cryptanalysis defense",
+    "url": "https://citadelwire.com/posts/2026-12-07-211625",
+    "summary": "In its announcement, Coinbase noted that while the NSA urged national security system owners on December 2 to accelerate post-quantum transitions, Homeland Security has confirmed there is no immediate confirmed threat. For Bitcoin, the donation adds dedicated, non-custodial R&D…",
+    "publishedAt": "2026-12-07T21:16:25.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -3597,6 +4987,21 @@
     ]
   },
   {
+    "id": "6348b0cc46fc663d52837adbac46bb2859a8bea46135709423ebc3bcb02299cb",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Major upgrades live on citadelwire.com: Terminal Tape, ⌘K command bar, swappable Hyperliquid charts and…",
+    "url": "https://citadelwire.com/posts/2026-12-07-192245",
+    "summary": "Mobile & PWA polish: Smoother touch scrubbing, fixed landscape modal taps on Mobile Safari, independent chart-rail scrolling on iOS standalone and foldable PWAs, and live UTC time on the collapsed mobile schedule bar. · Check it out at https://citadelwire.com",
+    "publishedAt": "2026-12-07T19:22:45.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004094287",
     "source": "wsj-world",
     "title": "How Making a Simple Painkiller Became a Test of Europe’s Industrial Might",
@@ -3609,6 +5014,21 @@
     ]
   },
   {
+    "id": "096219ff5fb07d593574c1f6168ee41b66fc6bb16f03fdfae63c13da641fe42e",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Trump threatens to pull U.S. troops from Europe, Asia and Africa — and halt Ukraine aid — if Congress…",
+    "url": "https://citadelwire.com/posts/2026-12-07-190642",
+    "summary": "On Capitol Hill, Senate Majority Leader John Thune has lined up a 5:30 p.m. ET Monday procedural cloture vote on H.R. 2913 — a House-passed Ukraine bill being used as a legislative shell — even though negotiators have yet to publish stopgap bill text. Republicans need…",
+    "publishedAt": "2026-12-07T19:06:42.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://cybersecurity-news.de/?p=4912",
     "source": "cybersecurity",
     "title": "MCP Gateway: Kritische Lücken CVE-2026-76092 und CVE-2026-76099 erlauben Zugriff ohne Authentifizierung und Root-Codeausführung",
@@ -3618,6 +5038,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "2cf08103fff0a03bb2597353ed592e7da8a5006d5564e9eaaf7d1f4332af9035",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: BlackRock, Coinbase and Strategy back Bitcoin developers' post-quantum signature push",
+    "url": "https://citadelwire.com/posts/2026-12-07-185108",
+    "summary": "Even with institutional custody and ETF infrastructure now lined up to test drafts as they arrive, the end-January target covers initial proposals — a signature scheme, Script integration and at least one new output type — not activation. Past soft forks such as SegWit and…",
+    "publishedAt": "2026-12-07T18:51:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -3729,6 +5164,21 @@
     ]
   },
   {
+    "id": "050bfcce8edb9a71adbb4fa112e8399b29836e52fa953672f406ad3b35851efb",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: AI-powered DoorDash breach allegedly exposes 274 million emails alongside home and delivery addresses",
+    "url": "https://citadelwire.com/posts/2026-12-07-161027",
+    "summary": "The HIBP release also highlights a sharp notification gap. DoorDash said it \"directly notified affected users as required,\" but Hunt noted that neither his wife nor his son — both listed in the leaked file — received a notice from the company, echoing mixed reports from users…",
+    "publishedAt": "2026-12-07T16:10:27.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004116338",
     "source": "wsj-markets",
     "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
@@ -3773,6 +5223,21 @@
     "publishedAt": "2026-12-07T15:36:00.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "0dba1bbbe26d0466422ea3bd30a5d7c1dd29ff39fc5415979b78e87dd3f3d1ac",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: EU set to unveil China tariff, export-curb and \"kill switch\" package Wednesday",
+    "url": "https://citadelwire.com/posts/2026-12-07-152031",
+    "summary": "While Commission President Ursula von der Leyen and Séjourné have framed DiversifyEU as \"country-agnostic,\" European industry is already warning of blowback. The EU Chamber of Commerce in China cautioned that sourcing limits and tariffs could trigger pre-emptive Chinese…",
+    "publishedAt": "2026-12-07T15:20:31.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
       "security",
       "ai"
     ]
@@ -4007,6 +5472,21 @@
     ]
   },
   {
+    "id": "ed1177aec1ceecad5cf98903d05e91b881e638f27bce5e45fdd336294ee96a15",
+    "source": "citadelwire",
+    "title": "FORWARD WIRE · 2026-12-07 — Central-bank tightening risks and expanded equity hours test global markets this…",
+    "url": "https://citadelwire.com/posts/2026-12-07-111506",
+    "summary": "Central-bank tightening risks and expanded equity hours test global markets this week, led by a Federal Reserve meeting where economists expect an interest-rate hike despite November's 6,000-job payroll contraction and President Donald Trump's call for a steep cut. With the US…",
+    "publishedAt": "2026-12-07T11:15:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "http://heise.de/-11551449",
     "source": "heise",
     "title": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke ",
@@ -4189,6 +5669,51 @@
     ]
   },
   {
+    "id": "4ed882aafe31e28fb042ba45853172797dd186a98ff90c4cd622214e6cbd519d",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Taiwan's Taiex closes down 5.07% as Nvidia's export-compliance review hits the AI server supply chain",
+    "url": "https://citadelwire.com/posts/2026-12-07-053911",
+    "summary": "Major Taiwanese assemblers pushed back against reports of a blanket halt. ASUS and Compal issued Taiwan Stock Exchange clarifications Sunday denying reports that Nvidia had instructed them to suspend AI server shipments, saying operations remain normal, while local reports…",
+    "publishedAt": "2026-12-07T05:39:11.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "ae3060e0cd17dafe4e0f9b09396cc39bcd1e6209c66e6f703b5864c3f92c9cdf",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Elon Musk dismisses Bitcoin cryptography panic",
+    "url": "https://citadelwire.com/posts/2026-12-07-040424",
+    "summary": "Bitcoin traded near $47,130 early Monday, recovering roughly $6,300 off Saturday's panic low near $40,800 as weekend lab statements and Musk's remarks cooled near-term fear. Musk did flag a real engineering constraint — larger post-quantum signatures carry steep blockspace and…",
+    "publishedAt": "2026-12-07T04:04:24.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "637c0079685eaf7089ac95c82f1b70a7bf206cb2d1d7a0e6c1070d2de68b8d33",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia enters Monday facing Dec. 9 SEC 10-Q deadline after disclosing material weaknesses in internal…",
+    "url": "https://citadelwire.com/posts/2026-12-07-021831",
+    "summary": "Markets now face a back-to-back midweek test: Nvidia's five-day SEC extension expires Wednesday, December 9, followed Thursday, December 10 by a closed-door, classified House Intelligence Committee appearance for Huang. On Polymarket, Blanche's Sunday remarks and the…",
+    "publishedAt": "2026-12-07T02:18:31.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004094693",
     "source": "wsj-world",
     "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
@@ -4261,6 +5786,33 @@
     ]
   },
   {
+    "id": "3c357328cf631185f756b858d0f5feed8973eed8b6c8b31be35fa7d5b69698a3",
+    "source": "hackernews",
+    "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-06T22:25:11.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "c2c7433f5de32d4f3169276ab5197e0fddffbb7c6b53d95bc83c139d19af5c82",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-06 — Eisenkot Announces Israeli Coalition Deal to Unseat Netanyahu",
+    "url": "https://citadelwire.com/posts/2026-12-06-213005",
+    "summary": "Israeli opposition leader Gadi Eisenkot announced a minority coalition to oust Prime Minister Benjamin Netanyahu, while tanker strikes off Fujairah and a Houthi drone hit in Riyadh kept Brent crude at $91.74. The EU approved a Ukraine peace framework with sanctions-snapback…",
+    "publishedAt": "2026-12-06T21:30:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "SB12235076071078073574604593606952714742148",
     "source": "wsj-markets",
     "title": "Opinion | The Trump Crypto Crash",
@@ -4270,6 +5822,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "7eca3981e17313592c8a21c6fe16057c2e8b136841ada3058477e133dd66d01b",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Reuters: NSA weighs security clearances and mandatory \"first look\" on AI cryptography research —…",
+    "url": "https://citadelwire.com/posts/2026-12-06-203406",
+    "summary": "Routing private code-breaking discoveries through Fort Meade before public disclosure also revives long-running distrust over whether the NSA would hoard flaws for espionage rather than accelerate fixes — what Soghoian called not knowing \"whether it is the sword or the shield…",
+    "publishedAt": "2026-12-06T20:34:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4321,6 +5888,36 @@
     ]
   },
   {
+    "id": "269b4210e53be9f145829a0b8cdcefe8433c688a1032fcd75d3d5c4b504338fa",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Axios: Trump administration asked top AI labs to pause encryption-breaking math work as NSA quietly…",
+    "url": "https://citadelwire.com/posts/2026-12-06-175906",
+    "summary": "Axios said the labs' private briefings pushed the NSA to issue its December 2 post-quantum cryptography advisory and immediate-action guidelines faster than even the companies anticipated — a move all three firms reportedly welcomed. On Saturday, OpenAI and Anthropic went…",
+    "publishedAt": "2026-12-06T17:59:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "ffbf59c814a4b2c594132e56d023de6532e559a9bffd53563bbe9a65e1ad624c",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Drone strikes Riyadh's landmark Al Faisaliah Tower a day after Houthi evacuation threat; coalition…",
+    "url": "https://citadelwire.com/posts/2026-12-06-161806",
+    "summary": "The strike lands hours before Sunday evening's CME crude futures reopen at 23:00 UTC — compounding weekend energy risk after tanker attacks off Fujairah and coming just a day after Iranian Foreign Minister Abbas Araghchi and Saudi Foreign Minister Prince Faisal bin Farhan met…",
+    "publishedAt": "2026-12-06T16:18:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "SB12420425648992173993504593610782143774740",
     "source": "wsj-markets",
     "title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
@@ -4345,6 +5942,33 @@
     ]
   },
   {
+    "id": "10e12c58ce24809261a5acd768544551f8390aa19df830dc280bb91731abb25c",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Ethereum Foundation declares BN254 pairing curve insecure against classical attacks, urges Tornado Cash…",
+    "url": "https://citadelwire.com/posts/2026-12-06-153720",
+    "summary": "Early protocol responses highlighted the sharp divide between immutable contracts and upgradeable systems. RAILGUN said at 15:18 UTC that it is \"awaiting further validation/proof,\" maintaining that user funds are safe and noting its staking governance provides an upgrade path…",
+    "publishedAt": "2026-12-06T15:37:20.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "86338e48a347b947df3edf52b316a8d282ec54c6ff88810021ec50a9d292c701",
+    "source": "hackernews",
+    "title": "Confessions of a Good Samaritan Coder",
+    "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-06T15:14:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "108564695",
     "source": "cnbc-markets",
     "title": "AI is changing the labor market — even if it’s not killing jobs",
@@ -4366,6 +5990,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "48e446653c92678d08a97bf6031a8d2f4b80e8030922fc10713a2754ad0daed2",
+    "source": "citadelwire",
+    "title": "MORNING WIRE · 2026-12-06 — Bitcoin recovered to $45,776 as weekend cryptography fears cooled, while closed…",
+    "url": "https://citadelwire.com/posts/2026-12-06-123223",
+    "summary": "Bitcoin recovered to $45,776 as weekend cryptography fears cooled, while closed traditional markets hold indicative marks at $91.34 oil, $3,792 gold, $7,270 S&P 500, and a 5.04% US 10-year yield. Geopolitical risk centers on the Strait of Hormuz after a confirmed vessel hit off…",
+    "publishedAt": "2026-12-06T12:32:23.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4441,6 +6080,18 @@
     ]
   },
   {
+    "id": "12451b772be60a4bc115919a49f94f0a27ec0761064f94aa9fd85eb950714140",
+    "source": "hackernews",
+    "title": "The 10 Levels of Shader Math",
+    "url": "https://fragcoord.xyz/t/tf1bv2g5",
+    "summary": "Comments",
+    "publishedAt": "2026-12-06T03:20:29.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "ce3c998bb413fa77d80d558d452da7f3f220b7ef453a87a17fafda59cf9426f3",
     "source": "hackernews",
     "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
@@ -4501,6 +6152,66 @@
     ]
   },
   {
+    "id": "974de6bd8aaeed69a93fed0811caaef0fb50d94895fa952c2100631e1ac0f89e",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-05 — U.S., OpenAI and Anthropic Move to Calm Encryption Fears Amid Bitcoin Selloff",
+    "url": "https://citadelwire.com/posts/2026-12-05-213004",
+    "summary": "Bitcoin dropped as low as $41,399 before stabilizing at $43,366 on Saturday after Washington, OpenAI, and Anthropic moved to calm market fears over AI-discovered flaws in legacy internet cryptography, while gold held at $3,788 and the US 10-year yield reached 5.04%. Equity…",
+    "publishedAt": "2026-12-05T21:30:04.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "d51a74621910df986e6fb530e68918cd2b2e4469e802dda303c0ffc1feb9550d",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Did OpenAI and Anthropic just solve a decade-old NSA cryptography mystery — or is the \"NSA knew since…",
+    "url": "https://citadelwire.com/posts/2026-12-05-204535",
+    "summary": "Still, the viral leap that \"the NSA has been reading encrypted internet traffic since 2015\" outruns every confirmed fact on the record. Neither the NSA, OpenAI nor Anthropic has named any algorithm, curve or complexity bound, and Koblitz and Menezes's 2015 paper listed several…",
+    "publishedAt": "2026-12-05T20:45:35.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "b1040e53d1e6e8f53145713f3f2a324d15020240e86aaba56bae34b81553b978",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Satoshi-move odds jump to 51% on Polymarket over withdrawn Arkham label — even as analysts confirm coins…",
+    "url": "https://citadelwire.com/posts/2026-12-05-195055",
+    "summary": "The Polymarket price surge comes down to contract wording rather than on-chain doubt. The market's rules state it resolves \"Yes\" if any wallet labeled Satoshi Nakamoto on Arkham's Intel Explorer shows an \"Outflow\" or \"Swaps\" transaction \"at any time\" between January 9 and…",
+    "publishedAt": "2026-12-05T19:50:55.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "540d50170a34649a8118a0b5f7badbba243f92b9c5ec15f67a6a9c0205865e93",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: OpenAI, Anthropic and White House confirm unreleased models found math flaws in internet encryption —…",
+    "url": "https://citadelwire.com/posts/2026-12-05-191715",
+    "summary": "Crucially, the joint statement names no specific algorithm — mentioning neither Bitcoin, elliptic-curve cryptography nor RSA — leaving unresolved the tension between insisting there is \"no immediate threat to the public\" and pulling both labs' own internal migrations forward to…",
+    "publishedAt": "2026-12-05T19:17:15.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004112589",
     "source": "wsj-world",
     "title": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
@@ -4534,6 +6245,36 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "c1b7c95873ee02a98eb275832e4caac8c2753b53e6026b3dbcc84ea03b7d8723",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: U.S. officials suspect China-linked hackers used open-source AI tool ARTEX to breach CIA, FBI and USDA…",
+    "url": "https://citadelwire.com/posts/2026-12-05-153103",
+    "summary": "The surge in autonomous agentic tooling has already prompted back-to-back federal warnings. The FBI issued a November 13 alert flagging malicious ARTEX deployments across government, defense, finance and tech, followed by a November 30 CISA advisory warning that threat actors…",
+    "publishedAt": "2026-12-05T15:31:03.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "20ef853b9c9d5392a8e10c5e27c290294bd6dcf643082bef68d59b10f299c825",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Monero RandomX creator Tevador publishes rough blueprint for fully post-quantum XMR",
+    "url": "https://citadelwire.com/posts/2026-12-05-152302",
+    "summary": "Monero developers stressed that the proposal is precautionary planning, not an emergency response to a confirmed break. In IRC on Saturday, Tevador wrote that \"the chance that ECC will be broken in the next 20 years is not negligible\" and defended planning ahead, echoing his…",
+    "publishedAt": "2026-12-05T15:23:02.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4669,6 +6410,21 @@
     ]
   },
   {
+    "id": "5db37a1bbc9f14ccfbe77612b1c23fbe12292899d8ccb7be13f0dc4df0bf32b3",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: U.S. F-16 goes down near Strait of Hormuz; Pentagon eyes likely Iranian SAM as drone boat rescues pilot",
+    "url": "https://citadelwire.com/posts/2026-12-05-020557",
+    "summary": "Friday's loss lands atop intensifying attrition in the waterway. Hours earlier, CENTCOM announced U.S. aircraft had destroyed an IRGC mine-laying sea drone in the strait on Thursday — the second thwarted mine-laying attempt this week — while UKMTO reported an attack on a…",
+    "publishedAt": "2026-12-05T02:05:57.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004112158",
     "source": "wsj-markets",
     "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
@@ -4690,6 +6446,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "dfa89f3bcba3006b48aee5a31234803aa8496092bff144e4de378e4055175e18",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bitcoin flash-crashes to $41,679 before bouncing as OpenAI scientist denies Shkreli's P=BQP claim",
+    "url": "https://citadelwire.com/posts/2026-12-05-002047",
+    "summary": "Even with the $3,500 bounce off the Coinbase lows, the cascade left deep damage across prediction markets. On Polymarket, the year-end \"Will Bitcoin dip to $45,000?\" contract surged 67 percentage points over 24 hours to 99.95% on $13.7 million in total volume, while odds of a…",
+    "publishedAt": "2026-12-05T00:20:47.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4726,6 +6497,51 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "ddbc8ba147b4a9e8a9ec191c0ebcdb9c57d41b4e99e02417186751299ab5c51b",
+    "source": "citadelwire",
+    "title": "WEEKLY WIRE · 2026-12-04 — Reinstated Nvidia CEO Jensen Huang faced bipartisan questioning in Congress over an…",
+    "url": "https://citadelwire.com/posts/2026-12-04-214509",
+    "summary": "Reinstated Nvidia CEO Jensen Huang faced bipartisan questioning in Congress over an affair with suspected Chinese spy Alice Huang and chip smuggling into China, prompting the Senate Banking Committee to back a conditional subpoena for Commerce Secretary Howard Lutnick and weigh…",
+    "publishedAt": "2026-12-04T21:45:09.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "d88da1243f03bf7b7fdc111659b914d69806552f83bfc377c256e5d90499de92",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-04 — Bitcoin Breaks Below $50,000 as Developers Prioritize Post-Quantum Signatures",
+    "url": "https://citadelwire.com/posts/2026-12-04-213008",
+    "summary": "Encryption fears and cooling AI financials rattled risk assets Friday, sending bitcoin below $50,000 for the first time in two years to $48,518 while gold climbed to $3,784 and the S&P 500 stood at $7,287. U.S. payrolls unexpectedly fell by 6,000 in November even as the 10-year…",
+    "publishedAt": "2026-12-04T21:30:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "6eaf1faa10c501c972e2604be78019f75d55376a71c52a425f84b4cde09aeaf6",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Unverified Shkreli rumor of OpenAI P=BQP proof hammers quantum stocks and drags Bitcoin below $48,000",
+    "url": "https://citadelwire.com/posts/2026-12-04-211120",
+    "summary": "Even in the hypothetical event P=BQP were ever proved and made practical, computer scientist Luke Hutchison and cryptographers stressed it would affect only \"Abelian\" public-key schemes (RSA, Diffie-Hellman and elliptic curves) — leaving SHA-256 and NIST's post-quantum lattice…",
+    "publishedAt": "2026-12-04T21:11:20.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4777,6 +6593,21 @@
     ]
   },
   {
+    "id": "6e46b550fed57a0476b640304b9475a6d5b7981e49506baf60dde2e461d698cc",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bitcoin breaks below $50,000 for the first time since August 2024 as quantum panic collides with tech rout",
+    "url": "https://citadelwire.com/posts/2026-12-04-184301",
+    "summary": "Prediction markets immediately rolled down the ladder once $50,000 gave way. On Polymarket, the year-end \"Will Bitcoin dip to $50,000?\" contract jumped 20 percentage points over 24 hours to 99.95% on $1.04 million in daily volume, pushing traders onto the next rungs: odds of a…",
+    "publishedAt": "2026-12-04T18:43:01.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004115382",
     "source": "wsj-world",
     "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
@@ -4786,6 +6617,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "3afa9d1ef23444e0f0719dbf9c789d7992b6076b887651c7f7a1f3953a6f2a28",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bitcoin's quantum debate shifts to its hardest fault line: freeze Satoshi's coins or leave them as a…",
+    "url": "https://citadelwire.com/posts/2026-12-04-174743",
+    "summary": "No freeze, burn or sunset rule is part of the January 2027 developer drafting effort — which covers only a post-quantum signature scheme, Script integration and a new output type — and zero concrete attacks on Bitcoin's cryptography have been demonstrated. Given how deeply the…",
+    "publishedAt": "2026-12-04T17:47:43.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -4875,6 +6721,36 @@
     ]
   },
   {
+    "id": "f896c9c5b195bf8f085e42315760c72e309949bf7a777c1027a10a25dae634ac",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia slides 8.6% as Semafor reports expected 10-Q filing delay ahead of 5:30 p.m. ET SEC deadline",
+    "url": "https://citadelwire.com/posts/2026-12-04-152546",
+    "summary": "Under SEC rules for large accelerated filers (40 days after Nvidia's Oct. 25 quarter-end), the filing is not officially late until 5:30 p.m. ET today. If Nvidia misses the cutoff, filing a timely Form 12b-25 (NT 10-Q) grants a five-calendar-day extension through Wednesday, Dec.…",
+    "publishedAt": "2026-12-04T15:25:46.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "2a688e85345fec82f9fe04fec2c7f981a229632d8dc6a67acb783a5c8a081ccd",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bluetooth Core 7.0 and IoT hardware spark new wave of elliptic-curve panic despite zero public break",
+    "url": "https://citadelwire.com/posts/2026-12-04-151259",
+    "summary": "Still, the flare-up highlights an overlooked asymmetry in the post-quantum transition. Software networks — from Cloudflare's 2027 web roadmap to Bitcoin developers targeting draft post-quantum BIPs by January 2027 — can coordinate protocol upgrades in code. Billions of deployed…",
+    "publishedAt": "2026-12-04T15:12:59.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://www.golem.de/2612/216031.html",
     "source": "golem-security",
     "title": "Cyberangriffe: Britischer KI-Minister schl�gt Zweitkonto vor",
@@ -4908,6 +6784,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "8763bcf70a168c4e3742bf814e6c82118b7ef832f0e2fca2c858572688604d6a",
+    "source": "citadelwire",
+    "title": "MORNING WIRE · 2026-12-04 — Markets enter Friday focused on November US nonfarm payrolls as the final major…",
+    "url": "https://citadelwire.com/posts/2026-12-04-123356",
+    "summary": "Markets enter Friday focused on November US nonfarm payrolls as the final major labor gauge before next week's Federal Reserve rate decision, with the US 10-year yield at 5.07% and the S&P 500 at $7,365 amid AI tech pressure. Bitcoin hovers at $52,322 under lingering encryption…",
+    "publishedAt": "2026-12-04T12:33:56.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5082,6 +6973,21 @@
     ]
   },
   {
+    "id": "17bb1228cf421b44b4755198aee2e712d06d8d0a443ddd83dec39b33e7b8b995",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Reported OpenAI Q4 revenue stall triggers Asian AI rout, knocking KOSPI down 5% and SoftBank down 7%",
+    "url": "https://citadelwire.com/posts/2026-12-04-070747",
+    "summary": "The core tension now facing markets is the gap between stalled flagship-model monetization and unprecedented infrastructure commitments: OpenAI has signed up for roughly $750 billion in computing commitments through 2030 even after shelving plans for a 2026 IPO. Whether…",
+    "publishedAt": "2026-12-04T07:07:47.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://www.golem.de/2612/215886.html",
     "source": "golem-security",
     "title": "Anzeige: KI-Governance: K�nstliche Intelligenz kontrolliert einsetzen",
@@ -5130,6 +7036,18 @@
     ]
   },
   {
+    "id": "86ebad2ba30bec716ee39a900927f411aa2a6610acca6f510c39e04a334b2f46",
+    "source": "hackernews",
+    "title": "Cracking the code: How eggshells balance being protective yet breakable",
+    "url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+    "summary": "Comments",
+    "publishedAt": "2026-12-03T22:35:52.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004111560",
     "source": "wsj-markets",
     "title": "Financial Services Roundup: Market Talk",
@@ -5139,6 +7057,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "00c61af54ab4de2158121a25068a4263b36c21d027e2788457f5a5a9ae5277cd",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-03 — AI Encryption Warnings Trigger Bitcoin Selloff and Bank Cyber Overhaul",
+    "url": "https://citadelwire.com/posts/2026-12-03-213006",
+    "summary": "Warnings from OpenAI, Anthropic and American officials that AI advances threaten current encryption sooner than expected rattled markets Thursday, driving bitcoin down 13% toward $52,426 while lifting gold nearly 3% to $3,750. In Washington, bipartisan Senate anger over AI chip…",
+    "publishedAt": "2026-12-03T21:30:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5154,6 +7087,21 @@
     ]
   },
   {
+    "id": "17dad498f13e09448b9051c9ba95348e8a30ff8091360194be2704e2a9bccf88",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nine prominent Bitcoin developers make post-quantum signatures top priority, target draft BIPs by end of…",
+    "url": "https://citadelwire.com/posts/2026-12-03-212657",
+    "summary": "Bitcoin bounced sharply in immediate trading as the statement circulated on X, climbing back above $54,200 after spending much of Thursday pinned near $51,500 following overnight quantum-panic liquidations. With a concrete end-of-January 2027 target now on the table from core…",
+    "publishedAt": "2026-12-03T21:26:57.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004111509",
     "source": "wsj-world",
     "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
@@ -5163,6 +7111,36 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "905f8694a35806a2bd5fc5cdd702d62dccb57920accc731bb1abfaf82081f3ed",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Congressional negotiators zero in on Iran-war limits in exchange for Pentagon munitions cash before Dec.…",
+    "url": "https://citadelwire.com/posts/2026-12-03-191934",
+    "summary": "With 60 Senate votes required — needing at least seven Democrats alongside all 53 Republicans — both parties face an asymmetric clock before Democrats assume House and Senate majorities in January. Polymarket currently prices just a 19.5% chance of a government shutdown by Dec.…",
+    "publishedAt": "2026-12-03T19:19:34.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "b3f1b122f937a6992ac8dcaab2ab6ce54eae474dce1d28e52821535cf2923513",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia CEO Jensen Huang admits China chip smuggling and undisclosed affairs under oath at Senate hearing",
+    "url": "https://citadelwire.com/posts/2026-12-03-182346",
+    "summary": "At the hearing's close, the committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he fails to appear for a Dec. 17 oversight session, while Senate Democrats opened a parallel inquiry into whether Nvidia used Singapore entities to obscure China-bound…",
+    "publishedAt": "2026-12-03T18:23:46.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5227,6 +7205,18 @@
     ]
   },
   {
+    "id": "WP-WSJ-0004109633",
+    "source": "wsj-markets",
+    "title": "Millions of Parents Aren’t Claiming Their Kids’ Trump Accounts—and a Free $1,000",
+    "url": "https://www.wsj.com/personal-finance/millions-of-parents-arent-claiming-their-kids-trump-accountsand-a-free-1-000-bc20f8cf?mod=rss_markets_main",
+    "summary": "Babies born from 2025 to 2028 can get the money, and older children might qualify for funds too.",
+    "publishedAt": "2026-12-03T17:07:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
     "id": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
     "source": "thehackernews",
     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
@@ -5264,6 +7254,21 @@
     ]
   },
   {
+    "id": "2b121b3cfbe459ecb13e3323c6c842052c87363df44faa41baf6387035fadb85",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Prediction markets price Bitcoin $50K break at 63% as crypto equities sink in premarket",
+    "url": "https://citadelwire.com/posts/2026-12-03-141212",
+    "summary": "For all the violent repricing across spot, perps, equities and prediction markets, the underlying evidentiary picture remains unchanged: zero public papers, exploits or attack costs have been released against RSA-2048 or Bitcoin's secp256k1. Markets are now pricing a classic…",
+    "publishedAt": "2026-12-03T14:12:12.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004108468",
     "source": "wsj-markets",
     "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
@@ -5288,6 +7293,21 @@
     ]
   },
   {
+    "id": "1b4d713b7e554be88c85cabd45816e9a14274f46d629e6f86fa922093063a742",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: The Quantum & AI Crypto Panic: A Two-Week Timeline of What Actually Happened",
+    "url": "https://citadelwire.com/posts/2026-12-03-130718",
+    "summary": "Do not rush immature lattice schemes into Bitcoin. Prioritize audited, conservative non-lattice options — including hash-based and symmetric schemes like SHRINCS or NAEST — over reacting to undisclosed briefings.",
+    "publishedAt": "2026-12-03T13:07:18.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "http://heise.de/-11547868",
     "source": "heise",
     "title": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
@@ -5296,6 +7316,21 @@
     "publishedAt": "2026-12-03T13:05:00.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "85bf251d1810649afd79e8e75f8127c600dd18ef31a7323a3aed87c8e3d8f608",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Cloudflare pulls post-quantum deadline to 2027 as Bitcoin slides toward $51K on undisclosed AI briefing",
+    "url": "https://citadelwire.com/posts/2026-12-03-124038",
+    "summary": "Despite the market rout, the core factual picture has not changed: no public paper or demonstration shows RSA-2048, 256-bit elliptic curves or Bitcoin's secp256k1 broken today, and U.S. agencies have not walked back their assessment that recent AI discoveries \"do not present an…",
+    "publishedAt": "2026-12-03T12:40:38.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
       "security",
       "ai"
     ]
@@ -5310,6 +7345,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "db28bcf897d6923cd624b49f5cbce153c70de72356080ef9030c537ef0995fdc",
+    "source": "citadelwire",
+    "title": "MORNING WIRE · 2026-12-03 — Nvidia CEO Jensen Huang's Senate testimony on AI export controls headlines the…",
+    "url": "https://citadelwire.com/posts/2026-12-03-123313",
+    "summary": "Nvidia CEO Jensen Huang's Senate testimony on AI export controls headlines the session alongside US services data and high-level US-Japan talks after the yen weakened past 161 per dollar. Post-quantum encryption warnings weighed on Bitcoin at $51,800 while gold rose to $3,752,…",
+    "publishedAt": "2026-12-03T12:33:13.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5458,6 +7508,48 @@
     ]
   },
   {
+    "id": "61f6327493cc987f677a704bffc324b3d2ed76cb367a988724d7c08df84c3552",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Eight tech and AI giants back faster post-quantum shift despite no confirmed active threat",
+    "url": "https://citadelwire.com/posts/2026-12-03-050214",
+    "summary": "Until any privately briefed research is actually published and independently audited, the gap between official \"no immediate threat\" assurances and vague executive warnings remains unresolved. For internet infrastructure and Bitcoin alike, the takeaway is unchanged: no deployed…",
+    "publishedAt": "2026-12-03T05:02:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "7235c4acb5a5dde59cb89123ee6df6ccafe4c459128abef1a97458c444d6716b",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Trump sounded out allies on Hegseth Pentagon replacements as December 11 defense funding fight nears",
+    "url": "https://citadelwire.com/posts/2026-12-03-034143",
+    "summary": "The report lands at a high-leverage moment on Capitol Hill. Regular Defense Department funding and a broader federal stopgap expire on December 11, and Senate Democrats are already threatening to tie emergency Iran war funding and Pentagon appropriations to demands over…",
+    "publishedAt": "2026-12-03T03:41:43.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004108594",
+    "source": "wsj-world",
+    "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins",
+    "url": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews",
+    "summary": "“The Bats,” an elite special-forces unit behind stealth raids, are Mexico’s best defense against U.S. military intervention.",
+    "publishedAt": "2026-12-03T01:00:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
     "id": "SB12420425648992173993504593610411585655292",
     "source": "wsj-markets",
     "title": "Opinion | Warren Buffett Made an Investor of Me",
@@ -5482,6 +7574,36 @@
     ]
   },
   {
+    "id": "5f43541447e37750fe8d06229898e602e25b382ba22bcdce874e689e53d30f6d",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-02 — Russian Strikes Kill 24 Across Ukraine and Damage German Embassy as NATO Splits on…",
+    "url": "https://citadelwire.com/posts/2026-12-02-213005",
+    "summary": "Escalating strikes in Ukraine and Gulf oil-export threats kept Brent crude elevated at $95.17 while NATO allies split over intercepting Russian missiles and Washington ruled out Iran talks. In Washington, lawmakers widened probes into Nvidia's China chip controls even as…",
+    "publishedAt": "2026-12-02T21:30:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "e07254c15fb26ce313a12d7417a5aa0990e9c2d5d077f5cf73b158dac1b5337a",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Bennett blocks Joint List path as Eisenkot's December 6 Israeli coalition deadline nears",
+    "url": "https://citadelwire.com/posts/2026-12-02-204139",
+    "summary": "The political deadlock carries direct stakes for regional security and U.S. policy toward Iran. President Donald Trump — who told reporters Tuesday he is on the \"same wavelength\" as Eisenkot while withholding a green light for immediate Israeli strikes until Jerusalem forms a…",
+    "publishedAt": "2026-12-02T20:41:39.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "https://www.golem.de/2612/215883.html",
     "source": "golem-security",
     "title": "Anzeige: Ein eigenes KI-Labor f�r IT und Cybersecurity aufbauen",
@@ -5491,6 +7613,51 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "security"
+    ]
+  },
+  {
+    "id": "99856d353128c4926b55abac35a3ccdf12528e70bd5805520f45aae54eb8162b",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: NSA advises immediate post-quantum cryptography push after frontier AI disclosures, while U.S. agencies…",
+    "url": "https://citadelwire.com/posts/2026-12-02-172105",
+    "summary": "Cryptographers quickly pointed out the tension running through Wednesday's guidance. Lattice researcher Chris Peikert underscored CISA's \"no immediate and widespread threat\" language, while Blockstream CEO Adam Back noted the NSA advisory makes no mention of emerging…",
+    "publishedAt": "2026-12-02T17:21:05.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "d6b6e7731528885dc6d56af4bd571a105bc6d5f2d5fe67acdda0925d0e60e590",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Wall Street and rate markets price steeper Fed tightening path into December 9 decision and dot plot",
+    "url": "https://citadelwire.com/posts/2026-12-02-165315",
+    "summary": "With a quarter-point December hike effectively locked in, the market's real catalyst lands at 19:00 UTC next Wednesday: the Fed's updated Summary of Economic Projections (SEP) and 2027 dot plot, followed by Warsh's press conference at 19:30 UTC. September's SEP projected a flat…",
+    "publishedAt": "2026-12-02T16:53:15.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "935903d649a4c17d41d6c0738c9a7018406e7cc7213c3197f3477264ad8a65b4",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia shares slide as General Counsel Tim Teter faces House grilling after Huang's 12-hour session",
+    "url": "https://citadelwire.com/posts/2026-12-02-161929",
+    "summary": "With Huang returning to Capitol Hill publicly before the Senate Banking Committee on Thursday — and Meeks vowing broader public hearings including Trump administration officials in the next Congress — corporate legal exposure at Nvidia is widening from a CEO governance crisis…",
+    "publishedAt": "2026-12-02T16:19:29.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5714,6 +7881,21 @@
     ]
   },
   {
+    "id": "2578b902d7aeaed1939b3f8ce8ebe49818ccc45d793b0727085f1ae1861fec03",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Banks keep tapping Fed's Standing Repo Facility into December as overnight funding tightens",
+    "url": "https://citadelwire.com/posts/2026-12-02-045214",
+    "summary": "The funding squeeze arrives at an awkward moment for the Federal Reserve: just a week before its December 9 policy meeting, where markets are heavily pricing a 25-basis-point rate hike amid 3.8% PCE inflation, $95 oil and a 5.08% 10-year Treasury yield. If Standing Repo…",
+    "publishedAt": "2026-12-02T04:52:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0001013577",
     "source": "wsj-world",
     "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
@@ -5723,6 +7905,51 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "a734d498793d1d03675148b7559522560afca9aacaf93991fad1ff0ba7c51b8d",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Amazon debuts 1.1T open-weight Ergo AI model and SRAM chip as U.S. firms weigh China model risk",
+    "url": "https://citadelwire.com/posts/2026-12-01-221700",
+    "summary": "For the AI market, Ergo marks a strategic shift by Amazon after its earlier Nova models lagged public leaderboards: owning both a competitive open-weight model and custom Trainium silicon lets AWS give weights away while capturing enterprise inference spend and…",
+    "publishedAt": "2026-12-01T22:17:00.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "c96f06d6c099aa0574530564c339a37c335070c062ecb6cb0df7333d4d4cb8fd",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-12-01 — Houthis Escalate Strikes Across Saudi Arabia as Yemen Displacement Tops 370,000",
+    "url": "https://citadelwire.com/posts/2026-12-01-213009",
+    "summary": "Escalating Houthi strikes on Saudi Arabia and Russian fuel rationing after Ukrainian refinery hits lifted Brent crude to $94.50, while a two-year high in U.S. job openings pushed the 10-year Treasury yield to 5.06% with the S&P 500 at $7,406. Geopolitics and semiconductor…",
+    "publishedAt": "2026-12-01T21:30:09.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "daf60682ecde0296c2d7473e9642d2f53706cdd09d78df51cbe9f1ed1d37f8a5",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Trump shuts door on Iran deal as Hormuz mine claims and Gulf export threats send oil near $95",
+    "url": "https://citadelwire.com/posts/2026-12-01-200910",
+    "summary": "Even without independent confirmation of Tuesday's tanker hits, markets immediately repriced geopolitical and inflation risk. Brent's surge back toward $95 — alongside WTI climbing nearly 5% to roughly $86.50 and fresh Houthi missile and drone barrages intercepted by the…",
+    "publishedAt": "2026-12-01T20:09:10.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5771,6 +7998,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "2c4d77f7234836c62c15eae48864f1ef873ce5ca4f8da0150a38d4da57dd2951",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Binance legal team dusts 23,400+ Bitcoin addresses on-chain with $6.5B Abu Dhabi court freezing order",
+    "url": "https://citadelwire.com/posts/2026-12-01-150043",
+    "summary": "The episode underscores the growing collision between traditional asset-recovery lawfare and Bitcoin's neutral settlement layer. While centralized stablecoin issuers have already frozen billions tied to the October breach, Bitcoin's protocol ignores court orders — leaving…",
+    "publishedAt": "2026-12-01T15:00:43.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -5947,6 +8189,21 @@
     ]
   },
   {
+    "id": "e79ec006aa8d5acb7744ccdad2cde310666a3d9ef08a3d2ab768b1761dfcb567",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-30 — Trump Warns Israel Against Iran Strikes as Cabinet Clears Gaza Force",
+    "url": "https://citadelwire.com/posts/2026-11-30-213008",
+    "summary": "Oil headed for roughly a 20% November drop with Brent at $90.80 as OPEC+ rifts offset Strait of Hormuz mine strikes and Washington warned Israel against attacking Iran before forming a stable government. Anthropic delayed next-model pretraining until January amid calls for AI…",
+    "publishedAt": "2026-11-30T21:30:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "http://heise.de/-11543495",
     "source": "heise",
     "title": "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline ",
@@ -5955,6 +8212,51 @@
     "publishedAt": "2026-11-30T21:24:00.000Z",
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "b745aadfcd0a6b8ee14615a1db55797279851745211f3fba628ddbb8a72ac91e",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Localhost Research proposes NAEST to bring watch-only wallets and stealth addresses to post-quantum…",
+    "url": "https://citadelwire.com/posts/2026-11-30-203610",
+    "summary": "Localhost stresses that NAEST is early research, not a deployment proposal or BIP. Formal security proofs for the nested AES constructions, multi-user security bounds, threshold signing, Bitcoin-specific parameter tuning, test vectors and a constant-time reference…",
+    "publishedAt": "2026-11-30T20:36:10.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "75ae1b54554ef7c77f4860a2bcc4be605124ae83dd2c972311ba4a3c2f677d5a",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Indian police report death of German engineer Philipp Emanuel Weidmann a day after Heretic AI tool…",
+    "url": "https://citadelwire.com/posts/2026-11-30-195608",
+    "summary": "In his final GitHub post, Weidmann framed open-weight model modification in stark political terms, warning that as AI becomes the lens through which people see the world, controlling models shifts \"from an issue of Free Speech into an issue of Free Thought.\" Regardless of how…",
+    "publishedAt": "2026-11-30T19:56:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "188acd16a28a765ebc5c1fd35f1598a9696cf85e7425c91bb5721b5ff890f2c5",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Anthropic prepares post-quantum lattice disclosure as cryptographers calm RSA break fears",
+    "url": "https://citadelwire.com/posts/2026-11-30-191551",
+    "summary": "Even if the result proves purely theoretical for current parameter sizes, it carries a sharp lesson for Bitcoin governance. For months, vocal influencers and commentators have pressured developers to rush lattice-based post-quantum signature schemes into Bitcoin — a move that…",
+    "publishedAt": "2026-11-30T19:15:51.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
       "security",
       "ai"
     ]
@@ -5998,6 +8300,21 @@
     ]
   },
   {
+    "id": "2865c4187efeba3221ef911dffe9b9b9032f042d3b1c6a8149d02da2c7cceee9",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: More than 3,560 BTC exits Liquid Network in authorized peg-outs, cutting L-BTC supply roughly 75% to 1,155",
+    "url": "https://citadelwire.com/posts/2026-11-30-160517",
+    "summary": "While the clean settlement of more than $210 million in redemptions confirms the federation's 1:1 reserves held up under stress, losing roughly three-quarters of circulating L-BTC in a single day highlights how heavily Liquid's bitcoin footprint depended on one affiliated…",
+    "publishedAt": "2026-11-30T16:05:17.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "http://heise.de/-11543261",
     "source": "heise",
     "title": "Amazon will Nvidias KI-Beschleunigern Konkurrenz machen",
@@ -6024,6 +8341,51 @@
     ]
   },
   {
+    "id": "6c07972e6fd402fa3813fbd9c840ab4e0de9cb6977fd2868c021568caa51851e",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Trump withholds green light for new Israeli Iran strikes as reports say Netanyahu sought rival's backing",
+    "url": "https://citadelwire.com/posts/2026-11-30-152014",
+    "summary": "Markets and prediction contracts reflected expectations that a strike is unlikely during Israel's transition week, though medium-term risk remains priced in. Brent crude held near $91.76, while Polymarket priced the Israel–Iran ceasefire holding through Dec. 15 at 86.5% ($1.8…",
+    "publishedAt": "2026-11-30T15:20:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "461f3e2d6196d3696726885bde9af5c0fccd10b790f646da908f196e215daa6b",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Kim Jong Un heads to Beijing for first formal state visit to China ahead of Xi-Trump G20 talks",
+    "url": "https://citadelwire.com/posts/2026-11-30-142237",
+    "summary": "Elevating Kim to full state-visit honors underscores a broader recalibration in Northeast Asia. After years in which Pyongyang prioritized military and weapons ties with Moscow amid the Ukraine war, both Beijing and Pyongyang are visibly rebuilding high-level political and…",
+    "publishedAt": "2026-11-30T14:22:37.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "66cd9f7d866b46a650a46d50da7789837b8cfb7771e90f9580d10d85489963ae",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia's Jensen Huang heads to hostile Capitol Hill Tuesday as lawmakers sharpen China-chip and Trump…",
+    "url": "https://citadelwire.com/posts/2026-11-30-133021",
+    "summary": "The political blast radius is also widening to the White House ahead of Democrats taking control of both chambers in January. Financial disclosures analyzed by CBS News, PBS and ethics watchdog Democracy Defenders Fund show Trump held between 32,000 and 370,000 Nvidia shares as…",
+    "publishedAt": "2026-11-30T13:30:21.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004101406",
     "source": "wsj-world",
     "title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial",
@@ -6033,6 +8395,21 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "62631d0e1cc401d415c847bce7792ab2b82e45fc62002659da2c04cab079c3ec",
+    "source": "citadelwire",
+    "title": "FORWARD WIRE · 2026-11-30 — Global rate markets enter December weighing Bank of Japan Governor Kazuo Ueda's…",
+    "url": "https://citadelwire.com/posts/2026-11-30-111508",
+    "summary": "Global rate markets enter December weighing Bank of Japan Governor Kazuo Ueda's signal of a likely December hike—after Tokyo core inflation hit 2.9%—alongside South Korea's move to 3.25% and a 4.95% U.S. 10-year yield ahead of December's Federal Reserve decision. Steeper…",
+    "publishedAt": "2026-11-30T11:15:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -6097,6 +8474,51 @@
     ]
   },
   {
+    "id": "3130f58f83d0e50c0ad3a31c851212cc455d6ca11a98a0cbb7c0efd5f7a1885d",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-29 — Right-Wing Bloc Nears Majority as Polls Close in Spanish Snap Election",
+    "url": "https://citadelwire.com/posts/2026-11-29-213007",
+    "summary": "Right-Wing Bloc Nears Majority as Polls Close in Spanish Snap Election · Exit surveys released after mainland polls closed Sunday put Alberto Núñez Feijóo's conservative People's Party and far-right Vox within reach of a 176-seat majority in Spain's 350-seat Congress of…",
+    "publishedAt": "2026-11-29T21:30:07.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "d7e5bb379aced41c67bce31075b0c9924de69f17f429c0802a28c584ebcbe56e",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Israel's Eisenkot ends unity talks with Netanyahu after two-hour Kirya meeting, pushing ahead with…",
+    "url": "https://citadelwire.com/posts/2026-11-29-131241",
+    "summary": "Prediction markets priced Eisenkot's premiership as increasingly likely after Netanyahu's concession and Sunday's pivot back to the change bloc. On Polymarket, contracts for Eisenkot to become Israel's next prime minister climbed 8.5 percentage points in 24 hours to 89.6%…",
+    "publishedAt": "2026-11-29T13:12:41.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "a717293c36baa23064f3c682d5b5f712850b7b2b2c34be3dd8a83ce3da5de85f",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Leading cryptographers surface 'Cryptography Incident Review Group' with placeholder for forthcoming…",
+    "url": "https://citadelwire.com/posts/2026-11-29-112614",
+    "summary": "The placeholder statement has fueled intense speculation online about whether frontier AI models or new mathematical work have produced a cryptanalytic result awaiting coordinated disclosure. No specific algorithm — whether RSA, elliptic-curve cryptography or post-quantum…",
+    "publishedAt": "2026-11-29T11:26:14.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "WP-WSJ-0004099592",
     "source": "wsj-world",
     "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
@@ -6118,6 +8540,51 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "8c1190e2db6c0356c10b37b5faf333019f9f8f8017c5bb1cfc201b8759e72dda",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-28 — Ukrainian Drones Hit Russian Oil Hubs as Kyiv Curbs Grid-Strike Reporting",
+    "url": "https://citadelwire.com/posts/2026-11-28-213006",
+    "summary": "Ukrainian Drones Hit Russian Oil Hubs as Kyiv Curbs Grid-Strike Reporting · Ukrainian forces struck three Russian oil sites overnight into Saturday, including the Novoshakhtinsk refinery and a Samara terminal, while Russian attacks hit Kyiv infrastructure and Odesa grain…",
+    "publishedAt": "2026-11-28T21:30:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "8635871da6ea13dee939ab29e51b28614307ade30fa121a9f9e9503c9857c296",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Russian venture investor Vitaly Bezrodnykh holds undisclosed multibillion-dollar stake in Tether, FT…",
+    "url": "https://citadelwire.com/posts/2026-11-28-183849",
+    "summary": "The disclosure adds a new wrinkle to scrutiny of Tether's closely guarded cap table, which includes Devasini, Ardoino, British-Thai investor Harborne and U.S. Commerce Secretary Howard Lutnick via Cantor Fitzgerald's stake. Because Tether underpins much of global crypto dollar…",
+    "publishedAt": "2026-11-28T18:38:49.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "5d5b44c75c2aab3e9ea6bbcae10c6969cd76234bb359000dbb24d02da1075fdb",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Leaked Situational Awareness letter details 65% Q3 loss, risk overhaul and $1T AI lab revenue bet",
+    "url": "https://citadelwire.com/posts/2026-11-28-170936",
+    "summary": "On positioning, the letter reiterates extreme conviction in Anthropic — the fund's largest private stake, which it says it would still make its top holding at the IPO price — alongside upstream memory and power bottlenecks such as SK Hynix and spot compute, while warning that…",
+    "publishedAt": "2026-11-28T17:09:36.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -6155,6 +8622,81 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "662be788bcd232d3e4d8ae7812c9eca65a9534cc27351cf1ab4b611e811c7c3d",
+    "source": "citadelwire",
+    "title": "WEEKLY WIRE · 2026-11-27 — Houthi Strikes Hit Riyadh's PIF Tower and Aramco's Jazan Refinery",
+    "url": "https://citadelwire.com/posts/2026-11-27-214506",
+    "summary": "Houthi Strikes Hit Riyadh's PIF Tower and Aramco's Jazan Refinery · Houthi attacks injured 11 people at Riyadh's PIF Tower on Tuesday and killed a Nepali worker at Aramco's Jazan refinery on Thursday, according to the Financial Times and the Saudi Energy Ministry; the Saudi-led…",
+    "publishedAt": "2026-11-27T21:45:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "c8750dc7fb77259191fb89a72e972676200ba7cd0003d267d84fd63de8c7c37f",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-27 — Trump Threatens Renewed Iran Strikes as Tehran Denies Deadly Kuwait Attack",
+    "url": "https://citadelwire.com/posts/2026-11-27-213006",
+    "summary": "Trump Threatens Renewed Iran Strikes as Tehran Denies Deadly Kuwait Attack · President Donald Trump said Thursday at Mar-a-Lago that renewed U.S. strikes on Iran would \"definitely hit Pickaxe Mountain\" and that the war ends \"whenever I want it,\" Al Jazeera and CNBC reported;…",
+    "publishedAt": "2026-11-27T21:30:06.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "0d762d867aa126d1aaca75873a3f2891a2d3b75d1112cf2bfbef9d6a166bc3ff",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Developers allege Claude Opus and Fable quietly inserted guardrails and caps into codebases, renewing…",
+    "url": "https://citadelwire.com/posts/2026-11-27-210837",
+    "summary": "The backlash hits a raw nerve for Anthropic just days after its Nasdaq IPO. In June, Anthropic apologized and walked back a controversial Fable 5 system-card policy that had silently degraded performance for users suspected of frontier AI development without notifying them,…",
+    "publishedAt": "2026-11-27T21:08:37.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "2d5859742b13a9cc761902f381ab51ad55bb9b4a70232b7daef45349f7a25121",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: KuCoin to delist Monero on Nov. 30, cutting off XMR's largest centralized liquidity venue",
+    "url": "https://citadelwire.com/posts/2026-11-27-183027",
+    "summary": "KuCoin's exit extends a multi-year retreat by major centralized exchanges from privacy coins — following Binance and OKX in 2024, geo-restrictions at Kraken, and a recent MEXC delisting — ahead of the European Union's anti-money-laundering ban on privacy-coin accounts taking…",
+    "publishedAt": "2026-11-27T18:30:27.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "8a9f4971334db02cfaa2ef58ddd867524972b11d25367bd6769464d9d36262e9",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Strategy exits MSCI global indexes at Monday's close, putting passive outflows and bitcoin-treasury…",
+    "url": "https://citadelwire.com/posts/2026-11-27-181308",
+    "summary": "Strategy maintains a cash cushion reported at roughly $4.7 billion — enough to cover more than three years of interest and preferred dividends — leaving near-term solvency off the table. For bitcoin treasury stocks broadly, however, Monday's close marks the first concrete test…",
+    "publishedAt": "2026-11-27T18:13:08.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
@@ -6219,6 +8761,66 @@
     ]
   },
   {
+    "id": "961a013b84927121f03e11029a1cff85107d50aa5f45d5a2a6b92e74f1c57b8d",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Nvidia's Jensen Huang faces House and Senate export-control hearings Dec. 1–3 after reinstatement",
+    "url": "https://citadelwire.com/posts/2026-11-26-235655",
+    "summary": "For markets and AI policy, next week's testimony is a direct test of whether Washington moves from case-by-case Commerce licensing to statutory export restrictions. Even after Commerce issued a rule last week targeting remote access to advanced AI chips through third-country…",
+    "publishedAt": "2026-11-26T23:56:55.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "b766e5bb89952dd0063c454eb24d35f8d607555281723ab011c9f1f7770aaf17",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-26 — Strike in Kuwait Kills Two Italian Defense Technicians as Iran Denies Responsibility",
+    "url": "https://citadelwire.com/posts/2026-11-26-213019",
+    "summary": "Strike in Kuwait Kills Two Italian Defense Technicians as Iran Denies Responsibility · Two Italian technicians working for German defense company Rheinmetall were killed Thursday in a strike on a site in Kuwait, Italy's foreign ministry said; the Financial Times called them the…",
+    "publishedAt": "2026-11-26T21:30:19.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "454b58ff18b719186ba36e9f0cccf18ee65c7ed906934ece6dc64915fbdf1b12",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: OPEC+ leans toward rolling over oil quotas Sunday as Iran-war disruptions and 2027 capacity fights stall…",
+    "url": "https://citadelwire.com/posts/2026-11-26-195132",
+    "summary": "The stakes for 2027 are rising as crude cools. Brent has retreated from near $118 in early November to roughly $91–$92 as Gulf exports recover and global inventories begin rebuilding, while the U.S. Energy Information Administration projects a 4.05 million barrel per day global…",
+    "publishedAt": "2026-11-26T19:51:32.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "f4cb3d61160bf302a73a63a0b15d7598775bc2b1bca65e1b43e7eebde3812b2f",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: Israel's Eisenkot strikes second coalition deal as PM odds near 80% ahead of Dec. 6 deadline",
+    "url": "https://citadelwire.com/posts/2026-11-26-163911",
+    "summary": "Prediction markets moved sharply on Thursday's deal. On Polymarket, contracts for Eisenkot to become Israel's next prime minister climbed 10.5 percentage points in 24 hours to 80% ($11.1 million traded), while Netanyahu's odds fell 6.7 points to 14% ($36.3 million traded). If…",
+    "publishedAt": "2026-11-26T16:39:11.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "108559695",
     "source": "cnbc-markets",
     "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
@@ -6243,6 +8845,21 @@
     ]
   },
   {
+    "id": "e6e46648de897bfa13a49ab78b23bb653a4dcfa7c548f96168b0bc4c56f40bd2",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: SpaceX and Elon Musk pledge two shares for every American child with an active Trump Account, up to…",
+    "url": "https://citadelwire.com/posts/2026-11-26-004707",
+    "summary": "Treasury issued temporary rules in late September allowing children's Trump Accounts to accept direct stock gifts, which let donors avoid capital-gains taxes on appreciated equity while tying part of a child's long-term savings to single-stock performance under sale…",
+    "publishedAt": "2026-11-26T00:47:07.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "108559571",
     "source": "cnbc-markets",
     "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
@@ -6252,6 +8869,36 @@
     "fetchedAt": "2026-12-09T05:00:17.386Z",
     "categories": [
       "macro"
+    ]
+  },
+  {
+    "id": "11630b46be57b8674c185d434d31bf4595038ee0422e82582c0849427f50b321",
+    "source": "citadelwire",
+    "title": "DAILY WIRE · 2026-11-25 — U.S. Proposes Excess-Capacity Tariffs on China, EU and 12 Other Economies",
+    "url": "https://citadelwire.com/posts/2026-11-25-213018",
+    "summary": "U.S. Proposes Excess-Capacity Tariffs on China, EU and 12 Other Economies · The Trump administration proposed new tariffs Wednesday on China, the European Union and 12 other economies over alleged excess industrial capacity, including a 20% duty on most Chinese imports and…",
+    "publishedAt": "2026-11-25T21:30:18.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "5b7294535220d66c3356f2fa97b1a061659671d4624350b87b7b6a75a946df51",
+    "source": "citadelwire",
+    "title": "EDITOR WIRE: FCC conditionally authorizes SpaceX to deploy up to 1 million orbital data-center satellites",
+    "url": "https://citadelwire.com/posts/2026-11-25-183411",
+    "summary": "The Space Bureau denied petitions to deny from Amazon's Kuiper Systems, Viasat and the American Astronomical Society, ruling that optical-astronomy complaints and further NEPA environmental review fall outside its authority under the agency's October 2026 NEPA order. The FCC…",
+    "publishedAt": "2026-11-25T18:34:11.000Z",
+    "fetchedAt": "2026-12-09T11:08:19.813Z",
+    "categories": [
+      "macro",
+      "bitcoin",
+      "security",
+      "ai"
     ]
   },
   {
