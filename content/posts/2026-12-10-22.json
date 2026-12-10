@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "22",
+  "dateISO": "2026-12-10T22:00:22+01:00",
+  "headline": "Nvidia unter Druck: Chip-Miete statt Schmuggel, Huang entschuldigt sich",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47275,
+      "unit": "$",
+      "changePct": -5.60549043896025,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0855052484178762,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3693.090088,
+      "unit": "$",
+      "changePct": -0.9802478774320139,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": 0,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7258.07,
+      "unit": "$",
+      "changePct": 0.013641850441221286,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25605.05,
+      "unit": "€",
+      "changePct": -1.4252407868102155,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.205685172,
+      "unit": "%",
+      "changePct": 0.011415446297892656,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T21:00:22.477Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-10T21:00:22.477Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T21:00:22.477Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Nvidia schlägt Vermietung von Chips an ausländische Kunden vor",
+      "summary": "CEO Jensen Huang teilte dem US-Kongress mit, ein geändertes Geschäftsmodell mit Chip-Vermietung hätte die Schmuggelprobleme des Konzerns vermeiden können. Der Vorschlag soll die Umgehung von Exportkontrollen erschweren.\n\nQuellen: https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Nvidia-Chef Huang entschuldigt sich für Aussagen vor Geheimdienstausschuss",
+      "summary": "Huang sprach von „poor judgment“ in seiner Aussage vor dem Geheimdienstausschuss. Abgeordnete suchen nach 15 Stunden Befragung letzte Woche weiterhin Antworten vom Nvidia-Chef.\n\nQuellen: https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Nscale prüft Verkauf des Flaggschiff-Standorts in West Virginia",
+      "summary": "Der Verkauf des 2.250-Acre-Datencenter-Campus gilt als eine von mehreren Optionen zur Kapitalbeschaffung. Hintergrund ist finanzielle Unsicherheit beim Rechenzentrumsbetreiber.\n\nQuellen: https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Telekom kritisiert Sicherheitseinstufung von Mobilfunkantennen",
+      "summary": "Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur sind erstmals öffentlich. Die Telekom kritisiert eine unbegründete Sicherheitseinstufung von Mobilfunkantennen; auch Huawei ist Thema.\n\nQuellen: https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html",
+      "sources": [
+        "https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "SEC will Aufbewahrungsregeln für Wall Street lockern",
+      "summary": "Die US-Börsenaufsicht SEC will Einschränkungen für Messaging-Apps und andere Kommunikationswege aufheben. Diese Regeln hatten zuvor zu Bußgeldern geführt.\n\nQuellen: https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
+      ],
+      "theme": "macro"
+    },
+    {
+      "title": "Klage wirft Kraken Mitwirkung an Verfolgung belarussischer Dissidentin vor",
+      "summary": "Der US-Krypto-Börsen Kraken soll Informationsanfragen aus Minsk nachgekommen sein, die zu einer Verurteilung in Abwesenheit führten. Die Klage wirft der Börse Beihilfe zur Strafverfolgung eines Dissidenten vor.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "KI überflutet Bewerbungsprozesse – Einstiegsjobs besonders betroffen",
+      "summary": "Eine Flut künstlich generierter Bewerbungen veranlasst Arbeitgeber, sich zurückzuziehen. Am stärksten betroffen sind Einstiegsarbeitskräfte.\n\nQuellen: https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Universitäten sollen KI annehmen statt ablehnen",
+      "summary": "Hochschulen ringen damit, KI sowohl in der Forschung als auch in der Lehre einzusetzen. Ein Kommentar plädiert dafür, die Technologie nicht abzulehnen.\n\nQuellen: https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "TF1 und M6 wagen zweite Fusion im 1,9-Mrd-Euro-Deal",
+      "summary": "Bouygues' TF1 und die RTL-Tochter M6 hoffen auf regulatorische Genehmigung. Hintergrund ist der Druck von Streamern auf den Werbemarkt.\n\nQuellen: https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "New York Times setzt auf die Kraft des Bundles",
+      "summary": "Die Zeitung macht sich zum Teil eines Portfolios von Unterhaltungsmarken. Dieser Kurs hat sich finanziell ausgezahlt.\n\nQuellen: https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979602
+}
