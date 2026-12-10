@@ -1,0 +1,11 @@
+# NewsDesk Feed-Cache für Caddy — diesen Block IN DEN BESTEHENDEN
+# Site-Block der Domain einfügen (nicht als neuen Site-Block).
+
+handle_path /feeds/* {
+	root * /var/www/newsdesk-feeds
+	file_server
+	header Cache-Control "public, max-age=900"
+}
+
+@feedsxml path /feeds/*.xml
+header @feedsxml Content-Type "application/rss+xml"

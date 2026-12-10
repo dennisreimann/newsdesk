@@ -123,12 +123,18 @@ npx tsx pipeline/cli.ts run
   Typ-spezifischen Zusätze (Umfang, Rückblick-Abschnitt) stehen in
   `pipeline/compose-wire.ts` unter `TYPE_EXTRAS`.
 - **Quellen:** `sources.yaml` — Feed-URLs mit Kategorie (`bitcoin`, `macro`,
-  `ai`) und optionaler Gewichtung (Default: bitcoin/ai→3, macro→2, sonst→1).
+  `ai`, `security`) und optionaler Gewichtung (Default: bitcoin/ai→3, macro→2, sonst→1).
   Deaktivierte Quellen werden als dokumentierte Kommentare geführt
-  (Reuters, AP, CoinDesk, Nostr-Primal).
+  (Reuters, AP, Nostr-Primal). CoinDesk bleibt als aktiver Eintrag geführt,
+  wird aber derzeit geblockt (Vercel-Checkpoint → 429) übersprungen.
+  Geblockte Feeds können über den VPS-Feed-Cache
+  (feeds.newsdesk.dennisreimann.de, siehe `vps/README.md`) wieder aktiviert
+  werden — BleepingComputer läuft so seit 2026-12.
 - **GitHub-Releases:** `gh-repos.yaml` — Liste von Bitcoin-Infrastruktur-Repos
   (Core, LND, Electrum, BTCPay Server, Mempool u. a.). Bei jedem Lauf checkt
-  die Pipeline die Release-Listen (GitHub-API, keylos); Repos ohne Releases
+  die Pipeline die Release-Listen (GitHub-API, authentifiziert via
+  `NEWSDESK_GH_TOKEN` = Workflow-`github.token`; ohne Auth würden die sich
+  das 60-Req/h-Kontingent der geteilten Runner-IP teilen → 403). Repos ohne Releases
   fallen auf Tags zurück (z. B. GrapheneOS). Neue Releases/Tags der letzten
   3 Tage werden als **eine Batch-Meldung „Code-Updates“** pro Ausgabe
   angekündigt (Dedupe über `data/gh-announced.json`).

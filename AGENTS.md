@@ -48,6 +48,8 @@ npx tsx pipeline/cli.ts run                  # voller Lauf, braucht OPENCODE_API
    (typ-spezifische Zusätze je Wire-Typ); Retry mit Validierungs-Feedback.
 7. **validate.ts** — harte Validierung: zod-Schema, Deutsch-Heuristik,
    Quellen-URLs verbatim, Marktzeile-Minimum, keine erfundenen Kopfzeilen.
+   Vor dem Parse repariert `pipeline/json-repair.ts` kaputte LLM-JSON-Ausgaben
+   (unescapte Anführungszeichen, hängende Kommas, Fences, Truncation).
 8. **publish.ts** — schreibt `content/posts/` + `content/wire/` (Index,
    latest, market-history), committet und pusht.
 
@@ -79,6 +81,11 @@ Build-Helper in `scripts/*.mjs` mit eigenen Tests.
   geführt (mit Grund), nicht gelöscht. Aktive Quellen mit bekanntem Block
   (z. B. CoinDesk, 429) bleiben eingetragen und kommentiert — sie
   aktivieren sich automatisch, sobald erreichbar.
+- **VPS-Feed-Cache:** Feeds, die Runner/Datacenter-IPs aussperren, können über den
+  Pull-Cache auf `feeds.newsdesk.dennisreimann.de` wiedereingebunden werden
+  (`vps/README.md`: Cron holt Feed → statisches XML, Caddy serviert
+  `/feeds/<name>.xml`). Neuer geblockter Feed: `FEEDS`-Map im
+  Cache-Skript erweitern, URL in `sources.yaml` auf die Cache-URL stellen.
 - **ACHTUNG:** `pipeline/sources.test.ts` assertiert die **exakte Anzahl**
   aktiver Quellen (`expect(s.length).toBe(N)`) — beim Hinzufügen/Entfernen
   mitziehen.

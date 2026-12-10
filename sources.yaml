@@ -25,8 +25,9 @@
 - { name: thehackernews,   feed: "https://feeds.feedburner.com/TheHackersNews",        categories: [security] }
 - { name: krebsonsecurity, feed: "https://krebsonsecurity.com/feed/",                  categories: [security] }
 - { name: cybersecurity,   feed: "https://cybersecurity-news.de/feed/",                categories: [security] }
+- { name: bleepingcomputer, feed: "https://feeds.newsdesk.dennisreimann.de/feeds/bleepingcomputer.xml", categories: [security] } # via VPS-Feed-Cache (vps/README.md)
 # deaktiviert (Dokumentation):
-# bleepingcomputer: 403 Cloudflare für Datacenter-IPs (auch re-aktiviert nicht abrufbar)
+# bleepingcomputer: 403 Cloudflare für Datacenter-IPs — seit 2026-12 reaktiviert via VPS-Feed-Cache
 # cryptobriefing:   403 Cloudflare auf allen Feed-Pfaden (/feed/, /artificial-intelligence/feed/)
 # FT-RSS: nur 1 Teaser-Item je Feed (markets/world/companies/technology) — bewusst drin, geringer Ertrag
 # ai (weight default 3)
