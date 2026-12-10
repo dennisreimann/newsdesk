@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import type { Cluster, Digest, MarketQuote, WireType } from '../shared/types.js'
 import { DigestSchema } from '../shared/types.js'
 import { callLlm, type LlmEnv } from './llm.js'
+import { parseJsonLenient } from './json-repair.js'
 import { rankClusters } from './cluster.js'
 import { classifyTheme } from './themes.js'
 
@@ -127,7 +128,7 @@ function parseDigestJson(
   const start = rawJson.indexOf('{')
   const end = rawJson.lastIndexOf('}')
   if (start === -1 || end === -1 || end <= start) throw new Error('kein JSON-Objekt in der Antwort')
-  const parsed = JSON.parse(rawJson.slice(start, end + 1)) as Record<string, unknown>
+  const parsed = parseJsonLenient(rawJson.slice(start, end + 1)) as Record<string, unknown>
   // blockHeight kommt ausschließlich aus ctx (Pipeline), nicht vom LLM.
   delete parsed.blockHeight
   // Themen-Badge aus dem Meldungstext klassifizieren (LLM liefert kein theme).
