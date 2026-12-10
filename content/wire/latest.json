@@ -1,17 +1,17 @@
 {
-  "type": "morning",
-  "slot": "06",
-  "dateISO": "2026-12-10T06:00:21+01:00",
-  "headline": "Nvidia-Turbulenzen belasten Märkte, Nscale stoppt Anthropic-Bau",
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-10T10:00:20+01:00",
+  "headline": "Exchange-Lücke, Nvidia-Vorladung und KI-Regulierung: Sicherheits- und Tech-Lage",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 48861,
+      "value": 47584,
       "unit": "$",
-      "changePct": 2.8711023127413347,
+      "changePct": -1.9280721683152287,
       "source": "coingecko",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0879972147271302,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3798.399902,
+      "value": 3788.5,
       "unit": "$",
-      "changePct": 0.2861959369922747,
-      "source": "gold-api",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "changePct": -0.3498342890209948,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "SP500",
@@ -55,16 +55,16 @@
       "unit": "$",
       "changePct": 0.4782251119412279,
       "source": "fred",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25975.26,
+      "value": 25835.76,
       "unit": "€",
-      "changePct": 0.8395512248146216,
+      "changePct": -0.5370494847789782,
       "source": "yahoo",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": -0.8224103855582582,
       "source": "ecb",
-      "fetchedAt": "2026-12-10T05:00:21.799Z"
+      "fetchedAt": "2026-12-10T09:00:20.667Z"
     },
     {
       "symbol": "FEDRATE",
@@ -82,86 +82,91 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-10T05:00:21.799Z",
+      "fetchedAt": "2026-12-10T09:00:20.667Z",
       "note": "27.01.2027"
-    },
-    {
-      "symbol": "ECBRATE",
-      "label": "EZB-Zins",
-      "value": 2.5,
-      "unit": "%",
-      "changePct": 0,
-      "source": "ecb",
-      "fetchedAt": "2026-12-10T05:00:21.799Z",
-      "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Nscale stoppt Bau des 45-Milliarden-Dollar-Rechenzentrums für Anthropic",
-      "summary": "Das britische Start-up Nscale hat die Bauarbeiten an dem 45 Milliarden Dollar teuren Rechenzentrum für Anthropic ausgesetzt. Grund sei der laufende Wettlauf zur Finanzierung des Flaggschiff-Projekts.\n\nQuellen: https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "title": "35.000 Exchange-Server anfällig für laufende Attacken",
+      "summary": "Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt.\n\nQuellen: https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html",
       "sources": [
-        "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+        "https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html"
       ],
-      "theme": "ai"
+      "theme": "security"
     },
     {
-      "title": "Nvidia wegen Megaspeed vorgeladen — 10-Q-Frist verpasst",
-      "summary": "Nvidia bestätigte eine Vorladung im Zusammenhang mit Megaspeed. Der Chipkonzern hatte die Frist für den 10-Q-Quartalsbericht verpasst, nachdem nach Enthüllungen über Affären des CEOs „material weaknesses\" gemeldet worden waren.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanzfrist verpasst",
+      "summary": "Nvidia bestätigte eine Vorladung im Zusammenhang mit Megaspeed. Der Chipriese hatte die Frist für den 10-Q-Bericht verpasst, nachdem nach Enthüllungen über Affären des CEO „material weaknesses\" gemeldet wurden.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Apollo-Chef warnt: Nvidia-Turbulenzen könnten KI-Investitionsboom untergraben",
-      "summary": "Apollo-Chef Marc Rowan warnt, dass die Abhängigkeit des Silicon Valley von Nvidia — bei Kapital wie bei Rechenleistung — den KI-Investitionsboom gefährden könnte. Die Aufregung um den Chipkonzern wirft damit systemische Risiken auf.\n\nQuellen: https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "title": "Nscale stoppt Bau des 45-Milliarden-Dollar-Rechenzentrums für Anthropic",
+      "summary": "Das britische Start-up Nscale hat die Bauarbeiten am 45 Milliarden Dollar teuren Rechenzentrum für Anthropic ausgesetzt. Grund ist der laufende Versuch, die Finanzierung für das Flaggschiff-Projekt zu sichern.\n\nQuellen: https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1"
+        "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Nvidia-Aktien drücken US-Börsen — Erholung verpufft",
-      "summary": "Die Erholung an den US-Börsen verpuffte, Nvidia fiel weiter. Die Indizes pendelten zwischen leichten Gewinnen und Verlusten, während Anleger auf die Frist für Nvidias verschobenen Quartalsbericht und die anstehende Fed-Entscheidung warten.\n\nQuellen: https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1 https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "title": "EU will Kündigung durch KI-Agenten verhindern",
+      "summary": "Arbeitskommissarin Roxana Mînzatu sagte, Unternehmen dürften HR-Prozesse nicht ohne menschliche Aufsicht an künstliche Intelligenz delegieren. Die EU will damit sicherstellen, dass niemand von einem KI-Agenten entlassen wird.\n\nQuellen: https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-        "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
-      ],
-      "theme": "macro"
-    },
-    {
-      "title": "Nvidias Comeback-Versuch des CEO beruhigt Anleger nicht",
-      "summary": "Der Comeback-Auftritt des Nvidia-Chefs konnte die nervösen Anleger nicht beruhigen. Die Volatilität im KI-Handel hält an.\n\nQuellen: https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1"
+        "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Hargreaves Lansdown: Kundendaten bei Cyberangriff abgegriffen",
-      "summary": "Bei einem Cyberangriff sind Kundendaten der Investmentplattform Hargreaves Lansdown abgegriffen worden. Das Unternehmen betont, Kunden Gelder und Investments seien nicht kompromittiert.\n\nQuellen: https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+      "title": "Britische Banken sollen KI-Abwehr dringend ausbauen",
+      "summary": "City-Ministerin Lucy Rigby warnte, britische Banken müssten ihre Verteidigung gegen KI dringend stärken. Die Warnung kommt, während Sorgen über die Zukunft von Verschlüsselungssystemen wachsen.\n\nQuellen: https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Drohnen-Schwarm-Start-up Auterion erreicht 1,75 Mrd. Dollar Bewertung",
+      "summary": "Das US-Unternehmen Auterion hat 150 Millionen Dollar in einer von Valor Equity geführten Finanzierungsrunde eingesammelt. Die Bewertung verdreifachte sich damit auf 1,75 Milliarden Dollar; Produktionsausbau und geografische Expansion sind geplant.\n\nQuellen: https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Cyberangriff auf Hargreaves Lansdown – Kundendaten abgegriffen",
+      "summary": "Bei einem Cyberangriff auf die Investmentplattform Hargreaves Lansdown wurden Kundendaten erlangt. Das Unternehmen erklärt, Gelder und Investments der Kunden seien nicht kompromittiert.\n\nQuellen: https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1"
       ],
       "theme": "security"
     },
     {
-      "title": "Tracking-Pixel sendete Backblaze-Dateinamen an LinkedIn",
-      "summary": "Ein Backblaze-Kunde entdeckte ein Tracking-Pixel, das Dateinamen von Nutzern an LinkedIn übermittelte. Der Vorfall wirft neue Fragen zur Datenweitergabe durch Cloud-Dienste auf.\n\nQuellen: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "title": "TSMC setzt auf „Cactus and Chips\" in Arizona",
+      "summary": "Nikkei Asia und die Financial Times berichten über die wichtigsten Tech-Trends in Asien. Im Zentrum steht die Geschichte von TSMCs Spezialität in Arizona.\n\nQuellen: https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1",
       "sources": [
-        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+        "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Polymarkets Milliarde-Runden stockt — Investoren scheuen Trump-Nähe",
-      "summary": "Polymarkets Milliarden-Finanzierungsrunde über 1 Mrd. Dollar stockt, weil Investoren die Assoziation mit Trump scheuen. Der Prognosemarkt-Betreiber ist zudem hinter Konkurrent Kalshi zurückgefallen, während US-Demokraten eine Regulierung des Sektors angekündigt haben.\n\nQuellen: https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+      "title": "Indiens Wette auf Rechenzentren – zu viel des Guten?",
+      "summary": "Der Sektor dominiert die Capex-Investitionen in Indien. An der Lösung des Jobs-Problems des Landes wird er jedoch wenig ändern.\n\nQuellen: https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+        "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1"
       ],
       "theme": "tech"
+    },
+    {
+      "title": "Russland, Iran und KI: Wie die größten Bedrohungen überlappen",
+      "summary": "Eine Analyse beleuchtet die Überschneidung der weltgrößten Bedrohungen: Russland, Iran und künstliche Intelligenz. Besonnene Köpfe könnten helfen, einen „Strudel eskalierenden Verhaltens\" zu vermeiden.\n\nQuellen: https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
     }
   ],
-  "blockHeight": 979510
+  "blockHeight": 979527
 }
