@@ -8,6 +8,9 @@ export interface GhReleaseOptions {
   /** Bereits angekündigte Release-IDs werden übersprungen. */
   seenIds: string[]
   cutoffDays?: number
+  /** GitHub-Token (Bearer) — ohne Auth teilen sich unauthentifizierte Requests
+   *  nur 60/h pro IP, auf Actions-Runnern praktisch immer aufgebraucht (403). */
+  token?: string
 }
 
 interface GhRelease {
@@ -30,6 +33,15 @@ interface GhTag {
   commit?: { sha?: string; url?: string }
 }
 
+function ghHeaders(token?: string): Record<string, string> {
+  const headers: Record<string, string> = {
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28'
+  }
+  if (token) headers.Authorization = `Bearer ${token}`
+  return headers
+}
+
 /** Repos ohne Releases: neueste Tags via Commits-API datieren und ankündigen. */
 async function fetchTags(
   repo: string,
@@ -40,7 +52,7 @@ async function fetchTags(
   const fetchImpl = opts.fetchImpl ?? fetch
   const cutoffMs = (opts.cutoffDays ?? 3) * 24 * 60 * 60 * 1000
   const res = await fetchImpl(`https://api.github.com/repos/${repo}/tags?per_page=5`, {
-    headers: { Accept: 'application/vnd.github+json' }
+    headers: ghHeaders(opts.token)
   })
   if (!res.ok) throw new Error(`HTTP ${res.status} für ${repo} (tags)`)
   const tags = (await res.json()) as GhTag[]
@@ -48,7 +60,7 @@ async function fetchTags(
     if (!tag.name || !tag.commit?.url) continue
     const id = `${repo}-tag-${tag.name}`
     if (seen.has(id)) continue
-    const commit = (await (await fetchImpl(tag.commit.url, { headers: { Accept: 'application/vnd.github+json' } })).json()) as {
+    const commit = (await (await fetchImpl(tag.commit.url, { headers: ghHeaders(opts.token) })).json()) as {
       committer?: { date?: string }
       author?: { date?: string }
     }
@@ -78,7 +90,7 @@ export async function fetchReleases(repos: string[], opts: GhReleaseOptions): Pr
     repos.map(async repo => {
       try {
         const res = await fetchImpl(`https://api.github.com/repos/${repo}/releases?per_page=5`, {
-          headers: { Accept: 'application/vnd.github+json' }
+          headers: ghHeaders(opts.token)
         })
         if (!res.ok) throw new Error(`HTTP ${res.status} für ${repo}`)
         const releases = (await res.json()) as GhRelease[]

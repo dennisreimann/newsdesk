@@ -6,6 +6,50 @@ const releaseJson = (tag: string, name: string, publishedAt: string, body = 'Än
 
 const now = new Date('2026-12-07T12:00:00Z')
 
+describe('fetchReleases (Auth)', () => {
+  it('sendet Authorization- und API-Version-Header bei Token', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue(
+      new Response('[]', { status: 200 })
+    )
+    await fetchReleases(['bitcoin/bitcoin'], { now, fetchImpl, seenIds: [], token: 'gh_t0k' })
+    const [url, init] = fetchImpl.mock.calls[0] as [string, RequestInit]
+    expect(String(url)).toContain('api.github.com')
+    expect(init.headers).toMatchObject({
+      Authorization: 'Bearer gh_t0k',
+      'X-GitHub-Api-Version': '2022-11-28'
+    })
+  })
+
+  it('ohne Token kein Authorization-Header', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue(
+      new Response('[]', { status: 200 })
+    )
+    await fetchReleases(['bitcoin/bitcoin'], { now, fetchImpl, seenIds: [] })
+    const [, init] = fetchImpl.mock.calls[0] as [string, RequestInit]
+    expect((init.headers as Record<string, string>).Authorization).toBeUndefined()
+  })
+
+  it('Tag-Fallback: alle GitHub-Calls tragen den Token', async () => {
+    const fetchImpl = vi.fn((input: any) => {
+      const url = typeof input === 'string' ? input : input.url
+      if (url.includes('/tags?')) {
+        return Promise.resolve(new Response(JSON.stringify([
+          { name: 'v1.0', commit: { url: 'https://api.github.com/repos/x/y/commits/abc' } }
+        ]), { status: 200 }))
+      }
+      if (url.includes('/commits/')) {
+        return Promise.resolve(new Response(JSON.stringify({ committer: { date: '2026-12-06T10:00:00Z' } }), { status: 200 }))
+      }
+      return Promise.resolve(new Response('[]', { status: 200 }))
+    })
+    const items = await fetchReleases(['x/y'], { now, fetchImpl: fetchImpl as unknown as typeof fetch, seenIds: [], token: 'gh_t0k' })
+    expect(items.length).toBe(1)
+    for (const [, init] of fetchImpl.mock.calls as unknown as Array<[string, RequestInit]>) {
+      expect((init?.headers as Record<string, string>).Authorization).toBe('Bearer gh_t0k')
+    }
+  })
+})
+
 describe('fetchReleases', () => {
   it('mappt Releases zu RawItems', async () => {
     const fetchImpl = vi.fn().mockResolvedValue(

@@ -107,6 +107,7 @@ async function fetchGithubReleases(deps: RunWireDeps): Promise<RawItem[]> {
   return fetchReleases(repos, {
     now: deps.now,
     ...(deps.fetchImpl ? { fetchImpl: deps.fetchImpl } : {}),
+    ...(deps.env?.NEWSDESK_GH_TOKEN ? { token: deps.env.NEWSDESK_GH_TOKEN } : {}),
     seenIds: seen
   })
 }

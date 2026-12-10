@@ -116,6 +116,31 @@ describe('runWire', () => {
     }
   })
 
+  it('(g) NEWSDESK_GH_TOKEN fließt als Authorization-Header in GitHub-API-Calls', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const calls: Array<{ url: string; init?: RequestInit }> = []
+      const recordingFetch: typeof fetch = (async (input: any, init?: any) => {
+        const url = typeof input === 'string' ? input : input?.url
+        if (String(url).includes('api.github.com')) calls.push({ url: String(url), init })
+        return happyFetch(input, init)
+      }) as unknown as typeof fetch
+      const result = await runWire({
+        now: slot10, dataDir: join(root, 'data'), contentDir: join(root, 'content'),
+        fetchImpl: recordingFetch, sourcesPath: 'sources.yaml', callLlmFn: vi.fn().mockResolvedValue(validDigestJson),
+        ghReposPath: 'pipeline/fixtures/gh-repos.yaml', stateDir: join(root, 'data'),
+        env: { NEWSDESK_GH_TOKEN: 'gh_t0k' }
+      })
+      expect(result.published).toBe(true)
+      expect(calls.length).toBeGreaterThan(0)
+      for (const { init } of calls) {
+        expect((init?.headers as Record<string, string>).Authorization).toBe('Bearer gh_t0k')
+      }
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+
   it('(d) Validierungsfehler → 1 Compose-Retry mit Fehlermeldung, dann publish', async () => {
     const root = await mkdtemp(join(tmpdir(), 'runwire-'))
     try {

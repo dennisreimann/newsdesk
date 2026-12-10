@@ -83,6 +83,8 @@ jobs:
         env:
           NEWSDESK_LLM_BASE_URL: ${{ vars.NEWSDESK_LLM_BASE_URL }}
           NEWSDESK_LLM_MODEL: ${{ vars.NEWSDESK_LLM_MODEL }}
+          # Dediziertes API-Kontingent (1000/h) statt unauth. 60/h pro geteilter Runner-IP
+          NEWSDESK_GH_TOKEN: ${{ github.token }}
           NEWSDESK_FORCE: ${{ inputs.force && '1' || '0' }}
         run: npx tsx pipeline/cli.ts run
 
