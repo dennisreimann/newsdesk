@@ -1,0 +1,167 @@
+{
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-10T06:00:21+01:00",
+  "headline": "Nvidia-Turbulenzen belasten Märkte, Nscale stoppt Anthropic-Bau",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 48861,
+      "unit": "$",
+      "changePct": 2.8711023127413347,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0879972147271302,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3798.399902,
+      "unit": "$",
+      "changePct": 0.2861959369922747,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": 0,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7257.08,
+      "unit": "$",
+      "changePct": 0.4782251119412279,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25975.26,
+      "unit": "€",
+      "changePct": 0.8395512248146216,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.2053192705,
+      "unit": "%",
+      "changePct": -0.8224103855582582,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T05:00:21.799Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4,
+      "unit": "%",
+      "changePct": 0,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T05:00:21.799Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "changePct": 0,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T05:00:21.799Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Nscale stoppt Bau des 45-Milliarden-Dollar-Rechenzentrums für Anthropic",
+      "summary": "Das britische Start-up Nscale hat die Bauarbeiten an dem 45 Milliarden Dollar teuren Rechenzentrum für Anthropic ausgesetzt. Grund sei der laufende Wettlauf zur Finanzierung des Flaggschiff-Projekts.\n\nQuellen: https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Nvidia wegen Megaspeed vorgeladen — 10-Q-Frist verpasst",
+      "summary": "Nvidia bestätigte eine Vorladung im Zusammenhang mit Megaspeed. Der Chipkonzern hatte die Frist für den 10-Q-Quartalsbericht verpasst, nachdem nach Enthüllungen über Affären des CEOs „material weaknesses\" gemeldet worden waren.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Apollo-Chef warnt: Nvidia-Turbulenzen könnten KI-Investitionsboom untergraben",
+      "summary": "Apollo-Chef Marc Rowan warnt, dass die Abhängigkeit des Silicon Valley von Nvidia — bei Kapital wie bei Rechenleistung — den KI-Investitionsboom gefährden könnte. Die Aufregung um den Chipkonzern wirft damit systemische Risiken auf.\n\nQuellen: https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Nvidia-Aktien drücken US-Börsen — Erholung verpufft",
+      "summary": "Die Erholung an den US-Börsen verpuffte, Nvidia fiel weiter. Die Indizes pendelten zwischen leichten Gewinnen und Verlusten, während Anleger auf die Frist für Nvidias verschobenen Quartalsbericht und die anstehende Fed-Entscheidung warten.\n\nQuellen: https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1 https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+        "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+      ],
+      "theme": "macro"
+    },
+    {
+      "title": "Nvidias Comeback-Versuch des CEO beruhigt Anleger nicht",
+      "summary": "Der Comeback-Auftritt des Nvidia-Chefs konnte die nervösen Anleger nicht beruhigen. Die Volatilität im KI-Handel hält an.\n\nQuellen: https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Hargreaves Lansdown: Kundendaten bei Cyberangriff abgegriffen",
+      "summary": "Bei einem Cyberangriff sind Kundendaten der Investmentplattform Hargreaves Lansdown abgegriffen worden. Das Unternehmen betont, Kunden Gelder und Investments seien nicht kompromittiert.\n\nQuellen: https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Tracking-Pixel sendete Backblaze-Dateinamen an LinkedIn",
+      "summary": "Ein Backblaze-Kunde entdeckte ein Tracking-Pixel, das Dateinamen von Nutzern an LinkedIn übermittelte. Der Vorfall wirft neue Fragen zur Datenweitergabe durch Cloud-Dienste auf.\n\nQuellen: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "sources": [
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Polymarkets Milliarde-Runden stockt — Investoren scheuen Trump-Nähe",
+      "summary": "Polymarkets Milliarden-Finanzierungsrunde über 1 Mrd. Dollar stockt, weil Investoren die Assoziation mit Trump scheuen. Der Prognosemarkt-Betreiber ist zudem hinter Konkurrent Kalshi zurückgefallen, während US-Demokraten eine Regulierung des Sektors angekündigt haben.\n\nQuellen: https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979510
+}
