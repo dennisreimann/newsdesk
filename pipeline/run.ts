@@ -62,7 +62,7 @@ async function dedupeAgainstPublished(clusters: Cluster[], deps: RunWireDeps): P
   )
 }
 
-async function enrichChangePct(row: MarketQuote[], contentDir: string, now: Date): Promise<MarketQuote[]> {
+export async function enrichChangePct(row: MarketQuote[], contentDir: string, now: Date): Promise<MarketQuote[]> {
   if (row.every(q => q.changePct !== undefined)) return row
   const hist = await readMarketHistory(contentDir)
   if (hist.length === 0) return row
@@ -73,6 +73,9 @@ async function enrichChangePct(row: MarketQuote[], contentDir: string, now: Date
   if (candidates.length === 0) return row
   return row.map(q => {
     if (q.changePct !== undefined) return q
+    // Zins-Quotes: keine %-Änderung anzeigen — deren Info ist der nächste
+    // Entscheidungstermin (note), nicht ein ±0,00 % zwischen Entscheidungen.
+    if (q.symbol === 'FEDRATE' || q.symbol === 'ECBRATE') return q
     const prev = [...candidates].reverse().find(h => h.quotes.some(pq => pq.symbol === q.symbol))
     const prevQuote = prev?.quotes.find(pq => pq.symbol === q.symbol)
     if (!prevQuote || prevQuote.value <= 0) return q

@@ -2,7 +2,8 @@ import { describe, expect, it, vi } from 'vitest'
 import { mkdtemp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { runWire, EmptyWireError } from './run.js'
+import { runWire, EmptyWireError, enrichChangePct } from './run.js'
+import type { MarketQuote } from '../shared/types.js'
 
 const rssXml = `<rss version="2.0"><channel>
 <item><guid>art-1</guid><title>EZB senkt Leitzins um 25 Basispunkte</title><link>https://wsj.com/a</link><description>Die EZB senkt den Leitzins.</description><pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate></item>
@@ -296,6 +297,32 @@ describe('runWire', () => {
       expect(result.digest?.type).toBe('evening')
       const digest = JSON.parse(await readFile(join(contentDir, 'posts', '2026-12-07-18.json'), 'utf8'))
       expect(digest.slot).toBe('18')
+    } finally {
+      await rm(root, { recursive: true, force: true })
+    }
+  })
+})
+
+describe('enrichChangePct', () => {
+  it('Zins-Quotes (FEDRATE/ECBRATE) bekommen kein changePct aus der Historie — dort steht nur der Entscheidungs-Termin', async () => {
+    const root = await mkdtemp(join(tmpdir(), 'runwire-'))
+    try {
+      const contentDir = join(root, 'content')
+      await mkdir(join(contentDir, 'wire'), { recursive: true })
+      await writeFile(join(contentDir, 'wire', 'market-history.json'), JSON.stringify([
+        { dateISO: '2026-12-08T10:00:00+01:00', slot: '10', quotes: [
+          { symbol: 'BTC', label: 'Bitcoin', value: 100000 },
+          { symbol: 'FEDRATE', label: 'Fed-Zins', value: 4.0 }
+        ] }
+      ]))
+      const row: MarketQuote[] = [
+        { symbol: 'BTC', label: 'Bitcoin', value: 101000, source: 'hyperliquid', fetchedAt: '2026-12-09T10:00:00Z' },
+        { symbol: 'FEDRATE', label: 'Fed-Zins', value: 4.0, unit: '%', source: 'fred', fetchedAt: '2026-12-09T10:00:00Z', note: '17.12.2026' }
+      ]
+      const enriched = await enrichChangePct(row, contentDir, new Date('2026-12-09T09:00:00Z'))
+      expect(enriched.find(q => q.symbol === 'BTC')?.changePct).toBeCloseTo(1, 5)
+      expect(enriched.find(q => q.symbol === 'FEDRATE')?.changePct).toBeUndefined()
+      expect(enriched.find(q => q.symbol === 'FEDRATE')?.note).toBe('17.12.2026')
     } finally {
       await rm(root, { recursive: true, force: true })
     }
