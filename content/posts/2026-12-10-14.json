@@ -1,0 +1,182 @@
+{
+  "type": "main",
+  "slot": "14",
+  "dateISO": "2026-12-10T14:00:18+01:00",
+  "headline": "Quantenangriff auf Bitcoin, Server-Angriffswelle und KI-Sorgen bei Banken",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 48223,
+      "unit": "$",
+      "changePct": -2.807706974374108,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0879972147271302,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3802.3,
+      "unit": "$",
+      "changePct": 0.0131516650007891,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 5.01,
+      "unit": "%",
+      "changePct": 0,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7257.08,
+      "unit": "$",
+      "changePct": 0.4782251119412279,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25788.31,
+      "unit": "€",
+      "changePct": -0.7197233059457233,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.205685172,
+      "unit": "%",
+      "changePct": 0.011415446297892656,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4,
+      "unit": "%",
+      "changePct": 0,
+      "source": "fred",
+      "fetchedAt": "2026-12-10T13:00:18.110Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "changePct": 0,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T13:00:18.110Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Google rechnet Bitcoin-Angriff auf 21 Sekunden herunter",
+      "summary": "Vernetzte Quantencomputer könnten Bitcoin-Schlüssel binnen Sekunden berechnen. Die nötige Hardware gibt es allerdings bisher nicht.\n\nQuellen: https://www.golem.de/news/quantencomputer-google-rechnet-bitcoin-angriff-auf-21-sekunden-herunter-2612-216228.html",
+      "sources": [
+        "https://www.golem.de/news/quantencomputer-google-rechnet-bitcoin-angriff-auf-21-sekunden-herunter-2612-216228.html"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "NemesIIS: Tausende Windows-Server innerhalb von Stunden gekapert",
+      "summary": "Einem Forscher zufolge werden online erreichbare Windows-Systeme mit IIS-Webserver gerade regelrecht bombardiert. NemesIIS entwickelt sich zum Security-Desaster.\n\nQuellen: https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html",
+      "sources": [
+        "https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "35.000 Exchange-Server angreifbar – Deutschland auf Platz 2",
+      "summary": "Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt.\n\nQuellen: https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html",
+      "sources": [
+        "https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Estland stellt Verschlüsselung für die EU-Wallet infrage",
+      "summary": "Die digitale Brieftasche der EU ist noch nicht eingeführt, doch Estland hält die dafür vorgesehene Kryptografiemethode bereits für überholt.\n\nQuellen: https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html",
+      "sources": [
+        "https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Kraken soll Weißrussland bei Verfolgung eines Dissidenten geholfen haben",
+      "summary": "Einer Klage zufolge kam die US-Börse Informationsanfragen aus Minsk nach, die zu einer Verurteilung in Abwesenheit führten.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
+      ],
+      "theme": "macro"
+    },
+    {
+      "title": "Nestlé von Cyberangriff getroffen",
+      "summary": "Hackern gelang laut dem Schweizer Lebensmittelkonzern der Zugriff auf einige Mitarbeiter- und Kundendaten.\n\nQuellen: https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Britische Banken müssen Verteidigung gegen KI dringend stärken",
+      "summary": "Das kommt von City-Ministerin Lucy Rigby, während die Sorgen über die Zukunft von Verschlüsselungssystemen wachsen.\n\nQuellen: https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanzfrist verpasst",
+      "summary": "Der Chipriese verpasste die 10-Q-Frist, nachdem nach Enthüllungen über Affären des CEOs materielle Schwächen gemeldet wurden.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Drohnenschwarm-Start-up Auterion verdreifacht Bewertung auf 1,75 Mrd. Dollar",
+      "summary": "Das US-Unternehmen sammelte 150 Millionen Dollar in einer von Valor Equity geführten Runde ein. Geplant sind Ausbau von Produktion und geografischer Reichweite.\n\nQuellen: https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "TF1 und M6 wagen zweite Fusion für 1,9 Mrd. Euro",
+      "summary": "Bouygues' TF1 und die zu RTL gehörende M6 hoffen auf regulatorische Zustimmung. Hintergrund ist der Druck der Streamer auf den Werbemarkt.\n\nQuellen: https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979548
+}

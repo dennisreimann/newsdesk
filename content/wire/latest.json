@@ -1,17 +1,17 @@
 {
   "type": "main",
-  "slot": "10",
-  "dateISO": "2026-12-10T10:00:20+01:00",
-  "headline": "Exchange-Lücke, Nvidia-Vorladung und KI-Regulierung: Sicherheits- und Tech-Lage",
+  "slot": "14",
+  "dateISO": "2026-12-10T14:00:18+01:00",
+  "headline": "Quantenangriff auf Bitcoin, Server-Angriffswelle und KI-Sorgen bei Banken",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 47584,
+      "value": 48223,
       "unit": "$",
-      "changePct": -1.9280721683152287,
+      "changePct": -2.807706974374108,
       "source": "coingecko",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0879972147271302,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3788.5,
+      "value": 3802.3,
       "unit": "$",
-      "changePct": -0.3498342890209948,
+      "changePct": 0.0131516650007891,
       "source": "yahoo",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "SP500",
@@ -55,25 +55,25 @@
       "unit": "$",
       "changePct": 0.4782251119412279,
       "source": "fred",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25835.76,
+      "value": 25788.31,
       "unit": "€",
-      "changePct": -0.5370494847789782,
+      "changePct": -0.7197233059457233,
       "source": "yahoo",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "DE10Y",
       "label": "Bund 10Y",
-      "value": 3.2053192705,
+      "value": 3.205685172,
       "unit": "%",
-      "changePct": -0.8224103855582582,
+      "changePct": 0.011415446297892656,
       "source": "ecb",
-      "fetchedAt": "2026-12-10T09:00:20.667Z"
+      "fetchedAt": "2026-12-10T13:00:18.110Z"
     },
     {
       "symbol": "FEDRATE",
@@ -82,13 +82,39 @@
       "unit": "%",
       "changePct": 0,
       "source": "fred",
-      "fetchedAt": "2026-12-10T09:00:20.667Z",
+      "fetchedAt": "2026-12-10T13:00:18.110Z",
       "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "changePct": 0,
+      "source": "ecb",
+      "fetchedAt": "2026-12-10T13:00:18.110Z",
+      "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "35.000 Exchange-Server anfällig für laufende Attacken",
+      "title": "Google rechnet Bitcoin-Angriff auf 21 Sekunden herunter",
+      "summary": "Vernetzte Quantencomputer könnten Bitcoin-Schlüssel binnen Sekunden berechnen. Die nötige Hardware gibt es allerdings bisher nicht.\n\nQuellen: https://www.golem.de/news/quantencomputer-google-rechnet-bitcoin-angriff-auf-21-sekunden-herunter-2612-216228.html",
+      "sources": [
+        "https://www.golem.de/news/quantencomputer-google-rechnet-bitcoin-angriff-auf-21-sekunden-herunter-2612-216228.html"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "NemesIIS: Tausende Windows-Server innerhalb von Stunden gekapert",
+      "summary": "Einem Forscher zufolge werden online erreichbare Windows-Systeme mit IIS-Webserver gerade regelrecht bombardiert. NemesIIS entwickelt sich zum Security-Desaster.\n\nQuellen: https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html",
+      "sources": [
+        "https://www.golem.de/news/angriffe-auf-nemesiis-tausende-windows-server-innerhalb-von-stunden-gekapert-2612-216217.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "35.000 Exchange-Server angreifbar – Deutschland auf Platz 2",
       "summary": "Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt.\n\nQuellen: https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html",
       "sources": [
         "https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html"
@@ -96,77 +122,61 @@
       "theme": "security"
     },
     {
-      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanzfrist verpasst",
-      "summary": "Nvidia bestätigte eine Vorladung im Zusammenhang mit Megaspeed. Der Chipriese hatte die Frist für den 10-Q-Bericht verpasst, nachdem nach Enthüllungen über Affären des CEO „material weaknesses\" gemeldet wurden.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "title": "Estland stellt Verschlüsselung für die EU-Wallet infrage",
+      "summary": "Die digitale Brieftasche der EU ist noch nicht eingeführt, doch Estland hält die dafür vorgesehene Kryptografiemethode bereits für überholt.\n\nQuellen: https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html",
       "sources": [
-        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+        "https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html"
       ],
       "theme": "tech"
     },
     {
-      "title": "Nscale stoppt Bau des 45-Milliarden-Dollar-Rechenzentrums für Anthropic",
-      "summary": "Das britische Start-up Nscale hat die Bauarbeiten am 45 Milliarden Dollar teuren Rechenzentrum für Anthropic ausgesetzt. Grund ist der laufende Versuch, die Finanzierung für das Flaggschiff-Projekt zu sichern.\n\nQuellen: https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "title": "Kraken soll Weißrussland bei Verfolgung eines Dissidenten geholfen haben",
+      "summary": "Einer Klage zufolge kam die US-Börse Informationsanfragen aus Minsk nach, die zu einer Verurteilung in Abwesenheit führten.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+        "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
       ],
-      "theme": "ai"
+      "theme": "macro"
     },
     {
-      "title": "EU will Kündigung durch KI-Agenten verhindern",
-      "summary": "Arbeitskommissarin Roxana Mînzatu sagte, Unternehmen dürften HR-Prozesse nicht ohne menschliche Aufsicht an künstliche Intelligenz delegieren. Die EU will damit sicherstellen, dass niemand von einem KI-Agenten entlassen wird.\n\nQuellen: https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+      "title": "Nestlé von Cyberangriff getroffen",
+      "summary": "Hackern gelang laut dem Schweizer Lebensmittelkonzern der Zugriff auf einige Mitarbeiter- und Kundendaten.\n\nQuellen: https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1"
+        "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1"
       ],
-      "theme": "ai"
+      "theme": "security"
     },
     {
-      "title": "Britische Banken sollen KI-Abwehr dringend ausbauen",
-      "summary": "City-Ministerin Lucy Rigby warnte, britische Banken müssten ihre Verteidigung gegen KI dringend stärken. Die Warnung kommt, während Sorgen über die Zukunft von Verschlüsselungssystemen wachsen.\n\nQuellen: https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
+      "title": "Britische Banken müssen Verteidigung gegen KI dringend stärken",
+      "summary": "Das kommt von City-Ministerin Lucy Rigby, während die Sorgen über die Zukunft von Verschlüsselungssystemen wachsen.\n\nQuellen: https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Drohnen-Schwarm-Start-up Auterion erreicht 1,75 Mrd. Dollar Bewertung",
-      "summary": "Das US-Unternehmen Auterion hat 150 Millionen Dollar in einer von Valor Equity geführten Finanzierungsrunde eingesammelt. Die Bewertung verdreifachte sich damit auf 1,75 Milliarden Dollar; Produktionsausbau und geografische Expansion sind geplant.\n\nQuellen: https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
+      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanzfrist verpasst",
+      "summary": "Der Chipriese verpasste die 10-Q-Frist, nachdem nach Enthüllungen über Affären des CEOs materielle Schwächen gemeldet wurden.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Drohnenschwarm-Start-up Auterion verdreifacht Bewertung auf 1,75 Mrd. Dollar",
+      "summary": "Das US-Unternehmen sammelte 150 Millionen Dollar in einer von Valor Equity geführten Runde ein. Geplant sind Ausbau von Produktion und geografischer Reichweite.\n\nQuellen: https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Cyberangriff auf Hargreaves Lansdown – Kundendaten abgegriffen",
-      "summary": "Bei einem Cyberangriff auf die Investmentplattform Hargreaves Lansdown wurden Kundendaten erlangt. Das Unternehmen erklärt, Gelder und Investments der Kunden seien nicht kompromittiert.\n\nQuellen: https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+      "title": "TF1 und M6 wagen zweite Fusion für 1,9 Mrd. Euro",
+      "summary": "Bouygues' TF1 und die zu RTL gehörende M6 hoffen auf regulatorische Zustimmung. Hintergrund ist der Druck der Streamer auf den Werbemarkt.\n\nQuellen: https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "TSMC setzt auf „Cactus and Chips\" in Arizona",
-      "summary": "Nikkei Asia und die Financial Times berichten über die wichtigsten Tech-Trends in Asien. Im Zentrum steht die Geschichte von TSMCs Spezialität in Arizona.\n\nQuellen: https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1"
+        "https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1"
       ],
       "theme": "tech"
-    },
-    {
-      "title": "Indiens Wette auf Rechenzentren – zu viel des Guten?",
-      "summary": "Der Sektor dominiert die Capex-Investitionen in Indien. An der Lösung des Jobs-Problems des Landes wird er jedoch wenig ändern.\n\nQuellen: https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "Russland, Iran und KI: Wie die größten Bedrohungen überlappen",
-      "summary": "Eine Analyse beleuchtet die Überschneidung der weltgrößten Bedrohungen: Russland, Iran und künstliche Intelligenz. Besonnene Köpfe könnten helfen, einen „Strudel eskalierenden Verhaltens\" zu vermeiden.\n\nQuellen: https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
     }
   ],
-  "blockHeight": 979527
+  "blockHeight": 979548
 }
