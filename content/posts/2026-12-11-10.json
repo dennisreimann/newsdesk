@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-11T10:00:17+01:00",
+  "headline": "IIS-Lücken, FBI-Hack und KI-Zweifel: Sicherheit und Skepsis dominieren",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 46471,
+      "unit": "$",
+      "changePct": -2.383013709839868,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0855052484178762,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3711.110107,
+      "unit": "$",
+      "changePct": 1.6224608354089947,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.92,
+      "unit": "%",
+      "changePct": -1.7964071856287396,
+      "source": "fred",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7258.07,
+      "unit": "$",
+      "changePct": 0.013641850441221286,
+      "source": "fred",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25040.11,
+      "unit": "€",
+      "changePct": -2.206361635692954,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.205685172,
+      "unit": "%",
+      "changePct": 0.011415446297892656,
+      "source": "ecb",
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-11T09:00:17.517Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-11T09:00:17.517Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Chinesisches Labor schränkt KI-Modell ein",
+      "summary": "MiniMax hat sein KI-Modell nach unerwarteter Stärke in der Kryptografie eingeschränkt. Der Schritt folgt Warnungen von Anthropic und OpenAI zu Schwächen in der verbreiteten Internet-Verschlüsselung.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server",
+      "summary": "Microsoft warnt neben NemesIIS vor einer weiteren Lücke im IIS-Webserver, über die sich Schadcode einschleusen lässt. Ein Notfallupdate soll das Problem beheben.\n\nQuellen: https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
+      "sources": [
+        "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Shinyhunters erbeuten beim FBI Daten von 100.000 Menschen",
+      "summary": "Der Cyberangriff auf das FBI ist offenbar größer als gedacht. Betroffen sind mindestens 100.000 Menschen, womöglich auch US-Richter.\n\nQuellen: https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html",
+      "sources": [
+        "https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "DHL verzeichnet unbefugten Datenzugriff",
+      "summary": "Über zwei interne Konten haben Dritte bei DHL Daten abgerufen. Darunter sind Informationen aus dem Geschäftskunden- und Personalbereich.\n\nQuellen: https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html",
+      "sources": [
+        "https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Mehrheit der geplanten Rechenzentren in Texas ohne Kunden",
+      "summary": "Der staatliche Netzbetreiber offenbart Zweifel an der finanziellen Tragfähigkeit von Projekten im Zentrum des KI-Booms. Die Mehrheit der vorgeschlagenen Rechenzentren in Texas hat demnach keine Kunden.\n\nQuellen: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Verschuldete KI-Bauer vor Niedrigwasser",
+      "summary": "Investoren sollten laut FT reflektieren, was es bedeuten würde, wenn ein ambitionierter Neocloud wirklich ins Straucheln gerät. Die Lage der verschuldeten KI-Anbieter wird zunehmend kritisch gesehen.\n\nQuellen: https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Großbritannien wirbt bei Trump für KI-Aufsicht",
+      "summary": "Andy Burnham will die Idee einer „embedded“ KI-Regulierung mit Frontier-Laboren vorantreiben. Nächste Woche beginnt er beim G20-Gipfel den Versuch, eine Vereinbarung zu vermitteln.\n\nQuellen: https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Investoren kaufen nicht in den KI-nahen M&A-Boom",
+      "summary": "Die Investorenreaktion auf die Fusionswelle rund um KI fällt zurückhaltend aus. In gewisser Weise sei das beruhigend, so das Fazit.\n\nQuellen: https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Kanzleien im KI-Wettrüsten",
+      "summary": "Anwaltskanzleien investieren Hunderte Millionen in KI-Technologie. Fragen nach Renditen und Nutzen für Mandanten bleiben jedoch offen.\n\nQuellen: https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Zhuhai: Luftfahrtshow als „Abschlussfeier“ für Chinas Waffentechnik",
+      "summary": "Die Schau in Zhuhai präsentiert mehr als 3.000 überwiegend militärische Geräte für Land-, See- und Luftgefechte. Beobachter sprechen von einer „Abschlussfeier“ für Chinas Waffentechnologie.\n\nQuellen: https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979667
+}

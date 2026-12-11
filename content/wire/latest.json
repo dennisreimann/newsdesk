@@ -1,17 +1,17 @@
 {
-  "type": "morning",
-  "slot": "06",
-  "dateISO": "2026-12-11T06:00:17+01:00",
-  "headline": "Nvidia unter Druck: Vorladung, Chip-Mietmodell und KI-Hardware-Kontrollen",
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-11T10:00:17+01:00",
+  "headline": "IIS-Lücken, FBI-Hack und KI-Zweifel: Sicherheit und Skepsis dominieren",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 46697,
+      "value": 46471,
       "unit": "$",
-      "changePct": -4.352711639651614,
+      "changePct": -2.383013709839868,
       "source": "coingecko",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0855052484178762,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3651.860107,
+      "value": 3711.110107,
       "unit": "$",
-      "changePct": -1.116408753037707,
+      "changePct": 1.6224608354089947,
       "source": "gold-api",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": -1.7964071856287396,
       "source": "fred",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "SP500",
@@ -55,16 +55,16 @@
       "unit": "$",
       "changePct": 0.013641850441221286,
       "source": "fred",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25605.05,
+      "value": 25040.11,
       "unit": "€",
-      "changePct": -1.4253925844937307,
+      "changePct": -2.206361635692954,
       "source": "yahoo",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": 0.011415446297892656,
       "source": "ecb",
-      "fetchedAt": "2026-12-11T05:00:17.310Z"
+      "fetchedAt": "2026-12-11T09:00:17.517Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-11T05:00:17.310Z",
+      "fetchedAt": "2026-12-11T09:00:17.517Z",
       "note": "27.01.2027"
     },
     {
@@ -90,75 +90,91 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-11T05:00:17.310Z",
+      "fetchedAt": "2026-12-11T09:00:17.517Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanz-Frist verpasst",
-      "summary": "Nvidia hat die Einreichungsfrist für seinen 10-Q-Bericht verpasst, nachdem das Unternehmen nach Enthüllungen über Affären des CEO Jensen Huang „material weaknesses“ gemeldet hatte. Der Chipkonzern bestätigte eine Vorladung im Zusammenhang mit Megaspeed.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "title": "Chinesisches Labor schränkt KI-Modell ein",
+      "summary": "MiniMax hat sein KI-Modell nach unerwarteter Stärke in der Kryptografie eingeschränkt. Der Schritt folgt Warnungen von Anthropic und OpenAI zu Schwächen in der verbreiteten Internet-Verschlüsselung.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "Huang schlägt Chip-Verleih an ausländische Kunden vor",
-      "summary": "Nvidia-Chef Jensen Huang hat dem Kongress eine Änderung des Geschäftsmodells vorgeschlagen: Das Unternehmen könnte seine Chips an ausländische Kunden vermieten, um Schmuggel zu verhindern. Dies hätte laut Huang die bisherigen Schmuggelprobleme vermieden.\n\nQuellen: https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "Huang-Affäre als „Gegenaufklärungskatastrophe“ kritisiert",
-      "summary": "Der führende Demokrat im Geheimdienstausschuss des Repräsentantenhauses schloss sich nach Anhörungen der Kritik am Nvidia-Chef an. Die Affäre von Jensen Huang sei eine „counter-intelligence catastrophe“.\n\nQuellen: https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "Europa wehrt sich gegen globale US-Kontrollen für KI-Hardware",
-      "summary": "In Washington vorgeschlagene Gesetzgebung könnte die Niederlande zwingen, ASML den Verkauf von Chipmaschinen nach China zu stoppen. Europa sucht nach Wegen, solche globalen US-Kontrollen zu verhindern.\n\nQuellen: https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1"
+        "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Nscale prüft Verkauf des Standorts West Virginia",
-      "summary": "Der Nscale-Verwaltungsrat erwägt den Verkauf des 2.250-Acre-Datenzentrums-Campus in West Virginia. Die Maßnahme ist eine von mehreren Optionen, um angesichts finanzieller Unsicherheit Kapital zu beschaffen.\n\nQuellen: https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "title": "Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server",
+      "summary": "Microsoft warnt neben NemesIIS vor einer weiteren Lücke im IIS-Webserver, über die sich Schadcode einschleusen lässt. Ein Notfallupdate soll das Problem beheben.\n\nQuellen: https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
       "sources": [
-        "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
+        "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html"
       ],
       "theme": "tech"
     },
     {
-      "title": "Kraken soll Belarus bei Verfolgung eines Dissidenten geholfen haben",
-      "summary": "In einer Klage wird der US-Krypto-Börse Kraken vorgeworfen, Informationsanfragen aus Minsk nachgekommen zu sein, die zu einer Verurteilung in Abwesenheit führten. Der Vorwurf betrifft die Mitwirkung an der Strafverfolgung eines Dissidenten.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
+      "title": "Shinyhunters erbeuten beim FBI Daten von 100.000 Menschen",
+      "summary": "Der Cyberangriff auf das FBI ist offenbar größer als gedacht. Betroffen sind mindestens 100.000 Menschen, womöglich auch US-Richter.\n\nQuellen: https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html",
       "sources": [
-        "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
+        "https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html"
       ],
-      "theme": "bitcoin"
+      "theme": "security"
     },
     {
-      "title": "SEC will Aufzeichnungsregeln für Wall Street lockern",
-      "summary": "Die US-Börsenaufsicht SEC plant, Beschränkungen für Messaging-Apps und andere Kommunikationswege zurückzunehmen. Diese Regeln hatten zuvor zu Bußgeldern geführt.\n\nQuellen: https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+      "title": "DHL verzeichnet unbefugten Datenzugriff",
+      "summary": "Über zwei interne Konten haben Dritte bei DHL Daten abgerufen. Darunter sind Informationen aus dem Geschäftskunden- und Personalbereich.\n\nQuellen: https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html",
       "sources": [
-        "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
+        "https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html"
       ],
-      "theme": "macro"
+      "theme": "tech"
     },
     {
-      "title": "Zhuhai: China zeigt Waffentechnologie bei Luftfahrtshow",
-      "summary": "Die Luftfahrtshow in Zhuhai gilt als „Abschlussfeier“ für Chinas Waffentechnologie. Gezeigt werden mehr als 3.000 überwiegend militärische Ausrüstungsgegenstände für Land-, See- und Luftkampf.\n\nQuellen: https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
+      "title": "Mehrheit der geplanten Rechenzentren in Texas ohne Kunden",
+      "summary": "Der staatliche Netzbetreiber offenbart Zweifel an der finanziellen Tragfähigkeit von Projekten im Zentrum des KI-Booms. Die Mehrheit der vorgeschlagenen Rechenzentren in Texas hat demnach keine Kunden.\n\nQuellen: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Verschuldete KI-Bauer vor Niedrigwasser",
+      "summary": "Investoren sollten laut FT reflektieren, was es bedeuten würde, wenn ein ambitionierter Neocloud wirklich ins Straucheln gerät. Die Lage der verschuldeten KI-Anbieter wird zunehmend kritisch gesehen.\n\nQuellen: https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Großbritannien wirbt bei Trump für KI-Aufsicht",
+      "summary": "Andy Burnham will die Idee einer „embedded“ KI-Regulierung mit Frontier-Laboren vorantreiben. Nächste Woche beginnt er beim G20-Gipfel den Versuch, eine Vereinbarung zu vermitteln.\n\nQuellen: https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Investoren kaufen nicht in den KI-nahen M&A-Boom",
+      "summary": "Die Investorenreaktion auf die Fusionswelle rund um KI fällt zurückhaltend aus. In gewisser Weise sei das beruhigend, so das Fazit.\n\nQuellen: https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Kanzleien im KI-Wettrüsten",
+      "summary": "Anwaltskanzleien investieren Hunderte Millionen in KI-Technologie. Fragen nach Renditen und Nutzen für Mandanten bleiben jedoch offen.\n\nQuellen: https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Zhuhai: Luftfahrtshow als „Abschlussfeier“ für Chinas Waffentechnik",
+      "summary": "Die Schau in Zhuhai präsentiert mehr als 3.000 überwiegend militärische Geräte für Land-, See- und Luftgefechte. Beobachter sprechen von einer „Abschlussfeier“ für Chinas Waffentechnologie.\n\nQuellen: https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     }
   ],
-  "blockHeight": 979644
+  "blockHeight": 979667
 }
