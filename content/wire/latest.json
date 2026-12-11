@@ -1,17 +1,17 @@
 {
-  "type": "main",
-  "slot": "22",
-  "dateISO": "2026-12-10T22:00:22+01:00",
-  "headline": "Nvidia unter Druck: Chip-Miete statt Schmuggel, Huang entschuldigt sich",
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-11T06:00:17+01:00",
+  "headline": "Nvidia unter Druck: Vorladung, Chip-Mietmodell und KI-Hardware-Kontrollen",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 47275,
+      "value": 46697,
       "unit": "$",
-      "changePct": -5.60549043896025,
+      "changePct": -4.352711639651614,
       "source": "coingecko",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0855052484178762,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3693.090088,
+      "value": 3651.860107,
       "unit": "$",
-      "changePct": -0.9802478774320139,
+      "changePct": -1.116408753037707,
       "source": "gold-api",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "WTI",
@@ -37,16 +37,16 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "US10Y",
       "label": "US-10Y",
-      "value": 5.01,
+      "value": 4.92,
       "unit": "%",
-      "changePct": 0,
+      "changePct": -1.7964071856287396,
       "source": "fred",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "SP500",
@@ -55,16 +55,16 @@
       "unit": "$",
       "changePct": 0.013641850441221286,
       "source": "fred",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
       "value": 25605.05,
       "unit": "€",
-      "changePct": -1.4252407868102155,
+      "changePct": -1.4253925844937307,
       "source": "yahoo",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": 0.011415446297892656,
       "source": "ecb",
-      "fetchedAt": "2026-12-10T21:00:22.477Z"
+      "fetchedAt": "2026-12-11T05:00:17.310Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-10T21:00:22.477Z",
+      "fetchedAt": "2026-12-11T05:00:17.310Z",
       "note": "27.01.2027"
     },
     {
@@ -90,91 +90,75 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-10T21:00:22.477Z",
+      "fetchedAt": "2026-12-11T05:00:17.310Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Nvidia schlägt Vermietung von Chips an ausländische Kunden vor",
-      "summary": "CEO Jensen Huang teilte dem US-Kongress mit, ein geändertes Geschäftsmodell mit Chip-Vermietung hätte die Schmuggelprobleme des Konzerns vermeiden können. Der Vorschlag soll die Umgehung von Exportkontrollen erschweren.\n\nQuellen: https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+      "title": "Nvidia wegen Megaspeed vorgeladen – Bilanz-Frist verpasst",
+      "summary": "Nvidia hat die Einreichungsfrist für seinen 10-Q-Bericht verpasst, nachdem das Unternehmen nach Enthüllungen über Affären des CEO Jensen Huang „material weaknesses“ gemeldet hatte. Der Chipkonzern bestätigte eine Vorladung im Zusammenhang mit Megaspeed.\n\nQuellen: https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Huang schlägt Chip-Verleih an ausländische Kunden vor",
+      "summary": "Nvidia-Chef Jensen Huang hat dem Kongress eine Änderung des Geschäftsmodells vorgeschlagen: Das Unternehmen könnte seine Chips an ausländische Kunden vermieten, um Schmuggel zu verhindern. Dies hätte laut Huang die bisherigen Schmuggelprobleme vermieden.\n\nQuellen: https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Nvidia-Chef Huang entschuldigt sich für Aussagen vor Geheimdienstausschuss",
-      "summary": "Huang sprach von „poor judgment“ in seiner Aussage vor dem Geheimdienstausschuss. Abgeordnete suchen nach 15 Stunden Befragung letzte Woche weiterhin Antworten vom Nvidia-Chef.\n\nQuellen: https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+      "title": "Huang-Affäre als „Gegenaufklärungskatastrophe“ kritisiert",
+      "summary": "Der führende Demokrat im Geheimdienstausschuss des Repräsentantenhauses schloss sich nach Anhörungen der Kritik am Nvidia-Chef an. Die Affäre von Jensen Huang sei eine „counter-intelligence catastrophe“.\n\nQuellen: https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Nscale prüft Verkauf des Flaggschiff-Standorts in West Virginia",
-      "summary": "Der Verkauf des 2.250-Acre-Datencenter-Campus gilt als eine von mehreren Optionen zur Kapitalbeschaffung. Hintergrund ist finanzielle Unsicherheit beim Rechenzentrumsbetreiber.\n\nQuellen: https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "title": "Europa wehrt sich gegen globale US-Kontrollen für KI-Hardware",
+      "summary": "In Washington vorgeschlagene Gesetzgebung könnte die Niederlande zwingen, ASML den Verkauf von Chipmaschinen nach China zu stoppen. Europa sucht nach Wegen, solche globalen US-Kontrollen zu verhindern.\n\nQuellen: https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Nscale prüft Verkauf des Standorts West Virginia",
+      "summary": "Der Nscale-Verwaltungsrat erwägt den Verkauf des 2.250-Acre-Datenzentrums-Campus in West Virginia. Die Maßnahme ist eine von mehreren Optionen, um angesichts finanzieller Unsicherheit Kapital zu beschaffen.\n\nQuellen: https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     },
     {
-      "title": "Telekom kritisiert Sicherheitseinstufung von Mobilfunkantennen",
-      "summary": "Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur sind erstmals öffentlich. Die Telekom kritisiert eine unbegründete Sicherheitseinstufung von Mobilfunkantennen; auch Huawei ist Thema.\n\nQuellen: https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html",
-      "sources": [
-        "https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "SEC will Aufbewahrungsregeln für Wall Street lockern",
-      "summary": "Die US-Börsenaufsicht SEC will Einschränkungen für Messaging-Apps und andere Kommunikationswege aufheben. Diese Regeln hatten zuvor zu Bußgeldern geführt.\n\nQuellen: https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
-      ],
-      "theme": "macro"
-    },
-    {
-      "title": "Klage wirft Kraken Mitwirkung an Verfolgung belarussischer Dissidentin vor",
-      "summary": "Der US-Krypto-Börsen Kraken soll Informationsanfragen aus Minsk nachgekommen sein, die zu einer Verurteilung in Abwesenheit führten. Die Klage wirft der Börse Beihilfe zur Strafverfolgung eines Dissidenten vor.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
+      "title": "Kraken soll Belarus bei Verfolgung eines Dissidenten geholfen haben",
+      "summary": "In einer Klage wird der US-Krypto-Börse Kraken vorgeworfen, Informationsanfragen aus Minsk nachgekommen zu sein, die zu einer Verurteilung in Abwesenheit führten. Der Vorwurf betrifft die Mitwirkung an der Strafverfolgung eines Dissidenten.\n\nQuellen: https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
       ],
       "theme": "bitcoin"
     },
     {
-      "title": "KI überflutet Bewerbungsprozesse – Einstiegsjobs besonders betroffen",
-      "summary": "Eine Flut künstlich generierter Bewerbungen veranlasst Arbeitgeber, sich zurückzuziehen. Am stärksten betroffen sind Einstiegsarbeitskräfte.\n\nQuellen: https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1",
+      "title": "SEC will Aufzeichnungsregeln für Wall Street lockern",
+      "summary": "Die US-Börsenaufsicht SEC plant, Beschränkungen für Messaging-Apps und andere Kommunikationswege zurückzunehmen. Diese Regeln hatten zuvor zu Bußgeldern geführt.\n\nQuellen: https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/803af61c-5ed9-4abb-9bc2-1a00d2482488?syn-25a6b1a6=1"
+        "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
       ],
-      "theme": "ai"
+      "theme": "macro"
     },
     {
-      "title": "Universitäten sollen KI annehmen statt ablehnen",
-      "summary": "Hochschulen ringen damit, KI sowohl in der Forschung als auch in der Lehre einzusetzen. Ein Kommentar plädiert dafür, die Technologie nicht abzulehnen.\n\nQuellen: https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2?syn-25a6b1a6=1",
+      "title": "Zhuhai: China zeigt Waffentechnologie bei Luftfahrtshow",
+      "summary": "Die Luftfahrtshow in Zhuhai gilt als „Abschlussfeier“ für Chinas Waffentechnologie. Gezeigt werden mehr als 3.000 überwiegend militärische Ausrüstungsgegenstände für Land-, See- und Luftkampf.\n\nQuellen: https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "TF1 und M6 wagen zweite Fusion im 1,9-Mrd-Euro-Deal",
-      "summary": "Bouygues' TF1 und die RTL-Tochter M6 hoffen auf regulatorische Genehmigung. Hintergrund ist der Druck von Streamern auf den Werbemarkt.\n\nQuellen: https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/56865b22-6c83-448c-9fec-5c8b64b797b9?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "New York Times setzt auf die Kraft des Bundles",
-      "summary": "Die Zeitung macht sich zum Teil eines Portfolios von Unterhaltungsmarken. Dieser Kurs hat sich finanziell ausgezahlt.\n\nQuellen: https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/e36d3636-6996-4fb7-b794-c88923467a89?syn-25a6b1a6=1"
+        "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     }
   ],
-  "blockHeight": 979602
+  "blockHeight": 979644
 }
