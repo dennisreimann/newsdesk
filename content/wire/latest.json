@@ -1,17 +1,17 @@
 {
   "type": "main",
-  "slot": "10",
-  "dateISO": "2026-12-11T10:00:17+01:00",
-  "headline": "IIS-Lücken, FBI-Hack und KI-Zweifel: Sicherheit und Skepsis dominieren",
+  "slot": "14",
+  "dateISO": "2026-12-11T14:00:16+01:00",
+  "headline": "Linux-Lücken, KI-Risiken und Tech-Beruhigung nach Kursrutsch",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 46471,
+      "value": 46694,
       "unit": "$",
-      "changePct": -2.383013709839868,
+      "changePct": -3.1837034788861898,
       "source": "coingecko",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0855052484178762,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3711.110107,
+      "value": 3720.120117,
       "unit": "$",
-      "changePct": 1.6224608354089947,
+      "changePct": 0.24278476628879947,
       "source": "gold-api",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": -1.7964071856287396,
       "source": "fred",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "SP500",
@@ -55,25 +55,25 @@
       "unit": "$",
       "changePct": 0.013641850441221286,
       "source": "fred",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
-      "value": 25040.11,
+      "value": 25147.6,
       "unit": "€",
-      "changePct": -2.206361635692954,
+      "changePct": -1.7865616353024139,
       "source": "yahoo",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "DE10Y",
       "label": "Bund 10Y",
-      "value": 3.205685172,
+      "value": 3.1778345574,
       "unit": "%",
-      "changePct": 0.011415446297892656,
+      "changePct": -0.8687882030107138,
       "source": "ecb",
-      "fetchedAt": "2026-12-11T09:00:17.517Z"
+      "fetchedAt": "2026-12-11T13:00:16.950Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-11T09:00:17.517Z",
+      "fetchedAt": "2026-12-11T13:00:16.950Z",
       "note": "27.01.2027"
     },
     {
@@ -90,91 +90,91 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-11T09:00:17.517Z",
+      "fetchedAt": "2026-12-11T13:00:16.950Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Chinesisches Labor schränkt KI-Modell ein",
-      "summary": "MiniMax hat sein KI-Modell nach unerwarteter Stärke in der Kryptografie eingeschränkt. Der Schritt folgt Warnungen von Anthropic und OpenAI zu Schwächen in der verbreiteten Internet-Verschlüsselung.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+      "title": "Tech-Aktien stabilisieren sich nach scharfem Kursrutsch",
+      "summary": "Die Wall Street soll nach der Sorge über höhere Zinsen und den jüngsten Einbruch im KI-Handel leicht höher eröffnen. Anleger beruhigen sich, die Stimmung bleibt aber angespannt.\n\nQuellen: https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Alte Linux-Lücken im TCP/IP-Stack geben Root-Zugriff – auch unter Android",
+      "summary": "Zwei mindestens seit 2005 bestehende Lücken im Linux-Kernel ermöglichen Rechteausweitungen. Auch das Rooten von Android-Geräten soll damit gelingen.\n\nQuellen: https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html",
+      "sources": [
+        "https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Cyberangriff auf Hargreaves Lansdown alarmiert Vermögensverwalter",
+      "summary": "Nach dem Hack prüfen Wettbewerber ihre Sicherheitssysteme. Die Branche sieht dringenden Handlungsbedarf für höhere Ausgaben für Cyberabwehr angesichts der eskalierenden KI-Bedrohung.\n\nQuellen: https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Nach Hacks auf US-Behörden: Arbeitslosenanträge Verstorbener stark gestiegen",
+      "summary": "Nach den Behörden-Hacks in den USA kam es zu ungewöhnlich häufigen Änderungen an hinterlegten E-Mail-Adressen und Bankverbindungen. Anträge auf Arbeitslosengeld für Verstorbene nahmen stark zu.\n\nQuellen: https://www.golem.de/news/nach-cyberangriffen-auf-us-behoerden-arbeitslosenantraege-verstorbener-stark-gestiegen-2612-216279.html",
+      "sources": [
+        "https://www.golem.de/news/nach-cyberangriffen-auf-us-behoerden-arbeitslosenantraege-verstorbener-stark-gestiegen-2612-216279.html"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Orjson: Angreifbare Python-Bibliothek mit 238 Millionen Downloads pro Monat",
+      "summary": "Über die Python-Bibliothek Orjson lässt sich Schadcode in viele Anwendungen schleusen. Der zuständige Maintainer reagiert seit Monaten nicht.\n\nQuellen: https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html",
+      "sources": [
+        "https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "KI und Quantencomputer: Gefahren für Bitcoin und Ethereum",
+      "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Es gibt jedoch Gegenmaßnahmen.\n\nQuellen: https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html",
+      "sources": [
+        "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Chinesisches Labor schränkt KI-Modell nach unerwarteter Kryptografie-Stärke ein",
+      "summary": "MiniMax hat sein Modell nach Warnungen von Anthropic und OpenAI über Schwächen in der verbreiteten Internet-Verschlüsselung eingeschränkt. Die Stärke des Modells in der Kryptografie war unerwartet.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server",
-      "summary": "Microsoft warnt neben NemesIIS vor einer weiteren Lücke im IIS-Webserver, über die sich Schadcode einschleusen lässt. Ein Notfallupdate soll das Problem beheben.\n\nQuellen: https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
+      "title": "Graphcore-Gründer Nigel Toon startet neues KI-Netzwerk-Unternehmen",
+      "summary": "Der britische Chip-Unternehmer Nigel Toon will hunderte Millionen Dollar für Netzwerktechnik für große KI-Rechenzentren einsammeln. Das Venture richtet sich an den KI-Boom.\n\nQuellen: https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
       "sources": [
-        "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html"
+        "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1"
       ],
-      "theme": "tech"
+      "theme": "ai"
     },
     {
-      "title": "Shinyhunters erbeuten beim FBI Daten von 100.000 Menschen",
-      "summary": "Der Cyberangriff auf das FBI ist offenbar größer als gedacht. Betroffen sind mindestens 100.000 Menschen, womöglich auch US-Richter.\n\nQuellen: https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html",
-      "sources": [
-        "https://www.golem.de/news/cyberangriff-shinyhhnters-erbeutet-beim-fbi-daten-von-100-000-menschen-2612-216254.html"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "DHL verzeichnet unbefugten Datenzugriff",
-      "summary": "Über zwei interne Konten haben Dritte bei DHL Daten abgerufen. Darunter sind Informationen aus dem Geschäftskunden- und Personalbereich.\n\nQuellen: https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html",
-      "sources": [
-        "https://www.golem.de/news/personal-und-kundendaten-dhl-verzeichnet-unbefugten-datenzugriff-2612-216255.html"
-      ],
-      "theme": "tech"
-    },
-    {
-      "title": "Mehrheit der geplanten Rechenzentren in Texas ohne Kunden",
-      "summary": "Der staatliche Netzbetreiber offenbart Zweifel an der finanziellen Tragfähigkeit von Projekten im Zentrum des KI-Booms. Die Mehrheit der vorgeschlagenen Rechenzentren in Texas hat demnach keine Kunden.\n\nQuellen: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+      "title": "Texas: Mehrheit der geplanten Rechenzentren ohne Kunden",
+      "summary": "Der staatliche Netzbetreiber offenbart, dass die meisten geplanten Rechenzentren in Texas keine Kunden haben. Das wirft Zweifel an der Finanzierbarkeit von Projekten im Zentrum des KI-Booms auf.\n\nQuellen: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Verschuldete KI-Bauer vor Niedrigwasser",
-      "summary": "Investoren sollten laut FT reflektieren, was es bedeuten würde, wenn ein ambitionierter Neocloud wirklich ins Straucheln gerät. Die Lage der verschuldeten KI-Anbieter wird zunehmend kritisch gesehen.\n\nQuellen: https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Großbritannien wirbt bei Trump für KI-Aufsicht",
-      "summary": "Andy Burnham will die Idee einer „embedded“ KI-Regulierung mit Frontier-Laboren vorantreiben. Nächste Woche beginnt er beim G20-Gipfel den Versuch, eine Vereinbarung zu vermitteln.\n\nQuellen: https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
+      "title": "Großbritannien sucht Trumps Unterstützung für KI-Aufsicht",
+      "summary": "Andy Burnham will das Konzept einer „embedded“ KI-Aufsicht mit Frontier-Labors vorantreiben. Nächste Woche beginnt er beim G20-Gipfel mit Vermittlungsversuchen.\n\nQuellen: https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1"
       ],
       "theme": "ai"
-    },
-    {
-      "title": "Investoren kaufen nicht in den KI-nahen M&A-Boom",
-      "summary": "Die Investorenreaktion auf die Fusionswelle rund um KI fällt zurückhaltend aus. In gewisser Weise sei das beruhigend, so das Fazit.\n\nQuellen: https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/847bf540-6066-4970-a1ce-6e5ccb2ce775?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Kanzleien im KI-Wettrüsten",
-      "summary": "Anwaltskanzleien investieren Hunderte Millionen in KI-Technologie. Fragen nach Renditen und Nutzen für Mandanten bleiben jedoch offen.\n\nQuellen: https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Zhuhai: Luftfahrtshow als „Abschlussfeier“ für Chinas Waffentechnik",
-      "summary": "Die Schau in Zhuhai präsentiert mehr als 3.000 überwiegend militärische Geräte für Land-, See- und Luftgefechte. Beobachter sprechen von einer „Abschlussfeier“ für Chinas Waffentechnologie.\n\nQuellen: https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
     }
   ],
-  "blockHeight": 979667
+  "blockHeight": 979684
 }
