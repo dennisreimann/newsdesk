@@ -66,8 +66,15 @@ Build-Helper in `scripts/*.mjs` mit eigenen Tests.
   Takt läuft extern über `scripts/trigger-wire.sh` (Dispatch, idempotent,
   gleicher Slot-Guard).
 - **Genau ein Deploy pro Änderung:** Pushes auf `main` → `pages.yml`;
-  Wire-Lauf deployed nach Publish selbst (Bot-Push triggert keine Workflows).
-  Bereits veröffentlichte Slots werden idempotent übersprungen.
+  der Wire-Lauf deployed nach Publish selbst (Bot-Pushes triggern nach
+  GitHub-Regel keine Workflows — `pages.yml` springt für den Bot-Push
+  nicht an). Der `wire.yml` hat dafür **zwei Jobs**: `wire` (Fetch/LLM/
+  Publish/Commit) und `deploy` (Pages) — deploy-pages hängt gelegentlich
+  an einem Artifact-API-Race (Upload grün, Lookup „Found 0 artifacts“);
+  ein Poll-Step wartet auf das Artifact, und falls der Deploy trotzdem
+  scheitert, heilt `gh run rerun <id> --failed` **nur den deploy-Job**
+  nach — ohne erneuten Wire-/LLM-Lauf. Bereits veröffentlichte Slots
+  werden idempotent übersprungen.
 
 ## Quellen pflegen (sources.yaml)
 

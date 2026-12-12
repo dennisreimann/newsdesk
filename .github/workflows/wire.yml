@@ -7,6 +7,13 @@ name: Wire
 # Europe/Berlin über den Slot; der zweite Tick pro Slot-Stunde ist die
 # Absicherung gegen gedroppte Crons: bereits veröffentlichte Slots werden
 # idempotent übersprungen (runWire → reason 'already-published').
+#
+# Zwei Jobs: `wire` (Fetch/LLM/Publish/Commit) und `deploy` (Pages). Trennung,
+# weil deploy-pages gelegentlich an einem Race der Artifact-API hängt
+# (Upload grün, Metadata-Lookup „Found 0 artifacts“ — Runs 48608616617,
+# 48874603560): der Poll-Step fängt das ab, und ein restloser Deploy-Fail ist
+# über „gh run rerun <id> --failed“ nur im deploy-Job healbar — ohne
+# erneuten Wire-/LLM-Lauf.
 on:
   # schedule:
   #   - cron: '3 * * * *'
@@ -21,6 +28,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read # Artifact-Listing im Poll-Step (gh api)
 
 concurrency:
   group: wire
@@ -29,6 +37,9 @@ concurrency:
 jobs:
   wire:
     runs-on: ubuntu-latest
+    outputs:
+      # Guard-Entscheid für den deploy-Job (leer bei Force → deploy läuft).
+      deploy: ${{ steps.guard.outputs.publish }}
     steps:
       - uses: actions/checkout@v7
 
@@ -50,6 +61,7 @@ jobs:
             else console.log(JSON.stringify({publish:false,type:"main",slot:""}));
           ')
           echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
+          echo "publish=$(echo "$DECISION" | jq -r .publish)" >> "$GITHUB_OUTPUT"
           echo "$DECISION"
 
       - uses: actions/setup-node@v7
@@ -104,24 +116,54 @@ jobs:
             git push || { sleep 5 && git pull --rebase --autostash origin main && git push; }
           fi
 
-      # Pages-Deploy im selben Workflow: Pushes mit GITHUB_TOKEN triggern
-      # nach GitHub-Regel KEINE anderen Workflows — pages.yml springt für den
-      # Content-Push des Bots nicht an. Menschliche Pushes (eigene
-      # Credentials) deployen weiterhin über pages.yml.
+  deploy:
+    needs: wire
+    # '' = Guard geskippt (Force) → deploy; false = No-op-Tick → kein Deploy.
+    if: needs.wire.outputs.deploy != 'false'
+    runs-on: ubuntu-latest
+    steps:
+      # Frischer Checkout: enthält den Bot-Commit aus dem wire-Job
+      # (Push-Regel bleibt: GITHUB_TOKEN-Pushes triggern pages.yml nicht —
+      # deshalb deployt der Wire-Workflow die Seite selbst).
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
       - name: Configure Pages
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         uses: actions/configure-pages@v6
 
       - name: Build site
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         run: npm run build
 
       - name: Upload Pages artifact
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist
 
+      # deploy-pages listet die Artifacts des Runs direkt nach dem Upload
+      # teils leer (Artifact-API-Lag) — vorher auf Sichtbarkeit warten,
+      # statt den Lauf zu killen (vgl. Runs 48608616617, 48874603560).
+      - name: Auf Pages-Artifact warten
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          api="repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts"
+          for i in $(seq 1 20); do
+            n=$(gh api "$api" --jq '[.artifacts[] | select(.name == "github-pages")] | length' 2>/dev/null || echo 0)
+            if [ "${n:-0}" -ge 1 ]; then
+              echo "github-pages-Artifact sichtbar (Versuch $i)"
+              exit 0
+            fi
+            echo "Versuch $i: Artifact noch nicht gelistet — 15 s warten"
+            sleep 15
+          done
+          echo "::warning::github-pages-Artifact nach 5 min nicht gelistet — Deploy wird trotzdem versucht"
+
       - name: Deploy Pages
-        if: steps.guard.outputs.decision == '' || fromJSON(steps.guard.outputs.decision).publish
         uses: actions/deploy-pages@v5

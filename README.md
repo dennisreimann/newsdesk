@@ -58,7 +58,10 @@ ersetzt), `evening` (18:00), `weekly` (Sonntag 06:00, Wochenrückblick).
    dem Publish selbst (Pushes mit `GITHUB_TOKEN` triggern nach GitHub-Regel
    keine weiteren Workflows — `pages.yml` springt für den Bot-Push nicht
    an). Der `Wire`-Workflow startet nur per Cron/Dispatch — redaktionelle
-   Änderungen stören den Takt nicht.
+   Änderungen stören den Takt nicht. Scheitert der Wire-Deploy am bekannten
+   Artifact-API-Race („Found 0 artifacts“), genügt
+   `gh run rerun <run-id> --failed` — das wiederholt nur den `deploy`-Job,
+   nicht den Wire-Lauf.
 
 ### Alarmierung
 
