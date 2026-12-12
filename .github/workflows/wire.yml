@@ -122,10 +122,16 @@ jobs:
     if: needs.wire.outputs.deploy != 'false'
     runs-on: ubuntu-latest
     steps:
-      # Frischer Checkout: enthält den Bot-Commit aus dem wire-Job
-      # (Push-Regel bleibt: GITHUB_TOKEN-Pushes triggern pages.yml nicht —
-      # deshalb deployt der Wire-Workflow die Seite selbst).
+      # Frischer Checkout von main (NICHT github.sha: bei workflow_dispatch
+      # ist das die Dispatch-Zeit-SHA — VOR dem Bot-Commit des wire-Jobs.
+      # Genau das lieferte am 2026-12-12 den 14er-Deploy mit veraltetem
+      # Stand — „erfolgreich“ aber ohne die neue Ausgabe). needs: wire
+      # garantiert, dass der Bot-Push hier schon gelandet ist. Pages-Deploy
+      # nach GitHub-Regel: Pushes mit GITHUB_TOKEN triggern keine anderen
+      # Workflows — pages.yml springt für den Bot-Push nicht an.
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - uses: actions/setup-node@v7
         with:
