@@ -1,0 +1,165 @@
+{
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-12T06:00:18+01:00",
+  "headline": "Cyberangriffe auf Airlines und Vermögensverwalter, KI-Sicherheitsdebatte und US-Börsen erholen sich",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47576,
+      "unit": "$",
+      "changePct": 1.8927099322546899,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0.28568886952989564,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-12T05:00:18.907Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T05:00:18.907Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Ryanair, Jet2 und Wizz Air von Datenpannen getroffen",
+      "summary": "Mindestens 575.000 Kunden sind von Sicherheitsvorfällen bei drei europäischen Fluggesellschaften betroffen. Die Vorfälle betreffen Ryanair, Jet2 und Wizz Air.\n\nQuellen: https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Cyberangriff auf Hargreaves Lansdown: Konkurrenten prüfen eigene Sicherheit",
+      "summary": "Nach dem Cyberangriff auf die Investmentplattform Hargreaves Lansdown warnen Beobachter, dass besonders vermögende Kunden Ziel von Betrugsversuchen werden könnten. Vermögensverwalter erklären, der Hack zeige den dringenden Bedarf, Ausgaben für Cyberabwehr zu erhöhen – angesichts wachsender KI-Bedrohungen.\n\nQuellen: https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1 https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
+        "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Microsoft warnt vor weiterer aktiv ausgenutzter IIS-Lücke",
+      "summary": "Neben der Lücke „NemesIIS\" gefährdet eine zweite Schwachstelle im IIS-Webserver Windows-Server, über die sich Schadcode einschleusen lässt. Microsoft hat ein Notfallupdate bereitgestellt.\n\nQuellen: https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
+      "sources": [
+        "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Chinesisches Labor schränkt KI-Modell ein",
+      "summary": "MiniMax hat sein KI-Modell nach unerwarteter Stärke in der Kryptografie eingeschränkt. Der Schritt folgt Warnungen von Anthropic und OpenAI zu Schwächen in weit verbreiteter Internetverschlüsselung.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Cybersecurity-Aktien steigen wegen KI-Sorgen",
+      "summary": "Investoren investieren massiv in den Sektor, da künstliche Intelligenz Cyberbedrohungen potenziell stark beschleunigt. Die Aktien der Branche verzeichnen deutliche Kursgewinne.\n\nQuellen: https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Graphcore-Gründer Nigel Toon startet neues KI-Unternehmen",
+      "summary": "Der britische Chip-Unternehmer Nigel Toon will für sein neues Vorhaben hunderte Millionen Dollar einsammeln. Es geht um Netzwerktechnik für große KI-Rechenzentren.\n\nQuellen: https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "US-Börsen erholen sich nach Verkaufsdruck",
+      "summary": "Die Wall-Street-Indizes gewinnen, da ein fallender Ölpreis den technologiegetriebenen Abwärtstrend stoppte. Der S&P 500 notiert bei 7066,17 Punkten.\n\nQuellen: https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+      ],
+      "theme": "macro"
+    },
+    {
+      "title": "Brasilien unterstützt „Big-Tech-Steuer\" – Spannungen mit den USA",
+      "summary": "Brasilien befürwortet eine Steuer auf große Technologiekonzerne und verschärft damit die Spannungen mit den USA. Mehr als ein Dutzend Tech-Riesen, darunter Meta und Google, dürften von der Abgabe betroffen sein.\n\nQuellen: https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979754
+}

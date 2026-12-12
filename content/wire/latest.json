@@ -1,17 +1,17 @@
 {
-  "type": "main",
-  "slot": "22",
-  "dateISO": "2026-12-11T22:00:21+01:00",
-  "headline": "Cyberangriffe, KI-Boom und Marktturbulenzen",
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-12T06:00:18+01:00",
+  "headline": "Cyberangriffe auf Airlines und Vermögensverwalter, KI-Sicherheitsdebatte und US-Börsen erholen sich",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 46507,
+      "value": 47576,
       "unit": "$",
-      "changePct": -1.6523072382542088,
+      "changePct": 1.8927099322546899,
       "source": "coingecko",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0820051719847221,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3720.790039,
+      "value": 3731.419922,
       "unit": "$",
-      "changePct": 0.1836328256085405,
+      "changePct": 0.28568886952989564,
       "source": "gold-api",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "WTI",
@@ -37,34 +37,34 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "US10Y",
       "label": "US-10Y",
-      "value": 4.92,
+      "value": 4.93,
       "unit": "%",
-      "changePct": -1.7964071856287396,
+      "changePct": 0.2032520325203209,
       "source": "fred",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "SP500",
       "label": "S&P 500",
-      "value": 7046.57,
+      "value": 7066.17,
       "unit": "$",
-      "changePct": -2.9139977983127747,
+      "changePct": 0.2781495110387091,
       "source": "fred",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "DAX",
       "label": "DAX",
       "value": 25315.6,
       "unit": "€",
-      "changePct": -1.1304410653367236,
+      "changePct": -1.130634131481619,
       "source": "yahoo",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": -0.8687882030107138,
       "source": "ecb",
-      "fetchedAt": "2026-12-11T21:00:21.766Z"
+      "fetchedAt": "2026-12-12T05:00:18.907Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4.25,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-11T21:00:21.766Z",
+      "fetchedAt": "2026-12-12T05:00:18.907Z",
       "note": "27.01.2027"
     },
     {
@@ -90,22 +90,22 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-11T21:00:21.766Z",
+      "fetchedAt": "2026-12-12T05:00:18.907Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Ryanair meldet Datenpanne mit 500.000 Kunden",
-      "summary": "Die Airline bestätigte einen Vorfall beim Zahlungsabwickler Apexx. Betroffen sind Namen, Adressen und Buchungsnummern von Kunden.\n\nQuellen: https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "title": "Ryanair, Jet2 und Wizz Air von Datenpannen getroffen",
+      "summary": "Mindestens 575.000 Kunden sind von Sicherheitsvorfällen bei drei europäischen Fluggesellschaften betroffen. Die Vorfälle betreffen Ryanair, Jet2 und Wizz Air.\n\nQuellen: https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
       ],
-      "theme": "tech"
+      "theme": "security"
     },
     {
-      "title": "Cyberangriff auf Hargreaves Lansdown: Konkurrenten prüfen Sicherheit",
-      "summary": "Nach dem Hackerangriff auf die Investmentplattform warnen Vermögensverwalter vor Betrug an hochwertigen Kunden. Die Branche sieht dringenden Mehrbedarf bei Cyberabwehr angesichts wachsender KI-Bedrohungen.\n\nQuellen: https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1 https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+      "title": "Cyberangriff auf Hargreaves Lansdown: Konkurrenten prüfen eigene Sicherheit",
+      "summary": "Nach dem Cyberangriff auf die Investmentplattform Hargreaves Lansdown warnen Beobachter, dass besonders vermögende Kunden Ziel von Betrugsversuchen werden könnten. Vermögensverwalter erklären, der Hack zeige den dringenden Bedarf, Ausgaben für Cyberabwehr zu erhöhen – angesichts wachsender KI-Bedrohungen.\n\nQuellen: https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1 https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
         "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1"
@@ -113,69 +113,53 @@
       "theme": "ai"
     },
     {
-      "title": "Cyberangriffe auf US-Behörden: Verstorbene melden sich arbeitslos",
-      "summary": "In 17 Bundesstaaten sind Systeme der Arbeitslosenversicherung betroffen. Auffällig oft wurden Bankdaten geändert, Anträge Verstorbener nehmen stark zu.\n\nQuellen: https://www.golem.de/news/nach-cyberangriffen-auf-us-behoerden-arbeitslosenantraege-verstorbener-stark-gestiegen-2612-216279.html",
+      "title": "Microsoft warnt vor weiterer aktiv ausgenutzter IIS-Lücke",
+      "summary": "Neben der Lücke „NemesIIS\" gefährdet eine zweite Schwachstelle im IIS-Webserver Windows-Server, über die sich Schadcode einschleusen lässt. Microsoft hat ein Notfallupdate bereitgestellt.\n\nQuellen: https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
       "sources": [
-        "https://www.golem.de/news/nach-cyberangriffen-auf-us-behoerden-arbeitslosenantraege-verstorbener-stark-gestiegen-2612-216279.html"
+        "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html"
       ],
-      "theme": "security"
+      "theme": "tech"
     },
     {
       "title": "Chinesisches Labor schränkt KI-Modell ein",
-      "summary": "MiniMax reagiert auf unerwartet starke Fähigkeiten des Modells in der Kryptografie. Zuvor hatten Anthropic und OpenAI vor Schwächen verbreiteter Internetverschlüsselung gewarnt.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+      "summary": "MiniMax hat sein KI-Modell nach unerwarteter Stärke in der Kryptografie eingeschränkt. Der Schritt folgt Warnungen von Anthropic und OpenAI zu Schwächen in weit verbreiteter Internetverschlüsselung.\n\nQuellen: https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
+      "title": "Cybersecurity-Aktien steigen wegen KI-Sorgen",
+      "summary": "Investoren investieren massiv in den Sektor, da künstliche Intelligenz Cyberbedrohungen potenziell stark beschleunigt. Die Aktien der Branche verzeichnen deutliche Kursgewinne.\n\nQuellen: https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
       "title": "Graphcore-Gründer Nigel Toon startet neues KI-Unternehmen",
-      "summary": "Der britische Chip-Unternehmer will hunderte Millionen Dollar einsammeln. Das Ziel ist Netzwerktechnik für große KI-Rechenzentren.\n\nQuellen: https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
+      "summary": "Der britische Chip-Unternehmer Nigel Toon will für sein neues Vorhaben hunderte Millionen Dollar einsammeln. Es geht um Netzwerktechnik für große KI-Rechenzentren.\n\nQuellen: https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1"
       ],
       "theme": "ai"
     },
     {
-      "title": "Texas: Mehrheit der geplanten Rechenzentren ohne Kunden",
-      "summary": "Der staatliche Netzbetreiber wirft Zweifel an der Finanzierbarkeit von Projekten im Zentrum des KI-Booms auf.\n\nQuellen: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1"
-      ],
-      "theme": "ai"
-    },
-    {
-      "title": "Brasilien unterstützt „Big-Tech-Steuer“",
-      "summary": "Mehr als ein Dutzend Konzerne, darunter Meta und Google, dürften von der Abgabe betroffen sein. Das verschärft die Spannungen mit den USA.\n\nQuellen: https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1"
-      ],
-      "theme": "tech"
-    },
-    {
       "title": "US-Börsen erholen sich nach Verkaufsdruck",
-      "summary": "Die Wall-Street-Indizes zogen an, ein fallender Ölpreis half, den technologiegetriebenen Rücksetzer zu stoppen.\n\nQuellen: https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "summary": "Die Wall-Street-Indizes gewinnen, da ein fallender Ölpreis den technologiegetriebenen Abwärtstrend stoppte. Der S&P 500 notiert bei 7066,17 Punkten.\n\nQuellen: https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
       "sources": [
         "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
       ],
       "theme": "macro"
     },
     {
-      "title": "SEC will Aufbewahrungsregeln für Wall Street lockern",
-      "summary": "Die US-Börsenaufsicht will Beschränkungen für Messaging-Apps und andere Kommunikation zurücknehmen, die zu Bußgeldern geführt hatten.\n\nQuellen: https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
+      "title": "Brasilien unterstützt „Big-Tech-Steuer\" – Spannungen mit den USA",
+      "summary": "Brasilien befürwortet eine Steuer auf große Technologiekonzerne und verschärft damit die Spannungen mit den USA. Mehr als ein Dutzend Tech-Riesen, darunter Meta und Google, dürften von der Abgabe betroffen sein.\n\nQuellen: https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
       "sources": [
-        "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1"
-      ],
-      "theme": "macro"
-    },
-    {
-      "title": "Weltraum wird zum nächsten Schlachtfeld",
-      "summary": "Kalter-Kriegs-Verträge müssten für das neue orbitale Wettrüsten aktualisiert werden.\n\nQuellen: https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
-      "sources": [
-        "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1"
+        "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1"
       ],
       "theme": "tech"
     }
   ],
-  "blockHeight": 979721
+  "blockHeight": 979754
 }
