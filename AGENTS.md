@@ -76,7 +76,10 @@ Build-Helper in `scripts/*.mjs` mit eigenen Tests.
   an einem Artifact-API-Race (Upload grün, Lookup „Found 0 artifacts“);
   ein Poll-Step wartet auf das Artifact, und falls der Deploy trotzdem
   scheitert, heilt `gh run rerun <id> --failed` **nur den deploy-Job**
-  nach — ohne erneuten Wire-/LLM-Lauf. Bereits veröffentlichte Slots
+  nach — ohne erneuten Wire-/LLM-Lauf. Der deploy-Job checkt **`ref: main`**
+  aus, nie `github.sha`: bei `workflow_dispatch` ist das die
+  Dispatch-Zeit-SHA — also VOR dem Bot-Commit (Déploy baute sonst den
+  Alt-Stand, 2026-12-12). Bereits veröffentlichte Slots
   werden idempotent übersprungen.
 
 ## Quellen pflegen (sources.yaml)
