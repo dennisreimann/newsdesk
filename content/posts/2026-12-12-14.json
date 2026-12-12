@@ -1,0 +1,182 @@
+{
+  "type": "main",
+  "slot": "14",
+  "dateISO": "2026-12-12T14:00:17+01:00",
+  "headline": "Bitcoin unter Druck: Ledger-Lücke, gekürzte Prognosen und Goldman-Aus",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47744,
+      "unit": "$",
+      "changePct": 2.231447283343285,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T13:00:17.760Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-12T13:00:17.760Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T13:00:17.760Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – Taproot-Nutzer sollen umziehen",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; etwa 1 BTC wurde bereits in Transaktionen identifiziert, die „consistent with potential exploitation“ sind. Betroffene Nutzer werden aufgefordert, ihre Mittel umgehend zu verlagern.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin https://news.bitcoin.com/de/security/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+        "https://news.bitcoin.com/de/security/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Goldman Sachs stoppt Bitcoin Premium Income ETF nach NEOS-Übernahme",
+      "summary": "Goldman Sachs beantragte bei der SEC die Rückziehung seines Bitcoin Premium Income ETF nach sieben Vertagungen. Grund ist die Übernahme des Income-ETF-Anbieters NEOS Investments. Das Projekt wird damit eingestellt.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Ziel für Ende 2027 auf 104.000 Dollar",
+      "summary": "Analyst Lance Vitanza senkte die Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar nach dem Quantum-Selloff. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, das Buy-Rating blieb bestehen. Auch Krypto-Treasury-Aktienziele wurden reduziert.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verzeichnet 110,8 Millionen Dollar Papierverlust bei Evernorth",
+      "summary": "Der Wert von SBIs Beteiligung am XRP-Treasury-Unternehmen Evernorth ist um 57 Prozent eingebrochen. Der japanische Konzern steht damit vor einem Papierverlust von rund 110,8 Millionen Dollar. Evernorth ist an der Nasdaq gelistet.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Bitcoin fällt unter 46.000 Dollar nach Fed-Zinserhöhung",
+      "summary": "Bitcoin fiel am Freitag unter die Marke von 46.000 Dollar (42.640 Euro) und erreichte ein Tagestief von 45.620 Dollar (42.290 Euro). Analysten warnen vor einem weiteren Rückgang. Am Samstag stieg der Kurs wieder über 47.000 Dollar (43.570 Euro).\n\nQuellen: https://news.bitcoin.com/de/market-updates/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/ https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/",
+      "sources": [
+        "https://news.bitcoin.com/de/market-updates/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/",
+        "https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Strategy: Vorzugsaktie STRC im Schnitt täglich 245 Millionen Dollar Umsatz",
+      "summary": "Michael Saylors Firma Strategy wirbt damit, dass ihre Vorzugsaktie STRC im Schnitt täglich für 245 Millionen Dollar (227 Millionen Euro) gehandelt wird. Gleichzeitig ist die Firma an der Börse weniger wert als ihre Bitcoin-Holdings. Der Aktienkurs stürzte beim Markteinbruch um 8 Prozent ab.\n\nQuellen: https://news.bitcoin.com/de/featured/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/",
+      "sources": [
+        "https://news.bitcoin.com/de/featured/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "OKX-Chef Star Xu: Kein Fonds hat Bitcoin in 13 Jahren geschlagen",
+      "summary": "Star Xu, Gründer und CEO der Kryptobörse OKX, sagt, das einfache Halten von Bitcoin habe mehr gebracht als jeder Investmentfonds. Die Aussage bezieht sich auf die vergangenen 13 Jahre.\n\nQuellen: https://news.bitcoin.com/de/opinion-and-analysis/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/",
+      "sources": [
+        "https://news.bitcoin.com/de/opinion-and-analysis/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Coinbase-Chef Armstrong: Krypto wird bevorzugte Währung der KI",
+      "summary": "Brian Armstrong sagte, Krypto basiere auf mathematischen Beweisen und Garantien, die Fiatwährungen nicht bieten können. Daher werde Krypto die bevorzugte Währung der Künstlichen Intelligenz.\n\nQuellen: https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "XRP verliert 62 Prozent seit Sommerrallye",
+      "summary": "Der XRP-Kurs hat seit der Sommerrallye rund 62 Prozent verloren. Vom Hoch bei rund 1,70 Dollar (1,58 Euro) am 22. Juni warnen die Charts vor dem Tief von 2022.\n\nQuellen: https://news.bitcoin.com/de/price-predictions/xrp-kurs-verliert-62-die-charts-warnen-vor-dem-tief-von-2022/",
+      "sources": [
+        "https://news.bitcoin.com/de/price-predictions/xrp-kurs-verliert-62-die-charts-warnen-vor-dem-tief-von-2022/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "EZB prüft anpassungsfähigen digitalen Euro mit „Kryptoagilität“",
+      "summary": "Der EZB-Rat prüft laut Bericht eine Architektur, die häufige und einfache Änderungen der Kryptografiealgorithmen ermöglicht. Der digitale Euro soll so durch „Kryptoagilität“ geschützt sein.\n\nQuellen: https://cointelegraph.de/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "bitcoin"
+    }
+  ],
+  "blockHeight": 979816
+}

@@ -1,5 +1,645 @@
 [
   {
+    "id": "https://www.theverge.com/?p=1054968",
+    "source": "theverge",
+    "title": "Time to get back into Fortnite",
+    "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+    "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the [&#8230;]",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004136850",
+    "source": "wsj-world",
+    "title": "Blasts at Serbian Arms Plant Kill Seven, Injure More Than 1,300",
+    "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+    "summary": "The disaster outside Belgrade prompted mass evacuations around the explosives factory, which has contributed to Ukraine’s arsenal.",
+    "publishedAt": "2026-12-12T12:56:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135932 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Republicans Want DoorDash For SNAP",
+    "url": "https://www.zerohedge.com/political/republicans-want-doordash-snap",
+    "summary": "Republicans Want DoorDash For SNAP\n\n            \nAuthored by Erick Erickson via Townhall,\nSometime soon, a recipient of the Supplemental Nutrition Assistance Program, or SNAP, will open DoorDash, order a hot rotisserie chicken from the grocery store across town, then pay a delivery fee, a service fee, and a tip. The chicken will likely cost more on the app than it would have on the shelf. Taxpayers will cover the chicken. Working with Democrats, Republicans in Congress intend to make the whole arrangement permanent.\n\n\nAP Photo/David Zalubowski, File\n\nOn Sunday night, the leaders of the House and Senate agriculture committees released a 1,370-page farm bill. Section 4101 writes \"hot rotisserie chicken\" into federal law as an eligible SNAP purchase. Section 4106 makes SNAP's online purchasing pilot program permanent, and Section 4108 directs the secretary of agriculture to write delivery standards for retailers that take food stamps online and deliver the groceries.\nFederal rules do not let SNAP benefits pay for delivery, service, or membership fees, so the recipient pays those out of pocket. Online prices for pickup and delivery run higher than in the store, and the delivery apps charge more still. That markup comes out of the benefit, and the taxpayers' subsidy buys less food so the recipient can stay on the couch.\nWhen my wife and I were first married, we had a $600 gas bill one winter; we ate a lot of beans and rice, and we sacrificed our food and clothing to afford baby formula after my wife's mastectomy. Nobody delivered anything to us. In Washington, \"affordability\" has come to mean that no one should ever have to make those sorts of sacrifices.\nWorse, the bill retreats from last year's One Big Beautiful Bill Act, which required states to share in the cost of SNAP benefits if their payment error rates stayed above 6 percent. The national error rate in fiscal year 2025 was still above 10 percent. Cost-sharing was supposed to begin in fiscal year 2028, and this farm bill pushes it back to 2030. Republicans first offered Democrats a one-year delay, then gave them two years after the midterms. The House Freedom Caucus called the delay \"unacceptable.\" I agree. States that run the program badly will keep running it badly as long as Washington picks up the tab, and the surest way to get a state bureaucracy to fix its mistakes is to make it pay for them.\nThen there is the ethanol. Section 12808 authorizes the permanent, year-round, nationwide sale of E15, gasoline blended with up to 15 percent ethanol. The bill also doubles mandatory funding for the Market Access Program to $400 million. President Trump's trade war has disrupted overseas markets for American grain, so Congress will have American drivers burn more corn in their gas tanks. That is a bribe to keep farm country quiet about the tariffs, paid for with your fuel and your tax dollars.\nThis is a Republican White House and a Republican Congress doing this, after the corn lobby funded the Democrats who beat them in November. Democrats take control of the House and Senate in January, and Republicans have decided to spare them the trouble of expanding the welfare state. Who needs the Democratic Party when Republicans will do the work for them?\nCaring for the poor is a Christian command. Most of that work belongs to churches, neighbors, and families who can tell the difference between a family in a hard season and a family that needs a little more discipline. A federal program that runs through DoorDash cannot tell the difference and is not even trying.\nOnly one piece of pork failed to make it into the bill. The Save Our Bacon Act, which the pork industry wanted to override California's Proposition 12, got dropped. Proposition 12 has driven up the cost of pork because any company selling pork in California must follow its pig-housing rules, even if the pigs never set foot in California. So the SNAP recipient gets a rotisserie chicken delivered to the door, the corn grower gets his ethanol, and the states get two more years to keep making mistakes on the taxpayers' dime. In a farm bill stuffed with pork, the only people who went home without theirs were the pig farmers whose proposal would have actually lowered costs for taxpayers.\n\n      Tyler Durden\nSat, 12/12/2026 - 07:40",
+    "publishedAt": "2026-12-12T12:40:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "e989ebf2-345b-4849-97f2-9a3574c38ccc",
+    "source": "ftcompanies",
+    "title": "UK Atomic Energy Authority hit by cyber incident",
+    "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+    "summary": "The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack",
+    "publishedAt": "2026-12-12T12:35:23.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216312.html",
+    "source": "golem",
+    "title": "OBI: Datenleck bei Obi: Diese Bestelldaten waren zug�nglich",
+    "url": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html",
+    "summary": "Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch pr�fen. (Datenleck, Datenschutz)",
+    "publishedAt": "2026-12-12T12:35:02.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "WP-MKTW-0005391478",
+    "source": "marketwatch",
+    "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+    "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+    "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+    "publishedAt": "2026-12-12T12:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/",
+    "source": "bitcoincom-de",
+    "title": "OKX-Chef: Kein einziger Fonds hat in 13 Jahren Bitcoin geschlagen",
+    "url": "https://news.bitcoin.com/de/opinion-and-analysis/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/",
+    "summary": "Star Xu, Gründer und CEO der Kryptobörse OKX, sagt, das einfache Halten von Bitcoin habe mehr gebracht als jeder Investmentfonds,…",
+    "publishedAt": "2026-12-12T12:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "source": "arstechnica",
+    "title": "For sale: Custom space program, ready to launch",
+    "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+    "publishedAt": "2026-12-12T12:11:14.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "6ef8e7a7-37ca-4677-ae57-76dec6e21fd8",
+    "source": "ftcompanies",
+    "title": "Hundreds injured as Serbian arms factory rocked by explosions",
+    "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+    "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+    "publishedAt": "2026-12-12T12:09:52.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1135927 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Everything Went Right For Nuclear In 2026... Except The Stocks",
+    "url": "https://www.zerohedge.com/energy/everything-went-right-nuclear-2026-except-stocks",
+    "summary": "Everything Went Right For Nuclear In 2026... Except The Stocks\n\n            \nBack in October we put the state of the nuclear renaissance in one line: \"the customers have never been bigger, and the shareholders have never been more nervous\". Two months and one blue wave later, Goldman and Barclays have each closed the books on the year, and, well, the shareholders were right to be nervous.\nStart with the scoreboard. In the December edition of its Global Reactor Tracker, Goldman's Brian Lee reports that the bank's four nuclear names (Standard Nuclear, Uranium Energy, NuScale and Oklo) were down an average of 49% YTD as of December 3, while the S&P 500 rose 8%. Every one of them is in the red: NuScale (SMR) is down 72%, Oklo (OKLO) 68% and Uranium Energy (UEC) 45%, and Standard Nuclear (STDN) has lost 34% since its first trading price in July. The really painful part is how the year started. SMR and OKLO were each up more than 40% in January, and UEC was at one point more than 70% above its year-end level.\n\nBarclays found the same pattern across the whole value chain in a cross-asset report with a title that probably sums up the year better than we can: \"De-rated, not derailed\". The Vettafi Nuclear Renaissance Index (NUKZX) was down roughly 12% YTD as of mid-November, behind both global equities and the energy sector. Some perspective helps, though: the same index is still up about 120% since the start of 2024.\n\nA Tale Of Two Nuclear Markets\nThe odd part is that the thing all these companies sell, or eventually hope to sell, had a fine year. Goldman's data show the long-term uranium price rose from $86/lb at the end of 2025 to $98/lb in November, up about 14%, and it went up almost every month: $90 in March, $94 in June, $96 in August, $98 in November. Spot rose about 10% to roughly $90/lb, and the 3-year and 5-year forwards climbed to $108 and $118. As we pointed out in \"The Uranium Bullwhip\" (Nov 29), ~$90 spot is almost exactly where Brian Lee said it would end the year back in December 2025, when spot was in the mid-$70s. Not bad.\n\nSo nuclear power, and nuclear fuel, did fine. Nuclear stocks didn't. We flagged this disconnect as it was happening, when a week of nothing but good news coincided with the group sliding to new lows:\n\n\nNuclear Stocks Decouple Further From Positive Headlines As Goldman Makes The Case For Reactor Fuel Fabricators https://t.co/LZCyBcZGOC\n— zerohedge (@zerohedge) November 23, 2026\n\n\nClosest To Cash Flow Wins\nBarclays' segment breakdown shows where the damage landed. Capital goods and equipment, 24 names and 44% of the index, eked out a weighted 4.0% gain, led by Canadian builder Aecon (+79%). Utilities and operators slipped 1.0%. Uranium miners and fuel processors lost 37.5%, and SMR and advanced reactor developers lost 62.6%, with Deep Fission down 87% from its June IPO price. Put differently, the further a company is from actual revenue, the worse 2026 went.\n\nAnd the valuations caught up. Capital goods names started the year at almost 15x forward EV/EBITDA and are now around 11.5x, below their ~12x five-year average. Barclays' sustainable investing team, led by Jordan Isvy, blames two things:\n\nIn our view, AI beta and duration drove the de-rating, rather than a reversal in the renaissance. Many nuclear stocks entered 2026 trading at multiples above historical averages, which have since compressed (Figure 4). We think this is the product of the market moving from rewarding theme exposure to visible cash flows. Companies with contracted, regulated or order-backed revenues have generally held up, while those whose value depends on longer-term milestones have underperformed (Figure 5).\n\nTranslation: anything priced on the promise of a 2030s reactor fleet got hit twice, once when AI stocks rolled over and again when higher rates pushed up the discount rate on cash flows a decade away. Anything with a contract, a regulated return or an order book held up.\nUranium Miners Trade Like AI Stocks\nMiners are where the disconnect looks most absurd. By Barclays' count, Cameco (CCJ) is down 27% YTD as of November 27, 34 points behind the S&P 500, and the two big uranium miner ETFs (URA, URNM) are down about 32%. The Nymex uranium swap contract is up 5% over the same stretch. Barclays' metals and mining team (Richard Garchitorena) put it this way:\n\nWe note that the largest uranium miners globally sell very little into the spot market, with ~70% of uranium volumes sold being under LT contracts which have embedded in them floor and ceiling prices, with only ~30% reflected in spot futures contracts or industry trade estimates. As such, we attribute the recent sell-off in the equities as sentiment driven, which has been impacted by a number of factors in recent months including AI data centre backlash in the US, the Democrat sweep of the House and the Senate, and implications for the timeline for new energy sources given a potential delay in data centre build-out.\n\nDiversification at its finest: uranium miners fell along with the reactor developers they hope to supply (down ~63%), not with the equipment makers serving the reactors that actually run today (up 4%). Barclays also points out that long-term contracts cut both ways. Their ceilings capped Cameco's average realized price, which rose just 10% y/y in the first nine months to $66.64/lb against a 22% jump in the average spot price. And the bank is blunt that Cameco's run over the past two years came from multiple expansion rather than earnings. Its forward EV/EBITDA peaked at roughly 43x early this year against a 10-year average of 22.8x. It is now back below that average.\n\nAs for the commodity itself, regular readers know we have a more complicated view of how much of the strength rests on Beijing's stockpiling:\n\n\nThe Uranium Bullwhip: Strip Out China's Hoarding And Yellowcake Is A $65 Commodity https://t.co/caFhx0zRtr\n— zerohedge (@zerohedge) November 29, 2026\n\n\nThe shorts noticed too. Goldman's days-to-cover data show short interest rising across its coverage this year: UEC from 4.3 days to 6.2, NuScale from 1.8 to 2.9 and Oklo from 2.0 to 3.0. Standard Nuclear went from 1.0 day at its first reading in July to 8.6, with a spike to 16.4 days in October, which is a lot of conviction for a stock that had only traded for three months.\nPrice Targets Follow Price\nGoldman's Monday note cut targets across the board: Oklo to $25 (from $30), Uranium Energy to $10 (from $12) and Standard Nuclear to $13 (from $15). NuScale stays at $4. Mostly that's lower comparable multiples, and in Oklo's case lower DCF growth assumptions too. Here is Goldman's own summary: \"Overall, losses spanned our coverage universe but were most pronounced among reactor developers.\" The bank's target-price history makes for a fun chart. Oklo's target was $117 in September 2025. NuScale's was $31 in August 2025.\n\nAt this rate the targets will catch up with the stocks right around the time the stocks stop falling. Barclays still rates Oklo and Standard Nuclear Overweight, but its clean tech analyst Christine Cho describes the whole group (SMR developers, Centrus (LEU) and Standard Nuclear) as a levered, long-duration way to trade AI power demand. Most of these technologies won't scale until the early-to-mid 2030s, so rates matter as much as anything the companies do, and the group has struggled to land firm contracts. She isn't holding her breath on stock-specific fixes: \"While these company-specific catalysts may help stop the bleeding, a real turnaround is going to have be driven by a broader AI-power rally and interest-rate reductions.\"\nMeanwhile, In The Physical World...\nFor all the carnage on screens, 2026 was a decent year for actual nuclear power. Global generation hit a record 2,703 TWh in 2025, up 1%, according to Barclays, but China (+8%) did almost all the growing. Outside China, generation is still around 1990s levels, because new capacity has merely offset retirements.\n\nGoldman's tracker shows China with 42 reactors under construction, more than the next five countries combined. By our count of Goldman's 2026 log, nine of the 14 construction starts this year were Chinese, including San'ao 4 and Taishan 3 in November alone, and so were five of the seven grid connections. Permanent shutdowns so far: zero. As we wrote last month, Asia is building 73% of the world's new nuclear capacity (Nov 17).\n\nChina Builds, The West Pays Tuition\nWhy does China build so fast? Barclays' answer: standardized designs and serial construction. China, Korea and Russia kept building while the West took a few decades off, so they kept the supply chains and skills. Barclays has a neat apples-to-apples comparison:\n\nThe gap is starkest for identical designs: on 2020 NEA estimates (before later overruns), the AP1000 cost nearly three times more at Vogtle (US) than at Sanmen (China), as did the EPR at Flamanville (France) compared with Taishan (China).\n\nFor the record, Vogtle 3 & 4 were supposed to cost $14BN and take about eight years. They ran ~$21BN (~150%) over budget and about seven years late, per Barclays' utilities team, which adds that nearly every cause (bespoke designs, a thin supply chain, rework, permitting, compounding financing costs) is still around today. In other words, the West forgot how to build reactors and is now paying tuition to relearn.\nThe West Extends Instead\nSo most of the new Western megawatts this decade will come from reactors that already exist. Around 60% of US nuclear capacity already runs under long-term operation licenses, and six restarts accounted for the entire net increase in operating reactors worldwide in the year to mid-2026. In the US, Holtec's Palisades (~800MW) and Constellation's Crane Clean Energy Center (the former Three Mile Island Unit 1, ~835MW) are targeting a return in 2027-28, and NextEra's Duane Arnold (~615MW) in 2029. On uprates, Constellation alone is adding ~1.2GW for $4.3BN, and Barclays' credit team says the NRC expects ~2.4GW of uprate applications through 2032.\n\nThat's also where the economics work best, according to Barclays: power from life-extended reactors costs around $30/MWh, and Ontario's Darlington refurbishment finished four months early and C$150MN under budget. Which explains why Washington's money went there first. The DOE offered conditional loans of $5BN to Constellation (CEG), at just 37.5bps over Treasuries, and $4.2BN to Vistra (VST) for uprates, and it handed out $2.7BN to rebuild domestic enrichment. The first federal money for big new reactors, up to $17.5BN of conditional support for AP1000 long-lead parts, arrived only this year.\nHyperscalers Became Nuclear's Bankers\nAs Barclays puts it, \"Hyperscalers have moved from procuring nuclear power to backing projects.\" In 2026, nuclear deals moved from one plant at a time (Microsoft's 2024 Three Mile Island PPA) to whole portfolios:\n\nMeta: 20-year PPAs with Vistra for more than 2.6GW, support for up to eight TerraPower Natrium units, and a planned 1.2GW campus with Oklo.\nGoogle: ~3.6GW of agreements with Constellation, including 890MW of uprates across 11 reactors (the largest corporate nuclear deal to date), plus a 507MW deal with Fortum in Finland, its first nuclear PPA outside the US.\nAmazon: funding development work for up to 960MW of X-energy reactors with AEP.\n\nNone of that saved the power producers' stocks. Constellation has signed ~4.5GW of nuclear PPAs in recent quarters and gets a premium multiple for it (9.8x 2029 EV/EBITDA vs an 8.7x IPP average), yet it's down 36% YTD. Vistra is down 27% and Talen (TLN) 11%, on AI fears, slower-than-hoped contracting and PJM policy uncertainty. Regulated utilities with nuclear on the side did better: Dominion (D) is up 15% and NextEra (NEE) 6%, though Barclays credits that to their merger proceeding more than their reactors.\n\nPrivate money kept flowing, but picked its spots. Fission start-ups raised a record $2.5BN in 2025 and another $0.5BN in the first quarter of this year, including Valar Atomics' $1BN Series B, and X-energy's ~$1BN April IPO priced above its range. Further down the quality curve, Deep Fission raised $40MN against a $157MN target, Standard Nuclear slashed its IPO by more than half (Jul 15) and Holtec postponed its listing altogether.\n\nPermitting had a banner year too. TerraPower started building Natrium in Wyoming in April. TVA's BWRX-300 and Dow's four X-energy Xe-100s at Seadrift got construction permits, the latter the first US permit for a high-temperature gas reactor in nearly 60 years. Oklo's Groves test reactor was cleared for unrestricted operations, and Radiant won DOE's first full-power microreactor approval (Nov 1) and last week got startup authorization at Idaho National Lab. Delivery, however, is another matter. Ontario's BWRX-300 at Darlington, the G7's first SMR actually under construction, will now miss both its C$7.7BN budget and its October 2030 start date.\nTheme Out, Cash Flow In\nBarclays built its whole report around the dispersion across the nuclear complex, and the 2026 scoreboard shows why. The thesis survived: governments wrote checks, regulators moved faster, hyperscalers signed up for gigawatts and term uranium hit new highs. The valuations didn't. Equipment makers servicing 40-year-old reactors beat the companies promising new ones, which tells you the market has stopped paying for PowerPoints and started asking for contracts.\nWhich is exactly the bar both banks set for next year. With a Democratic House and Senate arriving in January, Engie's Belgian deadline on Friday and EDF's first EPR2 investment decision due before year-end, we look at what Goldman and Barclays need to see in 2027 in Part 2.\nMuch more in the full Goldman \"Nuclear Nuggets: Global reactor tracker - 2027 Key Themes in Focus\" and Barclays \"Nuclear Renaissance: De-rated, not derailed\" reports, available to pro subs.\n\n      Tyler Durden\nSat, 12/12/2026 - 07:05",
+    "publishedAt": "2026-12-12T12:05:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004136141",
+    "source": "wsj-world",
+    "title": "Vance Warns of ‘Revolution’ if GOP Rejects Populism",
+    "url": "https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews",
+    "summary": "Plus, the bitter battle over Nick Reiner’s $1.5 million trust fund, and a make-or-break winter for Vail Resorts.",
+    "publishedAt": "2026-12-12T12:02:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+    "source": "cointelegraph",
+    "title": "Coinbase-Chef Armstrong: Krypto wird bevorzugte Währung der KI",
+    "url": "https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "summary": "Krypto basiert auf mathematischen Beweisen und Garantien, die Fiatwährungen nicht bieten können, sagte er.",
+    "publishedAt": "2026-12-12T12:02:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "108561549",
+    "source": "cnbc-top",
+    "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+    "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+    "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+    "publishedAt": "2026-12-12T12:00:01.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108569204",
+    "source": "cnbc-top",
+    "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+    "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+    "publishedAt": "2026-12-12T12:00:01.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "108569287",
+    "source": "cnbc-top",
+    "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+    "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+    "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+    "publishedAt": "2026-12-12T12:00:01.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.theverge.com/?p=1055263",
+    "source": "theverge",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+    "publishedAt": "2026-12-12T12:00:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5077",
+    "source": "cybersecurity",
+    "title": "CVE-2026-109470: Kritische Schwachstelle im Remote Desktop Client ermöglicht Codeausführung",
+    "url": "https://cybersecurity-news.de/cve-2026-109470-remote-desktop-client-codeausfuehrung/",
+    "summary": "Kurzfassung Mit CVE-2026-109470 ist eine kritische Schwachstelle im Remote Desktop Client bekannt geworden, die eine nicht autorisierte Codeausführung über das Netzwerk ermöglicht. Der Schweregrad liegt bei CVSS 9.6 und damit […]",
+    "publishedAt": "2026-12-12T11:55:16.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "1135949 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Immigrant Groups Sue To Stop IRS From Asking Taxpayers If They're US Citizens",
+    "url": "https://www.zerohedge.com/political/immigrant-groups-sue-stop-irs-asking-taxpayers-if-theyre-us-citizens",
+    "summary": "Immigrant Groups Sue To Stop IRS From Asking Taxpayers If They're US Citizens\n\n            \nAuthored by AG News Staff via American Greatness,\nFour immigrant advocacy and tax assistance organizations have filed suit against the IRS and the Treasury Department in an effort to strip a new citizenship question from next year's personal income tax forms, Politico reported.\n\nThe plaintiffs are the League of United Latin American Citizens, UpValley Family Centers of Napa County, the Cambridge Economic Opportunity Committee, and La Colaborativa. They brought the case Wednesday in the U.S. District Court for the District of Columbia, asking the court to order the question removed. The IRS signed off on the question on Dec. 4.\nThe question is slated to appear on Form 1040, the main return individual Americans use to file their taxes. It reads: \"At the time you file your return, are you, and your spouse if filing jointly, a U.S. citizen, U.S. national, or an alien lawfully authorized to work in the U.S.?\"\nThe groups are represented by the litigation arm of Public Citizen, a consumer advocacy and government watchdog organization. Among their claims, they argue the question is \"arbitrary and capricious\" because the IRS did not sufficiently explain why it needs the information.\nAccording to the complaint, the IRS already relies on Social Security numbers and related records to decide who qualifies for tax credits and deductions. For the handful of tax benefits limited to filers with Social Security numbers issued to people legally allowed to work in the country, such as the child tax credit and the new deductions for tips and overtime, the lawsuit says Congress spelled out the \"type of social security number the filer must have to claim the benefit\" instead of requiring taxpayers to state their citizenship.\nThe plaintiffs further contend the agency overstepped its legal authority by asking about immigration status for reasons unrelated to collecting taxes.\n\"Congress has tasked the IRS with a very specific mission: it's to collect taxes, and Congress authorized the IRS to ask questions that are necessary to collect taxes,\" said Becca Steinberg, an attorney with Public Citizen Litigation Group. \"Congress did not give the IRS power to ask immigration-related questions or to do immigration enforcement, so the IRS cannot do that job.\"\n\n      Tyler Durden\nSat, 12/12/2026 - 06:30",
+    "publishedAt": "2026-12-12T11:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/",
+    "source": "bitcoincom-de",
+    "title": "Fed erhöht, Bitcoin fällt unter 46.000 Dollar: Analysten warnen vor mehr",
+    "url": "https://news.bitcoin.com/de/market-updates/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/",
+    "summary": "Bitcoin fiel am Freitag unter die Marke von 46.000 Dollar (42.640 Euro) und erreichte ein Tagestief von 45.620 Dollar (42.290…",
+    "publishedAt": "2026-12-12T11:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "7254fceddfd4eff080f83902fa7536afef487ee983ccc3236477fc593a8f2d5f",
+    "source": "hackernews",
+    "title": "Majority of proposed data centres in Texas do not have customers",
+    "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T11:27:47.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5065",
+    "source": "cybersecurity",
+    "title": "CVE-2026-100284: Kritische Root-Command-Injection in Western Digital My Cloud OS 3",
+    "url": "https://cybersecurity-news.de/cve-2026-100284-western-digital-my-cloud-os-3-command-injection/",
+    "summary": "Kurzfassung In Western Digital My Cloud OS 3 steckt mit CVE-2026-100284 eine kritische Schwachstelle zur Betriebssystembefehlsausführung über das Netzwerk. Der CVSS-Basiswert liegt bei 9.3 und damit im kritischen Bereich. Angreifer […]",
+    "publishedAt": "2026-12-12T11:15:02.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "f0e20b05-819b-4aae-bb88-bfa0ab69d0b0",
+    "source": "ftworld",
+    "title": "Meloni scuppers extension of EU carbon trading system ",
+    "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
+    "summary": "Italian prime minister among opponents of extending the cap-and-trade system",
+    "publishedAt": "2026-12-12T11:14:31.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216311.html",
+    "source": "golem",
+    "title": "CD Projekt Red: Ich finde Lady Gaga in The Witcher 4 eher gaga als gut",
+    "url": "https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html",
+    "summary": "Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. (The Witcher 4, Rollenspiel)",
+    "publishedAt": "2026-12-12T11:12:02.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5067",
+    "source": "cybersecurity",
+    "title": "Kritische RCE in Devman OpenCart Google Marketing Tools: CVE-2026-126961 bedroht Shops",
+    "url": "https://cybersecurity-news.de/cve-2026-126961-devman-opencart-google-marketing-tools-rce/",
+    "summary": "Kurzfassung In der Erweiterung Devman OpenCart Google Marketing Tools steckt mit CVE-2026-126961 eine kritische Schwachstelle zur Remote-Code-Ausführung. Der CVSS-Basiswert liegt bei 9.8 und beschreibt eine technisch sehr schwere Lücke, die […]",
+    "publishedAt": "2026-12-12T11:07:51.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "108568607",
+    "source": "cnbc-top",
+    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+    "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+    "publishedAt": "2026-12-12T11:05:01.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "source": "arstechnica",
+    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+    "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "summary": "95,000 pages: A transcription odyssey.",
+    "publishedAt": "2026-12-12T11:00:57.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "19f763aa-bb30-4702-baed-3a87fabbf023",
+    "source": "ftcompanies",
+    "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
+    "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+    "summary": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1f100a85-7a43-4a9e-a6df-5ba83772e735",
+    "source": "ftcompanies",
+    "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+    "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+    "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "803f3efd-4f08-4359-9873-9de1b17a869b",
+    "source": "ftcompanies",
+    "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+    "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+    "summary": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "b8a8239e-0deb-4723-98f7-5a9ef1860a07",
+    "source": "ftworld",
+    "title": "A Club Med for nationalists",
+    "url": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07?syn-25a6b1a6=1",
+    "summary": "Beneath a veneer of nationalist fellow-feeling, Marine Le Pen and Giorgia Meloni would be diametrically opposed on key EU issues",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "WP-WSJ-0004131320",
+    "source": "wsj-world",
+    "title": "News Quiz for Dec. 12, 2026",
+    "url": "https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=rss_worldnews",
+    "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz.",
+    "publishedAt": "2026-12-12T11:00:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5045",
+    "source": "cybersecurity",
+    "title": "HikCentral Professional: Kritische Schwachstellen CVE-2026-57591 und CVE-2026-57592 gefährden Admin-Zugriff",
+    "url": "https://cybersecurity-news.de/hikcentral-professional-cve-2026-57591-cve-2026-57592/",
+    "summary": "Kurzfassung HikCentral Professional ist von inzwischen drei kritischen Schwachstellen betroffen: CVE-2026-57591, CVE-2026-57592 und CVE-2026-57593. CVE-2026-57591 und CVE-2026-57592 werden mit CVSS 9.1, kritisch bewertet; eine Lücke ermöglicht Befehlsausführung nach Anmeldung, die […]",
+    "publishedAt": "2026-12-12T10:54:21.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "thehackernews",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+    "publishedAt": "2026-12-12T10:53:27.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "1135898 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Another Food Disaster For The World: Lab Tests Show Fiber-Optic Microparticles Detected In Ukrainian Flour ",
+    "url": "https://www.zerohedge.com/food/another-food-disaster-world-lab-tests-show-fiber-optic-microparticles-detected-ukrainian-flour",
+    "summary": "Another Food Disaster For The World: Lab Tests Show Fiber-Optic Microparticles Detected In Ukrainian Flour \n\n            \nUkraine, known as \"Europe's breadbasket,\" exports wheat to countries across Africa, Asia, the Middle East, and Europe. But nearly five years into Russia's full-scale invasion, reports of fiber-optic microparticles in flour made from wheat grown on the frontline are raising alarms about a tainted food supply. \n\nA new report from media outlet The New Voice of Ukraine (funded by US taxpayers, according to a RealClearInvestigations report) cites new laboratory tests that \"detected tiny fiber-optic fragments in flour made from wheat harvested in frontline areas of Ukraine's Kharkiv Oblast.\"\n\"I spoke with farmers. They said that after harvesting wheat and making flour, an analysis found fiber, meaning tiny particles. This is our grain, but it was sold to central Ukrainian oblasts. This is already a question of the environment and our health. Frontline areas are actively harvesting crops. We know this is dangerous, but we do it anyway, and our farmers are working heroically. But there is also a side effect,\" said Oleksandr Hololobov, head of the Malodanylivka community, who was quoted by another local outlet called Dumka.\nThe new findings come as fiber-optic FPV drones have become common on the frontlines, used by both Ukraine and Russia because they're hard to jam. \nUkraine's National Guard commander said in September that fiber-optic systems accounted for 70% of his force's drone use.\nThe byproduct of Ukrainian or Russian fiber-optic drone use is miles and miles of tiny fiber-optic cables blanketing fields and towns, as shown in this recent image.\n\n\nPlay stupid games \nWin stupid prizes https://t.co/GTNacpIpCA pic.twitter.com/YiSQ8eijkC\n— bu/ac (@buperac) December 11, 2026\n\n\n\nThe web of war. \nThousands of kilometers of fiber-optic cables have covered the front line.\nThey remain after FPV drone flights, forming a real web in the fields, in forest belts, and along the roads. pic.twitter.com/xvMz5lfqFH\n— Slava 🇺🇦 (@Heroiam_Slava) December 8, 2026\n\n\nOptical fiber typically consists of a silica-glass core and cladding surrounded by a protective polymer coating. This could be harmful in the long run for those who ingest wheat containing fiber-optic microparticles, potentially affecting the digestive tract.\nThe other issue is that Ukraine exports its wheat mainly to North Africa, Asia, the Middle East, and Europe. These new findings should raise alarm bells for traders buying grain from Ukraine's front lines.\n\n      Tyler Durden\nSat, 12/12/2026 - 05:45",
+    "publishedAt": "2026-12-12T10:45:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "1044326e96f968460e486fa12edd4ed4278408521996f21b1a97f02a6261d496",
+    "source": "hackernews",
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "url": "https://github.com/plainprince/pwb",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T10:35:10.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "9555e029-538c-4432-804c-6e8c87da1996",
+    "source": "ftmarkets",
+    "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+    "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+    "summary": "The high correlation overshadows other parts of the investment story",
+    "publishedAt": "2026-12-12T10:30:06.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/",
+    "source": "bitcoincom-de",
+    "title": "Saylors Bitcoin-Firma ist an der Börse weniger wert als ihre Bitcoin",
+    "url": "https://news.bitcoin.com/de/featured/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/",
+    "summary": "Michael Saylors Firma Strategy hat damit geworben, dass ihre Vorzugsaktie STRC inzwischen im Schnitt täglich für 245 Millionen Dollar (227…",
+    "publishedAt": "2026-12-12T10:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216310.html",
+    "source": "golem",
+    "title": "GPT-6.3 Astra: Astra h�rt zu und denkt l�nger nach",
+    "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
+    "summary": "OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (OpenAI, KI)",
+    "publishedAt": "2026-12-12T10:29:02.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "7820db637437427257383748de79b199d51bab8db98c6008deef54c5180ee66c",
+    "source": "hackernews",
+    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T10:20:18.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "efb32bc22f7d498b068d71e72eb3cad105c8037d4c0a8519b2daaec45a207b25",
+    "source": "hackernews",
+    "title": "One-shot fifteen minute game creation as an AI benchmark",
+    "url": "https://news.ycombinator.com/item?id=50864361",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T10:19:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
+    "source": "hackernews",
+    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T10:14:16.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": "thehackernews",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+    "publishedAt": "2026-12-12T10:10:06.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5055",
+    "source": "cybersecurity",
+    "title": "Microsoft-Developer-Tools: Mehrere kritische Schwachstellen gefährden Entwicklerumgebungen",
+    "url": "https://cybersecurity-news.de/microsoft-developer-tools-mehrere-kritische-schwachstellen/",
+    "summary": "Kurzfassung Microsoft-Entwicklerwerkzeuge sind von mehreren Schwachstellen betroffen, die je nach Angriffspfad Sicherheitsmechanismen umgehen, Berechtigungen ausweiten, vertrauliche Daten offenlegen, Dienste stören oder Schadcode ausführen können. Die Meldung stuft die Lage als […]",
+    "publishedAt": "2026-12-12T10:08:35.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5059",
+    "source": "cybersecurity",
+    "title": "Malcolm: Drei kritische Schwachstellen ermöglichen SSRF, Token-Leak und Auth-Bypass",
+    "url": "https://cybersecurity-news.de/malcolm-drei-kritische-schwachstellen-ssrf-token-leak-auth-bypass/",
+    "summary": "Kurzfassung In Malcolm sind drei zusammenhängende kritische Schwachstellen bekannt geworden: CVE-2026-129519, CVE-2026-133559 und CVE-2026-133567. Besonders relevant ist die Kombination aus SSRF, möglichem Abfluss von Anmeldedaten und einem Authentifizierungs-Bypass; die höchste […]",
+    "publishedAt": "2026-12-12T10:02:24.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "1135933 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Top Polish Media Reported That Article 5 Isn't As Ironclad As Many Thought",
+    "url": "https://www.zerohedge.com/geopolitical/top-polish-media-reported-article-5-isnt-ironclad-many-thought",
+    "summary": "Top Polish Media Reported That Article 5 Isn't As Ironclad As Many Thought\n\n            \nAuthored by Andrew Korybko via Substack,\nPoland and the Baltic States would obviously dislike discovering that Article 5 isn't as ironclad as they thought if that's truly the case, but that might be precisely what's needed to bring them to the table with Russia, thus functioning as an indirect form of coercion in getting them to do so.\n\nWirtualna Polska (WP) reported that NATO signaled to Poland and the Baltic States that \"Neutralizing threats below the threshold of war is the responsibility of individual NATO member states.\" Sabotage and Russian violations of Polish airspace, the latest of which NATO chief Mark Rutte said that he's still unsure whether it was deliberate like liberal Prime Minister Donald Tusk claimed, fall within their ambit. This was in response to two interconnected developments stemming from the aforesaid incident.\nThe first is Poland's request for NATO support for intercepting Russian aerial munitions over Ukrainian airspace while the second came shortly thereafter upon Chief of the General Staff Wiesław Kukuła requesting more anti-air support from NATO for defending the airspace within Poland's eastern border. The second was conveyed through a classified letter to his NATO counterparts which WP reported that Poland suspects was leaked by Germany.\nAccording to them, Germany doesn't want to escalate against Russia ahead of spring, when it expects genuine talks on ending the conflict to begin. While that might be what their sources believe, it's incongruent with the report that Germany will deploy official cyberwarfare and drone warfare specialists to Ukraine at the start of next year, which is an unprecedented escalation by a NATO member. Be that as it may, some Poles always suspect Germany of colluding with Russia, which was touched upon here.\nMoving along, WP reported that \"coalitions of the willing\" that are assembled within NATO to respond to alleged Russian hybrid provocations \"will not have full NATO military support in their actions\". They cited a source to claim that only an \"incursion\" by uniformed Russian troops would trigger Article 5. NATO hasn't confirmed that and might never do so, but WP and journalist Zbigniew Parafianowicz who reported on all of this for them are reliable, so there might be some truth to Article 5's limits.\nWhat this means is that Article 5 isn't as ironclad as many thought. NATO as a whole isn't willing to risk war with Russia in response to alleged hybrid provocations, let alone on its own initiative by intercepting Russian aerial munitions over Ukraine like Poland requested that the bloc does. This shouldn't be interpreted as implying that Russia will ramp up its alleged hybrid provocations against Poland like WP fears, but as a sign that NATO as a whole is becoming flexible in compromising with Russia on security.\nIt was just assessed here that Russia needs to receive such signals in order to agree to begin talks with the Europeans over the post-war security architecture otherwise they'd be a waste of time. If WP's report is true, and the part about Article 5's informal limits does indeed seem to be, then the US might gently nudge European NATO in the direction of considering the five-step Baltic de-escalation deal with Russia that was proposed here. Focused talks on its implementation could then begin without delay.\nPoland and the Baltic States would obviously dislike discovering that Article 5 isn't as ironclad as they thought if that's truly the case, but that might be precisely what's needed to bring them to the table with Russia, thus functioning as an indirect form of coercion in getting them to do so. Without mutual military compromises between the countries along NATO's Eastern Flank and Russia, the post-war security architecture will remain tense and prone to war, which isn't in anyone's objective interests.\n\n      Tyler Durden\nSat, 12/12/2026 - 05:00",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5053",
+    "source": "cybersecurity",
+    "title": "CVE-2026-77039: Kritische Schwachstelle ermöglicht Session-Übernahme über Web-Management",
+    "url": "https://cybersecurity-news.de/cve-2026-77039-session-uebernahme-web-management/",
+    "summary": "Kurzfassung CVE-2026-77039 beschreibt eine kritische Schwachstelle in einer Web-Management-Oberfläche: Session-Cookies werden ohne das Secure-Attribut gesetzt. Dadurch kann ein nicht authentifizierter Angreifer in einer Man-in-the-Middle-Position ein Sitzungs-Cookie aus unverschlüsseltem HTTP-Verkehr abfangen […]",
+    "publishedAt": "2026-12-12T09:55:56.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5057",
+    "source": "cybersecurity",
+    "title": "Cisco Secure Email Gateway: Kritische Code-Injection in Anti-Spam-Engine wird bereits ausgenutzt",
+    "url": "https://cybersecurity-news.de/cisco-secure-email-gateway-kritische-code-injection-anti-spam-engine/",
+    "summary": "Kurzfassung Cisco hat am 9. Dezember 2026 eine kritische Schwachstelle in der Anti-Spam-Engine von Cisco Secure Email Gateway behoben. Ein nicht authentifizierter Angreifer kann durch eine präparierte E-Mail beliebigen Code […]",
+    "publishedAt": "2026-12-12T09:47:02.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5063",
+    "source": "cybersecurity",
+    "title": "CVE-2026-129747: Kritische Ignition-Schwachstelle erlaubt Zugriff ohne Passwort",
+    "url": "https://cybersecurity-news.de/cve-2026-129747-ignition-leeres-admin-passwort/",
+    "summary": "Kurzfassung CVE-2026-129747 betrifft Ignition und beschreibt ein besonders riskantes Fehlverhalten: Ein Datenbankkonto mit Administratorrechten ist mit leerem Passwort erreichbar. Die Schwachstelle ist mit CVSS 9.3 als kritisch eingestuft und erlaubt […]",
+    "publishedAt": "2026-12-12T09:45:10.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "thehackernews",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+    "publishedAt": "2026-12-12T09:44:28.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://cybersecurity-news.de/?p=5050",
+    "source": "cybersecurity",
+    "title": "Kritische Lücken in Diamond Key Omega 5000: Unbefugter Zugriff und Befehlsausführung möglich",
+    "url": "https://cybersecurity-news.de/diamond-key-omega-5000-cve-2026-76636-cve-2026-76638/",
+    "summary": "Kurzfassung Diamond Key International Omega 5000 ist von zwei kritischen Schwachstellen betroffen: CVE-2026-76636 und CVE-2026-76638. Besonders gravierend ist CVE-2026-76636 mit CVSS 9.3, kritisch; die Lücke erlaubt Angriffe über das Netzwerk […]",
+    "publishedAt": "2026-12-12T09:44:07.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security"
+    ]
+  },
+  {
+    "id": "https://news.bitcoin.com/de/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/",
+    "source": "bitcoincom-de",
+    "title": "Ledger bestätigt Taproot-Lücke: Nutzer sollen Bitcoin sofort umziehen",
+    "url": "https://news.bitcoin.com/de/security/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/",
+    "summary": "Die Sicherheitslücke betrifft nur Kunden, die ältere Versionen der Bitcoin-App von Ledger mit Taproot-Adressen genutzt und von diesen Adressen sehr…",
+    "publishedAt": "2026-12-12T09:30:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "bitcoin"
+    ]
+  },
+  {
+    "id": "1135972 at https://www.zerohedge.com",
+    "source": "zerohedge",
+    "title": "Europe's Beijing Pilgrimage: Three Envoys In Four Days Go Looking For A Seat At The Table (And A Smaller Bill)",
+    "url": "https://www.zerohedge.com/markets/europes-beijing-pilgrimage-three-envoys-four-days-go-looking-seat-table-and-smaller-bill",
+    "summary": "Europe's Beijing Pilgrimage: Three Envoys In Four Days Go Looking For A Seat At The Table (And A Smaller Bill)\n\n            \nFor most of 2026, Europe's China policy fit on a sticky note: complain about the trade deficit, threaten tariffs, repeat. This week Europe added a step: get on a plane to Beijing.\nIn the space of four days, Germany's foreign minister Johann Wadephul held talks in Beijing on Monday, Poland's prime minister Donald Tusk followed on Tuesday with more than 40 business leaders in tow, and France's foreign minister Jean-Noël Barrot began his own visit on Thursday. According to the SCMP, analysts read the flurry as Europe wrestling with two anxieties at once: a trade gap with China that keeps getting wider, and the risk of being sidelined on Ukraine while Washington and Moscow deal with Beijing directly ahead of next week's G20 summit in Miami. All three capitals, the SCMP adds, are testing whether engagement can deliver what Europe needs at a time when it has virtually no leverage.\n\n\"This is pragmatic engagement, not a thaw,\" said James Downes, director of the Europe-Asia programme at the US-based Centre for Explanatory Research and Scientific Prediction. \"The EU wants to be heard before the G20, where the US and Chinese leaders are expected to meet.\"\n\nThen again, getting heard in Beijing is the easy part. The numbers show that Beijing has little reason to do much more than listen.\nWho Came, And What They Asked For\nBerlin went first. Wadephul and his Chinese counterpart Wang Yi held the ninth round of the China-Germany Strategic Dialogue on Diplomacy and Security on Monday, Dec 7, covering Ukraine, the Middle East and, of course, trade (Xinhua). Wadephul told reporters that the EU's deficit with China, which he put at roughly €1 billion a day, was unsustainable and that Brussels stood ready to defend its interests; he said he had prepared for the trip with EU trade chief Maroš Šefčovič (AFP). According to dpa, rare earths and other critical raw materials were also on his list. He also came away with the line Europe most wanted to hear: per the SCMP, he and Wang agreed that Europe has to be at the table in any negotiations over Europe's own future. Wang, for his part, offered to settle differences through dialogue, which is diplomatese for \"noted.\"\n\n\nChinese Foreign Minister Wang Yi and his German counterpart Johann Wadephul meet in Beijing on December 7. Photo: Xinhua\n\nWarsaw brought a sales team. Tusk landed on Monday for a three-day visit (the first official trip to China by a Polish premier since 2017, per Reuters) and met Xi Jinping at the Great Hall of the People on Tuesday. The delegation included Finance and Economy Minister Andrzej Domański, the agriculture minister and around 40 companies from IT, appliances, pharma, autos and agri-food, and it sat in on the first meeting of a new China-Poland Business Council (Global Times). The two sides signed three agreements, including one on agriculture, and Poland secured the return of direct flights to Beijing (Euronews), which LOT says will run up to four times a week. Xi, for his part, told Tusk that the differences between China and Europe are temporary and can be resolved through dialogue (TRT). Tusk sounded less convinced. \"I have no illusions,\" he told reporters after the meeting, adding that nobody wants a new EU-China tariff war and that rebalancing trade should not turn into a conflict (Reuters). He also raised Ukraine and reportedly carried a message from Zelensky to Xi.\nParis closed out the week. Barrot arrived Thursday for a two-day visit (Dec 10-11) at Wang Yi's invitation, with Beijing's foreign ministry promising in-depth talks on bilateral ties and the international situation. Translation: expect more of the same.\nSo that is three visits, an agriculture deal, a lit of frequent flyer miles and a great deal of dialogue. Meanwhile, the meter kept running.\nThe €1.2 Billion-A-Day Problem\nStart with the bill: according to Eurostat, the EU ran a €359.8 billion goods deficit with China in 2025, as exports to China fell 6.5% while imports rose 6.4%. 2026 is worse. Šefčovič said in October that the deficit had already hit almost €197 billion in the first half and warned that, at that pace, the EU could break the 2022 record of €397 billion; the third quarter alone added nearly €114 billion. Reuters reckons the full-year gap is on course to top €400 billion.\nOur own run through Eurostat's monthly data says the record already fell. On a rolling 12-month basis the EU's deficit with China hit €420 billion in September, above the €403 billion peak of November 2022, when the energy shock was inflating every import bill in Europe. September on its own was a €41.7 billion month, the largest on record. And the mix is about as one-sided as it gets: in the first nine months of 2026, EU imports from China rose 10.2% from a year earlier while EU exports to China fell 1.4%. In September, Europe imported €3.50 for every €1 it sold to China.\n\nWadephul's \"about €1 billion a day\" is, if anything, generous. Divide the January-September deficit by 273 days and Europe is running €1.19 billion a day in the red with China, up from roughly €400 million a day a decade ago. Back of the envelope: the four days of European visits this week coincided with about €4.8 billion of fresh deficit.\n\nChinese data tells the same story from the other end. China's November exports to the EU jumped 24.6% from a year earlier, and its surplus with the bloc widened to $34.8 billion from $33.4 billion in October (AFP), as the overall surplus for the first 11 months climbed to a record $1.16 trillion. As we noted on Wednesday, a good chunk of the headline growth in China's chip exports is price, not volume (\"Twice The Money, Same Chips\", Dec 9), but Europe's problem is a lot broader than chips.\nGoldman: Europe Is Where The Boxes Go\nGoldman's China economists (Andrew Tilton, Hui Shan) summed up November as \"largely as expected\": exports +30.2% y/y, imports +41.8%, and a $117.5 billion monthly surplus. The interesting part is where the goods went. On Goldman's seasonally adjusted numbers, Chinese exports edged lower in November to every major partner except the EU, the US and Africa, with the EU posting a 6.7% month-on-month jump (vs. 2.3% for the US). Meanwhile, China's imports from the EU rose just 8.4% y/y against exports to the EU of 24.6%. One country's \"pragmatic recalibration\" is another country's order book, and Goldman's breakdown told you where the boxes are going:\n\nAmong major DM economies, exports to the US rose 40.2% yoy in November, with a 2.3% sequential increase (mom sa, non-annualized), while exports to the EU increased 24.6% yoy, with a 6.7% sequential increase. Imports from the US remained solid at 42.8% yoy, while imports from the EU increased by 8.4% yoy. Trade surplus with the EU, the US, and ASEAN accounted for 94% of China's total trade surplus in November.\n\nNote the light blue EU line in Goldman's chart: indexed to 2019, Chinese exports to Europe just hit a new high, while shipments to the US are only just recovering from last year's tariff hole.\nAnd do not expect the flow to dry up if the AI trade cools. As we detailed last week, Goldman's Chelsea Song found that only about $100 billion of China's $1.2 trillion surplus is riding on the AI boom above its pre-AI trend; the rest is plain old Chinese manufacturing muscle (\"Big AI Flows, Small Footprint\", Dec 2). Her conclusion on where the surplus is headed is not great news for anyone running a deficit with Beijing:\n\nChina's trade surplus is likely to widen from 6.0% of GDP in 2026 to 6.3% in 2027 and 6.9% in 2028, supporting gradual CNY appreciation.\n\nPut differently, the surplus is going to keep growing and it has to land somewhere. With the US behind a tariff wall, the biggest open market left is Europe. Regular readers will recall that we flagged exactly this a year ago, when Beijing's surplus with Europe blew out to a record as Chinese exporters rerouted goods that could no longer get into the US (\"Things Are About To Snap\", Dec 8, 2025; \"China Blames Trump For Its Staggering $1.2 Trillion Trade Surplus Amid European Howls Of Outrage\", Jan 14, 2026). \n\n\nEurope gets China's sloppy tariff seconds: \nValue of China exports to EU now more than double its imports, as Chinese sellers divert goods facing levies in the US. Beijing trade surplus with Europe blows out to a record $300BN in 2025\nEuropean domestic manufacturing crushed\n— zerohedge (@zerohedge) December 12, 2025\n\n\nA year later, \"more than double\" has become three and a half times.\nBrussels Reaches For The Kill Switch\nEurope's diplomats were in Beijing asking nicely; its Commission was in Brussels sharpening knives. On Wednesday, Executive Vice-President Stéphane Séjourné and Šefčovič unveiled a three-part package: DiversifyEU, an instrument to identify and wind down high-risk dependence on single suppliers; faster trade defence procedures; and ReadyEU, the \"Rapid Enforcement Action and Deterrence Instrument\", a last-resort tool that would let the Commission hit back quickly at coercion or retaliation, including with curbs on foreign direct investment (Brussels Times). The press has already nicknamed it the \"kill switch.\" The Commission says the EU has some 260 trade defence measures in force protecting more than 700,000 jobs, and that new trade defence cases almost quadrupled this year.\nThat follows October's deal capping Chinese hybrid imports at 350,000 vehicles a year, well below the 800,000 expected this year, which took effect in early December (Al Jazeera), and Brussels has made clear it is looking at what comes next:\n\n\n*EU BEGINS ASSESSING ADDITIONAL SECTORS FOR CHINA TRADE QUOTAS\n— zerohedge (@zerohedge) October 15, 2026\n\n\nJPMorgan's Market Intelligence desk flagged the package the morning it dropped, noting that DiversifyEU would also allow the EU to subsidize companies that switch suppliers in strategic sectors such as semis, clean-tech, raw materials, chemicals and machinery. The desk thinks those sectors have room to run given light positioning on its books, with one caveat:\n\nEU protectionism back in focus, with the new trade defense proposal (ReadyEU) unveiled today.\nBeyond the trade response measures, Reuters reported on a new diversification tool (DiversifyEU) that would allow the EU to \"provide financial support for companies switching to alternative suppliers\", for products in strategically important sectors (incl. semis, clean-tech, raw materials, chemicals and machinery) that heavily depend on a single supplier country.\nBeyond the policy tailwind, these sectors have room for further upside given generally light (or cleaner) positioning on our books – but policy follow-through is key.\n\nWhich, if you have watched Brussels try to agree on anything China-related for the past three years, is probably the biggest caveat in the note. Warsaw, for one, backs EU unity on trade while doing its own deals on the side, per Reuters. Good cop, bad cop... same week.\nThe Table Europe Isn't At\nThe second anxiety is arguably the bigger one. Last month in Shenzhen, Trump, Xi and Putin held the first three-way summit among the leaders of the world's three largest nuclear powers, and walked away with a vague four-point \"Declaration Toward Peace\" (ZH, Nov 19). Europe was not in the room. In fact, as we reported ahead of the meeting, the Kremlin's Yuri Ushakov had just rebuffed Washington's push to bring the Europeans to the table on Ukraine:\n\n\nWhite House Confirms Unprecedented Trump-Xi-Putin Trilateral Summit: Nukes In, Ukraine Out https://t.co/et7mcC0D9v\n— zerohedge (@zerohedge) November 14, 2026\n\n\nNext comes Miami. The G20 meets on Dec 14-15 at Trump National Doral, and the sideline meeting between Trump and Xi, their fourth this year, is the main event (CSIS). According to the SCMP, Washington has spent months hollowing out the G20 agenda so the summit serves mainly as the setting for exactly that meeting (SCMP). The stakes for trade are real: the US-China truce expires on January 10, and an extension is widely expected to wait for Miami. Last month, Washington also proposed a 20% \"deal rate\" tariff on China and at least 15% on the EU (ZH, Nov 25), so the Europeans have tariff exposure on both flanks.\n\nRecent US tech controls and proposed Section 301 measures highlight the risk of further trade fragmentation, with the upcoming G20 and prospects for US-China trade truce key to watch\n\nWhich explains the timing of this week's pilgrimage. If the US and China are going to cut a deal on trade, and if Washington, Moscow and Beijing are going to shape the end of the war in Ukraine, Europe wants its views on file in Beijing before Xi lands in Florida. Wadephul got his line about Europe being at the table. Whether Beijing intends to pull up a chair is another matter.\nPragmatism With Nothing To Trade\nThe problem with \"pragmatic engagement\" is that pragmatism runs on leverage, and Europe has very little if any. Beijing's surplus with the bloc is growing, EU exports to China have fallen every year since 2022 and are down again in 2026 (as cheap Chinese imports decimate Europe's entire economy), and Europe still depends on China for rare earths, batteries and solar gear. Its main new weapon, ReadyEU, is still a proposal that the member states (including the ones flying to Beijing) have to agree on. China, meanwhile, can probably afford to be friendly: dialogue costs nothing, a few agriculture deals and direct flights cost very little (unless they are flying Etihad), and the containers keep moving west.\nMaybe the visits buy Europe a hearing in Miami. More likely, they buy a nice photo at the Great Hall of the People, plus roughly another €6 billion of deficit between now and the end of the G20. We'll check back after Xi and Trump are done at Doral.\n\n      Tyler Durden\nSat, 12/12/2026 - 04:15",
+    "publishedAt": "2026-12-12T09:15:00.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "macro"
+    ]
+  },
+  {
+    "id": "https://www.golem.de/2612/216289.html",
+    "source": "golem",
+    "title": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
+    "url": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html",
+    "summary": "20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Pr�fen wieder auf. Was von Agentic Coding �brig bleibt, wenn der L�rm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, KI)",
+    "publishedAt": "2026-12-12T09:00:01.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "1135964 at https://www.zerohedge.com",
     "source": "zerohedge",
     "title": "'Worse Than The Cold War': Medvedev Tells Visiting MEPs Russia Could Answer Mass Conventional Strikes With Nukes",
@@ -482,6 +1122,18 @@
       "macro",
       "bitcoin",
       "security",
+      "ai"
+    ]
+  },
+  {
+    "id": "0dd19edf19e53e29b022d8019ba74b56671bab95c01fa9f0544ee9e7706670b9",
+    "source": "hackernews",
+    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+    "url": "https://rdui.app",
+    "summary": "Comments",
+    "publishedAt": "2026-12-12T03:38:42.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
       "ai"
     ]
   },
@@ -5786,6 +6438,18 @@
     ]
   },
   {
+    "id": "024768aae296123cb214e03283807c8ff03508660c4a75f26c99a1c5853eb617",
+    "source": "hackernews",
+    "title": "The Swamp of Brilliant Ideas",
+    "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+    "summary": "Comments",
+    "publishedAt": "2026-12-10T14:00:07.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
+    ]
+  },
+  {
     "id": "https://news.bitcoin.com/de/clavicular-behauptet-die-identitaet-des-bitcoin-erfinders-satoshi-nakamoto-zu-kennen-und-verspricht-diese-preiszugeben/",
     "source": "bitcoincom-de",
     "title": "Clavicular will Bitcoin-Erfinder Satoshi in zwei Wochen enttarnen",
@@ -7282,6 +7946,18 @@
     "fetchedAt": "2026-12-12T05:00:18.907Z",
     "categories": [
       "bitcoin"
+    ]
+  },
+  {
+    "id": "718d7fd4a699902678f91fca9b3f901808923e2c3d1d8508934d4fa9a2f2bf69",
+    "source": "hackernews",
+    "title": "A brief story about file formats and shipping containers",
+    "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+    "summary": "Comments",
+    "publishedAt": "2026-12-08T17:23:30.000Z",
+    "fetchedAt": "2026-12-12T13:00:17.760Z",
+    "categories": [
+      "ai"
     ]
   },
   {
