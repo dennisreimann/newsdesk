@@ -38,8 +38,11 @@ npx tsx pipeline/cli.ts run                  # voller Lauf, braucht OPENCODE_API
 2. **themes.ts** — redaktioneller Themenfilter für General-Feeds
    (`THEMED_SOURCES`, Präfix-Match: heise/golem): nur Meldungen, die einen
    Regexp-Schwerpunkt (bitcoin/ai/security/macro) treffen, kommen weiter.
-3. **cluster.ts** — Clustern; Ranking (Gewichte aus sources.yaml) passiert
-   beim Übergab an compose-wire (`rankClusters`).
+3. **cluster.ts** — Clustern (Merge-Schwelle 0.3 über `similarTitles`, max aus
+   Trigramm- und Inhaltswort-Jaccard; Merge gegen alle Mitglieds-Titel +
+   nachgelagerter Cluster-Merge bis stabil); Ranking mit Bitcoin-Rank-Bonus
+   (+0.5, Gleichstand gegen AI/Security); Ranking (Gewichte aus sources.yaml)
+   passiert beim Übergab an compose-wire (`rankClusters`).
 4. **run.ts: dedupeAgainstPublished** — Titel-Similarity (Threshold 0.28)
    gegen die letzten 3 Ausgaben (`content/wire/published-titles.json`).
 5. **market.ts** — Marktzeile mit Fallback-Ketten je Quote (README
