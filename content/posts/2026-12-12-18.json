@@ -1,0 +1,167 @@
+{
+  "type": "evening",
+  "slot": "18",
+  "dateISO": "2026-12-12T18:00:17+01:00",
+  "headline": "Waffenruhe an der Ukraine-Front, Bitcoin unter Druck, Sicherheitsvorfälle häufen sich",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47975,
+      "unit": "$",
+      "changePct": 2.699790100046482,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-12T17:00:17.369Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T17:00:17.369Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Tagesrückblick: Trump, Putin und Selenskyj signalisieren Ferien-Waffenruhe",
+      "summary": "Nach Angriffen mit 29 Toten erklären sich Trump, Putin und Selenskyj zu einer Ferien-Waffenruhe bereit. Trump sprach nach einem „produktiven\" Telefonat von einer Kampfpause des russischen Präsidenten. Auf Polymarket stieg der Kontrakt zu einem Waffenruhe-Abkommen bis 31. Dezember 2026 auf 78 % Yes bei 4,11 Millionen Dollar Volumen.\n\nQuellen: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1 https://citadelwire.com/posts/2026-12-11-181500",
+      "sources": [
+        "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+        "https://citadelwire.com/posts/2026-12-11-181500"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Tagesrückblick: Sicherheitsvorfälle bei Ledger, Neuseelands Notenbank und Solana-Protokoll Hylo",
+      "summary": "Ledger bestätigte eine Schwachstelle in älteren Bitcoin-App-Versionen, die Taproot-Schlüssel gefährden kann. Die Reserve Bank of New Zealand nahm ihre Website wegen Schwachstellen offline, während ein Hacker dem Solana-Protokoll Hylo in 12 Sekunden 5,2 Millionen Dollar entwendete.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+        "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Tagesrückblick: TD Cowen senkt Bitcoin-Prognose nach Quantum-Selloff",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, die Buy-Einstufung blieb bestehen.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger warnt: Ältere Bitcoin-App-Versionen gefährden Taproot-Schlüssel",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel exponieren können. Laut Galaxy sind 1.211 BTC gefährdet; in Transaktionen „konsistent mit potenzieller Ausnutzung\" wurde etwa 1 BTC identifiziert. Betroffene Nutzer werden aufgefordert, ihre Mittel umgehend zu verschieben.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verbucht 110,8 Millionen Dollar Papierverlust bei XRP-Firma Evernorth",
+      "summary": "Der Anteil des japanischen Konzerns SBI am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth verlor 57 % an Wert. Daraus ergibt sich ein Papierverlust von rund 110,8 Millionen Dollar.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website offline — nach Warnung an die Bevölkerung",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Die Maßnahme folgte Stunden nach einer Warnung der Bank an die Bürger und mitten in einer Welle von Cyberangriffen in der Region.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Australische Krypto-App Bamboo friert Auszahlungen ein — 18,5 Millionen Dollar blockiert",
+      "summary": "Bamboo hat die Auszahlungen eingefroren; 18,5 Millionen Dollar Kundengelder sind ungewiss. Da die App die gekauften Assets selbst besaß, stehen Kunden als ungesicherte Gläubiger da, nachdem ein Dienstleister insolvent ging.\n\nQuellen: https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Hacker entwendet 5,2 Millionen Dollar vom Solana-Protokoll Hylo — in 12 Sekunden",
+      "summary": "Ein Angreifer erbeutete 5,2 Millionen Dollar vom Solana-Protokoll Hylo in nur 12 Sekunden. Etwa 40 Minuten nach Angriffsbeginn postete die Wallet eine On-Chain-Nachricht: „gg no re see you on x.com.\"\n\nQuellen: https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "sources": [
+        "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      ],
+      "theme": "security"
+    }
+  ],
+  "blockHeight": 979848
+}

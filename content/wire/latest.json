@@ -1,17 +1,17 @@
 {
-  "type": "main",
-  "slot": "14",
-  "dateISO": "2026-12-12T14:00:17+01:00",
-  "headline": "Bitcoin unter Druck: Ledger-Lücke, gekürzte Prognosen und Goldman-Aus",
+  "type": "evening",
+  "slot": "18",
+  "dateISO": "2026-12-12T18:00:17+01:00",
+  "headline": "Waffenruhe an der Ukraine-Front, Bitcoin unter Druck, Sicherheitsvorfälle häufen sich",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 47744,
+      "value": 47975,
       "unit": "$",
-      "changePct": 2.231447283343285,
+      "changePct": 2.699790100046482,
       "source": "coingecko",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,7 +19,7 @@
       "value": 1.0820051719847221,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "GOLD",
@@ -28,7 +28,7 @@
       "unit": "$",
       "changePct": 0,
       "source": "gold-api",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": 0.2032520325203209,
       "source": "fred",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "SP500",
@@ -55,7 +55,7 @@
       "unit": "$",
       "changePct": 0.2781495110387091,
       "source": "fred",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "DAX",
@@ -64,7 +64,7 @@
       "unit": "€",
       "changePct": -1.130634131481619,
       "source": "yahoo",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": -0.8687882030107138,
       "source": "ecb",
-      "fetchedAt": "2026-12-12T13:00:17.760Z"
+      "fetchedAt": "2026-12-12T17:00:17.369Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4.25,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-12T13:00:17.760Z",
+      "fetchedAt": "2026-12-12T17:00:17.369Z",
       "note": "27.01.2027"
     },
     {
@@ -90,93 +90,78 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-12T13:00:17.760Z",
+      "fetchedAt": "2026-12-12T17:00:17.369Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – Taproot-Nutzer sollen umziehen",
-      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; etwa 1 BTC wurde bereits in Transaktionen identifiziert, die „consistent with potential exploitation“ sind. Betroffene Nutzer werden aufgefordert, ihre Mittel umgehend zu verlagern.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin https://news.bitcoin.com/de/security/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/",
+      "title": "Tagesrückblick: Trump, Putin und Selenskyj signalisieren Ferien-Waffenruhe",
+      "summary": "Nach Angriffen mit 29 Toten erklären sich Trump, Putin und Selenskyj zu einer Ferien-Waffenruhe bereit. Trump sprach nach einem „produktiven\" Telefonat von einer Kampfpause des russischen Präsidenten. Auf Polymarket stieg der Kontrakt zu einem Waffenruhe-Abkommen bis 31. Dezember 2026 auf 78 % Yes bei 4,11 Millionen Dollar Volumen.\n\nQuellen: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1 https://citadelwire.com/posts/2026-12-11-181500",
+      "sources": [
+        "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+        "https://citadelwire.com/posts/2026-12-11-181500"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Tagesrückblick: Sicherheitsvorfälle bei Ledger, Neuseelands Notenbank und Solana-Protokoll Hylo",
+      "summary": "Ledger bestätigte eine Schwachstelle in älteren Bitcoin-App-Versionen, die Taproot-Schlüssel gefährden kann. Die Reserve Bank of New Zealand nahm ihre Website wegen Schwachstellen offline, während ein Hacker dem Solana-Protokoll Hylo in 12 Sekunden 5,2 Millionen Dollar entwendete.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
       "sources": [
         "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-        "https://news.bitcoin.com/de/security/ledger-bestatigt-taproot-lucke-nutzer-sollen-bitcoin-sofort-umziehen/"
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+        "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
       ],
       "theme": "bitcoin"
     },
     {
-      "title": "Goldman Sachs stoppt Bitcoin Premium Income ETF nach NEOS-Übernahme",
-      "summary": "Goldman Sachs beantragte bei der SEC die Rückziehung seines Bitcoin Premium Income ETF nach sieben Vertagungen. Grund ist die Übernahme des Income-ETF-Anbieters NEOS Investments. Das Projekt wird damit eingestellt.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "sources": [
-        "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "TD Cowen senkt Bitcoin-Ziel für Ende 2027 auf 104.000 Dollar",
-      "summary": "Analyst Lance Vitanza senkte die Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar nach dem Quantum-Selloff. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, das Buy-Rating blieb bestehen. Auch Krypto-Treasury-Aktienziele wurden reduziert.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "title": "Tagesrückblick: TD Cowen senkt Bitcoin-Prognose nach Quantum-Selloff",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, die Buy-Einstufung blieb bestehen.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
       "sources": [
         "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
       ],
       "theme": "bitcoin"
     },
     {
-      "title": "SBI Holdings verzeichnet 110,8 Millionen Dollar Papierverlust bei Evernorth",
-      "summary": "Der Wert von SBIs Beteiligung am XRP-Treasury-Unternehmen Evernorth ist um 57 Prozent eingebrochen. Der japanische Konzern steht damit vor einem Papierverlust von rund 110,8 Millionen Dollar. Evernorth ist an der Nasdaq gelistet.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "title": "Ledger warnt: Ältere Bitcoin-App-Versionen gefährden Taproot-Schlüssel",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel exponieren können. Laut Galaxy sind 1.211 BTC gefährdet; in Transaktionen „konsistent mit potenzieller Ausnutzung\" wurde etwa 1 BTC identifiziert. Betroffene Nutzer werden aufgefordert, ihre Mittel umgehend zu verschieben.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verbucht 110,8 Millionen Dollar Papierverlust bei XRP-Firma Evernorth",
+      "summary": "Der Anteil des japanischen Konzerns SBI am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth verlor 57 % an Wert. Daraus ergibt sich ein Papierverlust von rund 110,8 Millionen Dollar.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
       "sources": [
         "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
       ],
       "theme": "tech"
     },
     {
-      "title": "Bitcoin fällt unter 46.000 Dollar nach Fed-Zinserhöhung",
-      "summary": "Bitcoin fiel am Freitag unter die Marke von 46.000 Dollar (42.640 Euro) und erreichte ein Tagestief von 45.620 Dollar (42.290 Euro). Analysten warnen vor einem weiteren Rückgang. Am Samstag stieg der Kurs wieder über 47.000 Dollar (43.570 Euro).\n\nQuellen: https://news.bitcoin.com/de/market-updates/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/ https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/",
+      "title": "Neuseelands Notenbank nimmt Website offline — nach Warnung an die Bevölkerung",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Die Maßnahme folgte Stunden nach einer Warnung der Bank an die Bürger und mitten in einer Welle von Cyberangriffen in der Region.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
       "sources": [
-        "https://news.bitcoin.com/de/market-updates/bitcoin-kurs-faellt-unter-46000-dollar-analysten-warnen-vor-einem-weiteren-rueckgang/",
-        "https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/"
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Australische Krypto-App Bamboo friert Auszahlungen ein — 18,5 Millionen Dollar blockiert",
+      "summary": "Bamboo hat die Auszahlungen eingefroren; 18,5 Millionen Dollar Kundengelder sind ungewiss. Da die App die gekauften Assets selbst besaß, stehen Kunden als ungesicherte Gläubiger da, nachdem ein Dienstleister insolvent ging.\n\nQuellen: https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
       ],
       "theme": "bitcoin"
     },
     {
-      "title": "Strategy: Vorzugsaktie STRC im Schnitt täglich 245 Millionen Dollar Umsatz",
-      "summary": "Michael Saylors Firma Strategy wirbt damit, dass ihre Vorzugsaktie STRC im Schnitt täglich für 245 Millionen Dollar (227 Millionen Euro) gehandelt wird. Gleichzeitig ist die Firma an der Börse weniger wert als ihre Bitcoin-Holdings. Der Aktienkurs stürzte beim Markteinbruch um 8 Prozent ab.\n\nQuellen: https://news.bitcoin.com/de/featured/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/",
+      "title": "Hacker entwendet 5,2 Millionen Dollar vom Solana-Protokoll Hylo — in 12 Sekunden",
+      "summary": "Ein Angreifer erbeutete 5,2 Millionen Dollar vom Solana-Protokoll Hylo in nur 12 Sekunden. Etwa 40 Minuten nach Angriffsbeginn postete die Wallet eine On-Chain-Nachricht: „gg no re see you on x.com.\"\n\nQuellen: https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
       "sources": [
-        "https://news.bitcoin.com/de/featured/ist-saylors-bitcoin-maschine-am-zusammenbrechen-mstr-stuerzt-bei-markteinbruch-um-8-ab/"
+        "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
       ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "OKX-Chef Star Xu: Kein Fonds hat Bitcoin in 13 Jahren geschlagen",
-      "summary": "Star Xu, Gründer und CEO der Kryptobörse OKX, sagt, das einfache Halten von Bitcoin habe mehr gebracht als jeder Investmentfonds. Die Aussage bezieht sich auf die vergangenen 13 Jahre.\n\nQuellen: https://news.bitcoin.com/de/opinion-and-analysis/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/",
-      "sources": [
-        "https://news.bitcoin.com/de/opinion-and-analysis/okx-chef-kein-einziger-fonds-hat-in-13-jahren-bitcoin-geschlagen/"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "Coinbase-Chef Armstrong: Krypto wird bevorzugte Währung der KI",
-      "summary": "Brian Armstrong sagte, Krypto basiere auf mathematischen Beweisen und Garantien, die Fiatwährungen nicht bieten können. Daher werde Krypto die bevorzugte Währung der Künstlichen Intelligenz.\n\nQuellen: https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sources": [
-        "https://cointelegraph.de/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "XRP verliert 62 Prozent seit Sommerrallye",
-      "summary": "Der XRP-Kurs hat seit der Sommerrallye rund 62 Prozent verloren. Vom Hoch bei rund 1,70 Dollar (1,58 Euro) am 22. Juni warnen die Charts vor dem Tief von 2022.\n\nQuellen: https://news.bitcoin.com/de/price-predictions/xrp-kurs-verliert-62-die-charts-warnen-vor-dem-tief-von-2022/",
-      "sources": [
-        "https://news.bitcoin.com/de/price-predictions/xrp-kurs-verliert-62-die-charts-warnen-vor-dem-tief-von-2022/"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "EZB prüft anpassungsfähigen digitalen Euro mit „Kryptoagilität“",
-      "summary": "Der EZB-Rat prüft laut Bericht eine Architektur, die häufige und einfache Änderungen der Kryptografiealgorithmen ermöglicht. Der digitale Euro soll so durch „Kryptoagilität“ geschützt sein.\n\nQuellen: https://cointelegraph.de/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sources": [
-        "https://cointelegraph.de/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      ],
-      "theme": "bitcoin"
+      "theme": "security"
     }
   ],
-  "blockHeight": 979816
+  "blockHeight": 979848
 }
