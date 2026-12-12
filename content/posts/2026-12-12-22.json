@@ -1,0 +1,182 @@
+{
+  "type": "main",
+  "slot": "22",
+  "dateISO": "2026-12-12T22:00:16+01:00",
+  "headline": "Waffenruhe-Aussicht, Quanten-Selloff und Ledger-Sicherheitslücke prägen den Tag",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47818,
+      "unit": "$",
+      "changePct": 2.8306072890179856,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T21:00:16.692Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-12T21:00:16.692Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T21:00:16.692Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Trump, Putin und Selenskyj unterstützen Ferien-Waffenruhe nach Angriffen mit 29 Toten",
+      "summary": "Der US-Präsident erklärt, der russische Machthaber wolle nach einem „produktiven“ Telefonat die Kämpfe pausieren. Die Ankündigung folgt auf ukrainische Angriffe mit 29 Toten. Auf Polymarket sprang der Kontrakt für ein Waffenruhe-Abkommen bis 31. Dezember 2026 auf 78 % Yes bei 4,11 Millionen Dollar Volumen.\n\nQuellen: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1 https://citadelwire.com/posts/2026-12-11-181500",
+      "sources": [
+        "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+        "https://citadelwire.com/posts/2026-12-11-181500"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Prognose für Ende 2027 auf rund 104.000 Dollar",
+      "summary": "Analyst Lance Vitanza senkte die Prognose von 159.000 auf etwa 104.000 Dollar nach einem Selloff infolge von Quanten- und KI-Sorgen. Bitcoin fiel in der vergangenen Woche um rund 22,6 % auf ein Tief nahe 41.000 Dollar und erholte sich am Freitag auf etwa 46.000 Dollar. Die Kursziele für Strategy wurden auf 180 (von 260), für Strive auf 25 (von 56), für SharpLink auf 11 (von 13) und für Nakamoto auf 14 (von 17) Dollar gesenkt.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+        "https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – 1.211 BTC gefährdet",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können, und rief betroffene Nutzer zum sofortigen Umzug der Funds auf. Laut Galaxy sind 1.211 BTC bedroht; bereits etwa 1 BTC wurde in Transaktionen identifiziert, die „mit potenzieller Ausnutzung vereinbar“ sind.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website wegen Schwachstellen offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag vom Netz – Stunden nach einer Warnung an die Bevölkerung. Hintergrund ist eine Welle von Cyberangriffen über die Tasmanische See.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "EZB will Kryptografie im digitalen Euro wegen KI laufend austauschen",
+      "summary": "Die EZB plant, die IT-Infrastruktur des digitalen Euro so zu bauen, dass sich Verschlüsselungsverfahren leichter an neue Cyberbedrohungen anpassen lassen. Auslöser sind Fortschritte bei künstlicher Intelligenz.\n\nQuellen: https://news.bitcoin.com/de/finance/wegen-ki-ezb-will-kryptografie-im-digitalen-euro-laufend-tauschen/",
+      "sources": [
+        "https://news.bitcoin.com/de/finance/wegen-ki-ezb-will-kryptografie-im-digitalen-euro-laufend-tauschen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Bitcoin-ETFs beenden sechs Wochen Outflows mit 571 Millionen Dollar Zuflüssen",
+      "summary": "Bitcoin- und Hyperliquid-Fonds waren die einzigen von 15 Kategorien mit wöchentlichen Zuflüssen. US-Spot-Krypto-ETFs nahmen zusammen rund 493,3 Millionen Dollar auf – trotz Verlusten am Freitag.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI verzeichnet 57 % Wertverlust bei XRP-Schatzfirmen-Beteiligung Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings sitzt auf einem Papierverlust von rund 110,8 Millionen Dollar aus seiner Investition in das Nasdaq-gelistete XRP-Treasury-Unternehmen Evernorth.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Babylon verliert 92 % der Einlagen in 17 Tagen nach Kraken-Ausstieg",
+      "summary": "Der Bitcoin-Staking-Pionier sah gestaktes BTC von rund 41.600 auf 5.400 in acht Tagen sinken. Kraken zog geschätzt 33.000 Bitcoin ab, bevor es den Dienst einstellte.\n\nQuellen: https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "DeFi-Protokoll Hylo kassiert 2,68 Millionen Dollar Gebühren, während Hack 9,9 Millionen Einlagen auslöscht",
+      "summary": "Der Angreifer erbeutete 5,19 Millionen Dollar, während Hylo 2,68 Millionen Dollar an Gebühren einnahm. Einleger stehen vor einem mehrstelligen Millionen-Fehlbetrag.\n\nQuellen: https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Bitcoin-Miner sichert 1,1 Millionen Dollar durch Überweisungsfehler verlorener BTC",
+      "summary": "Ein Miner fing 1,1 Millionen Dollar in scheinbar fehlgeleiteten Bitcoin ab. Galaxy Digitals Alex Thorn hob das Ereignis hervor, das inmitten wachsender Sorgen um kryptografische Sicherheitsbedrohungen auftrat.\n\nQuellen: https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
+      ],
+      "theme": "bitcoin"
+    }
+  ],
+  "blockHeight": 979870
+}
