@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-12T10:00:15+01:00",
+  "headline": "Sicherheitslücken, KI-Kritik und Bitcoin unter Druck",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47529,
+      "unit": "$",
+      "changePct": 2.271431708880211,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T09:00:15.318Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-12T09:00:15.318Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-12T09:00:15.318Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Alte Linux-Lücken geben Root-Zugriff – auch unter Android",
+      "summary": "Zwei mindestens seit 2005 bestehende Lücken im TCP/IP-Stack des Linux-Kernels ermöglichen Rechteausweitungen. Auch das Rooten von Android-Geräten soll damit gelingen.\n\nQuellen: https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html",
+      "sources": [
+        "https://www.golem.de/news/auch-unter-android-uralte-luecken-im-tcp-ip-stack-von-linux-verleihen-root-zugriff-2612-216282.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Python-Bibliothek Orjson mit 238 Millionen Downloads pro Monat angreifbar",
+      "summary": "Über die Python-Bibliothek Orjson lässt sich Schadcode in viele Anwendungen schleusen. Der zuständige Maintainer reagiert seit Monaten nicht.\n\nQuellen: https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html",
+      "sources": [
+        "https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "KI und Quantencomputer: Risiken für Bitcoin und Ethereum",
+      "summary": "KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Es gibt jedoch Gegenmaßnahmen.\n\nQuellen: https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html",
+      "sources": [
+        "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Früher Anthropic-Investor wirft KI-Laboren Profitorientierung vor",
+      "summary": "Jaan Tallinn, Milliardär und Skype-Mitgründer sowie früher DeepMind-Investor, sagt, KI-Unternehmen würden die Menschheit über eine Klippe führen. Er wirft den Laboren vor, Gewinne über Sicherheit zu stellen.\n\nQuellen: https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Cyber-Security-Aktien steigen wegen KI-Sorgen",
+      "summary": "Investoren investieren in den Sektor, da künstliche Intelligenz Cyber-Bedrohungen potenziell verstärkt. Die Aktien des Bereichs stiegen deutlich.\n\nQuellen: https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
+      ],
+      "theme": "ai"
+    },
+    {
+      "title": "Hargreaves Lansdown: Kunden nach Cyberangriff gefährdet",
+      "summary": "Nach dem Cyberangriff dieser Woche auf die Investmentplattform warnen Beobachter vor Betrug. Besonders „High-Value“-Kunden seien gefährdet.\n\nQuellen: https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Bitcoin über 47.000 Dollar – Scaramucci warnt vor 30.000er",
+      "summary": "Der Bitcoin-Kurs stieg am Samstag wieder über 47.000 Dollar (43.570 Euro). Anthony Scaramucci, Gründer der Investmentfirma SkyBridge, hält einen Fall „sehr leicht“ in die 30.000er für möglich.\n\nQuellen: https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/",
+      "sources": [
+        "https://news.bitcoin.com/de/market-updates/scaramucci-bitcoin-kurs-konnte-sehr-leicht-in-die-30-000er-fallen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "US-Aktien erholen sich nach Verkaufsdruck",
+      "summary": "Die Wall-Street-Indizes legten zu, ein Ölpreisrückgang half, den technologiegetriebenen Rücksetzer zu stoppen.\n\nQuellen: https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+      ],
+      "theme": "macro"
+    },
+    {
+      "title": "Birkenstock drosselt Wachstumsprognose",
+      "summary": "Der deutsche Sandalenhersteller erwartet für das kommende Jahr nur noch ein Wachstum von 5 bis 6 Prozent – rund die Hälfte der Analystenschätzungen.\n\nQuellen: https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Brasilien unterstützt „Big-Tech-Steuer“",
+      "summary": "Mehr als ein Dutzend Tech-Konzerne, darunter Meta und Google, dürften von der Abgabe betroffen sein. Das verschärft die Spannungen mit den USA.\n\nQuellen: https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
+      "sources": [
+        "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979787
+}

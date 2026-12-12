@@ -1622,5 +1622,78 @@
         "unit": "%"
       }
     ]
+  },
+  {
+    "dateISO": "2026-12-12T10:00:15+01:00",
+    "slot": "10",
+    "quotes": [
+      {
+        "symbol": "BTC",
+        "label": "Bitcoin",
+        "value": 47529,
+        "unit": "$",
+        "changePct": 2.271431708880211
+      },
+      {
+        "symbol": "EURUSD",
+        "label": "EUR/USD",
+        "value": 1.0820051719847221,
+        "changePct": 0
+      },
+      {
+        "symbol": "GOLD",
+        "label": "Gold",
+        "value": 3731.419922,
+        "unit": "$",
+        "changePct": 0
+      },
+      {
+        "symbol": "WTI",
+        "label": "Öl (WTI)",
+        "value": 84.21,
+        "unit": "$",
+        "changePct": 0.7537688442211001
+      },
+      {
+        "symbol": "US10Y",
+        "label": "US-10Y",
+        "value": 4.93,
+        "unit": "%",
+        "changePct": 0.2032520325203209
+      },
+      {
+        "symbol": "SP500",
+        "label": "S&P 500",
+        "value": 7066.17,
+        "unit": "$",
+        "changePct": 0.2781495110387091
+      },
+      {
+        "symbol": "DAX",
+        "label": "DAX",
+        "value": 25315.6,
+        "unit": "€",
+        "changePct": -1.130634131481619
+      },
+      {
+        "symbol": "DE10Y",
+        "label": "Bund 10Y",
+        "value": 3.1778345574,
+        "unit": "%",
+        "changePct": -0.8687882030107138
+      },
+      {
+        "symbol": "FEDRATE",
+        "label": "Fed-Zins",
+        "value": 4.25,
+        "unit": "%"
+      },
+      {
+        "symbol": "ECBRATE",
+        "label": "EZB-Zins",
+        "value": 2.5,
+        "unit": "%"
+      }
+    ]
   }
 ]
