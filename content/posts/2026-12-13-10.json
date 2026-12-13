@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-13T10:00:22+01:00",
+  "headline": "Waffenruhe-Hoffnung, Quanten-Selloff und Ledger-Sicherheitslücke bewegen die Märkte",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 48345,
+      "unit": "$",
+      "changePct": 1.6991727885555752,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.800049,
+      "unit": "$",
+      "changePct": 0.01018719436423436,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-13T09:00:22.038Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T09:00:22.038Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Trump: Putin stimmt „Holiday Ceasefire“ im Ukraine-Krieg zu",
+      "summary": "Trump verkündet eine Vereinbarung mit Putin über eine „Holiday Ceasefire“ im Ukraine-Krieg. Prediction-Märkte reagierten scharf: Auf Polymarket sprang der Kontrakt zu einem Waffenruhe-Abkommen bis 31. Dezember 2026 auf 78 % Yes bei 4,11 Millionen Dollar Volumen, während ein separater Markt zu einer tatsächlichen vollständigen Waffenruhe gespalten blieb.\n\nQuellen: https://citadelwire.com/posts/2026-12-11-181500",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-11-181500"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-App-Versionen",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; in Transaktionen „konsistent mit potenzieller Ausnutzung“ wurde etwa 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgerufen, ihre Gelder umgehend zu bewegen.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Goldman Sachs stoppt Bitcoin Premium Income ETF nach NEOS-Übernahme",
+      "summary": "Goldman Sachs bat die SEC um Rückzug seines Bitcoin Premium Income ETF nach sieben Vertagungen. Grund ist die Übernahme des Income-ETF-Anbieters NEOS Investments.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Prognose für Ende 2027 auf 104.000 Dollar",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar nach dem Quanten-Selloff. Das Kursziel für Strategy (MSTR) wurde von 260 auf 180 Dollar gesenkt, das Buy-Rating blieb bestehen.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verbucht 57 Prozent Wertverlust bei XRP-Schatzfirm Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings steht bei seiner Beteiligung am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth vor einem buchhalterischen Verlust von rund 110,8 Millionen Dollar. Der Wert der Beteiligung sank um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website nach Schwachstellen offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Dies geschah amid einer Welle von Cyberangriffen über die Tasmanische See hinweg, nur Stunden nachdem die Bank Bürger gewarnt hatte.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Über 30 Milliarden Dollar in Bitcoin wegen Quantencomputer-Fear abgezogen",
+      "summary": "Laut Chainalysis wurden innerhalb von etwa einer Woche Bitcoin im Wert von mehr als 30 Milliarden Dollar aus Adressen abgezogen. Hintergrund sind Sorgen vor Quantencomputern als Bedrohung für die Bitcoin-Kryptografie.\n\nQuellen: https://news.bitcoin.com/de/featured/30-milliarden-dollar-in-bitcoin-auf-der-flucht-vor-quantencomputern/",
+      "sources": [
+        "https://news.bitcoin.com/de/featured/30-milliarden-dollar-in-bitcoin-auf-der-flucht-vor-quantencomputern/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Scaramucci rechnet mit Bitcoin-Kapitulation in die unteren 30.000 Dollar",
+      "summary": "SkyBridge-Chef Anthony Scaramucci hält einen weiteren Abverkauf bis in den „low 30s“-Bereich für möglich. Bitcoin hat seit seinem Rekordhoch von rund 126.000 Dollar im Oktober 2025 mehr als die Hälfte verloren. Entwickler arbeiten laut Bericht an einem Post-Quantum-Upgrade, dem ersten Soft Fork seit Taproot 2021; ein formaler Plan des Bitcoin Security Consortium mit BlackRock, Coinbase und Strategy ist für Januar angekündigt, Adam Back hält eine Aktivierung bis Juni für möglich.\n\nQuellen: https://bitbo.io/news/scaramucci-bitcoin-low-30000s/",
+      "sources": [
+        "https://bitbo.io/news/scaramucci-bitcoin-low-30000s/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Hylo bietet 10 Prozent Kopfgeld nach Solana-Exploit über 9,86 Millionen Dollar",
+      "summary": "Nach einem Exploit, bei dem ein Angreifer die Preisberechnung von hyloSOL manipulierte und den Earn-Pool angriff, bietet das Protokoll 10 Prozent Kopfgeld zur Rückholung der 9,86 Millionen Dollar an. Innerhalb von 48 Stunden wurden bereits 90 Prozent der gestohlenen Gelder zurückerlangt.\n\nQuellen: https://cointelegraph.de/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "US-Zahlungsverkehrs-Ausfälle treffen Coinbase, Kraken, Paxos und andere",
+      "summary": "Ausfälle bei US-Payment-Rails betrafen Coinbase, Kraken, Paxos, Bullish und Mercury im Umfeld eines globalen Fintech-Einbruchs. Ausgelöst durch virale Posts auf X, nachdem Dragonfly-Partner Rob Hadick von zwei namentlich nicht genannten Series-B+-Fintechs mit „company ending“-Kompromittierungen und geleerten Konten berichtet hatte.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-222812",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-12-222812"
+      ],
+      "theme": "tech"
+    }
+  ],
+  "blockHeight": 979956
+}

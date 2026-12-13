@@ -1,17 +1,17 @@
 {
-  "type": "weekly",
-  "slot": "06",
-  "dateISO": "2026-12-13T06:00:17+01:00",
-  "headline": "Quanten-Angst drückt Bitcoin, Waffenruhe-Fahrplan für die Ukraine",
+  "type": "main",
+  "slot": "10",
+  "dateISO": "2026-12-13T10:00:22+01:00",
+  "headline": "Waffenruhe-Hoffnung, Quanten-Selloff und Ledger-Sicherheitslücke bewegen die Märkte",
   "marketRow": [
     {
       "symbol": "BTC",
       "label": "Bitcoin",
-      "value": 48083,
+      "value": 48345,
       "unit": "$",
-      "changePct": 1.0317568791833125,
+      "changePct": 1.6991727885555752,
       "source": "coingecko",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "EURUSD",
@@ -19,16 +19,16 @@
       "value": 1.0820051719847221,
       "changePct": 0,
       "source": "frankfurter",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "GOLD",
       "label": "Gold",
-      "value": 3731.419922,
+      "value": 3731.800049,
       "unit": "$",
-      "changePct": 0,
+      "changePct": 0.01018719436423436,
       "source": "gold-api",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "WTI",
@@ -37,7 +37,7 @@
       "unit": "$",
       "changePct": 0.7537688442211001,
       "source": "fred",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "US10Y",
@@ -46,7 +46,7 @@
       "unit": "%",
       "changePct": 0.2032520325203209,
       "source": "fred",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "SP500",
@@ -55,7 +55,7 @@
       "unit": "$",
       "changePct": 0.2781495110387091,
       "source": "fred",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "DAX",
@@ -64,7 +64,7 @@
       "unit": "€",
       "changePct": -1.130634131481619,
       "source": "yahoo",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "DE10Y",
@@ -73,7 +73,7 @@
       "unit": "%",
       "changePct": -0.8687882030107138,
       "source": "ecb",
-      "fetchedAt": "2026-12-13T05:00:17.757Z"
+      "fetchedAt": "2026-12-13T09:00:22.038Z"
     },
     {
       "symbol": "FEDRATE",
@@ -81,7 +81,7 @@
       "value": 4.25,
       "unit": "%",
       "source": "fred",
-      "fetchedAt": "2026-12-13T05:00:17.757Z",
+      "fetchedAt": "2026-12-13T09:00:22.038Z",
       "note": "27.01.2027"
     },
     {
@@ -90,80 +90,91 @@
       "value": 2.5,
       "unit": "%",
       "source": "ecb",
-      "fetchedAt": "2026-12-13T05:00:17.757Z",
+      "fetchedAt": "2026-12-13T09:00:22.038Z",
       "note": "16.12.2026"
     }
   ],
   "items": [
     {
-      "title": "Wochenrückblick: Trump, Putin und Selenskyj bekunden Unterstützung für Holiday Ceasefire",
-      "summary": "Nach ukrainischen Angriffen mit 29 Toten erklärte US-Präsident Trump, Kremlchef Putin wolle die Kämpfe nach einem „produktiven\" Telefonat pausieren. Auf Polymarket sprang der Kontrakt für ein Waffenruhe-Abkommen bis 31. Dezember 2026 bei 4,11 Millionen Dollar Volumen auf 78 Prozent Yes. Am Samstag drängte Trump Selenskyj zudem zu Friedensgesprächen in Moskau.\n\nQuellen: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1 https://citadelwire.com/posts/2026-12-11-181500 https://citadelwire.com/posts/2026-12-12-213040",
+      "title": "Trump: Putin stimmt „Holiday Ceasefire“ im Ukraine-Krieg zu",
+      "summary": "Trump verkündet eine Vereinbarung mit Putin über eine „Holiday Ceasefire“ im Ukraine-Krieg. Prediction-Märkte reagierten scharf: Auf Polymarket sprang der Kontrakt zu einem Waffenruhe-Abkommen bis 31. Dezember 2026 auf 78 % Yes bei 4,11 Millionen Dollar Volumen, während ein separater Markt zu einer tatsächlichen vollständigen Waffenruhe gespalten blieb.\n\nQuellen: https://citadelwire.com/posts/2026-12-11-181500",
       "sources": [
-        "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-        "https://citadelwire.com/posts/2026-12-11-181500",
-        "https://citadelwire.com/posts/2026-12-12-213040"
+        "https://citadelwire.com/posts/2026-12-11-181500"
       ],
-      "theme": "security"
+      "theme": "tech"
     },
     {
-      "title": "Wochenrückblick: Bitcoin fällt um 22,6 Prozent nach Quanten-Selloff",
-      "summary": "Bitcoin verlor über die vergangene Woche rund 22,6 Prozent und touchierte bei etwa 41.000 Dollar ein Tief, bevor er sich am Freitag auf rund 46.000 Dollar erholte. Auslöser waren Befürchtungen, dass KI und Quantencomputing die Kryptografie digitaler Assets bedrohen könnten. TD Cowen senkte daraufhin seine Prognosen.\n\nQuellen: https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/",
-      "sources": [
-        "https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "Wochenrückblick: US-Kongress stoppt Shutdown, Notenbank Neuseeland zieht Website offline",
-      "summary": "Washington wendete einen Shutdown über die Feiertage ab: Trump unterzeichnete ein Übergangsgesetz bis 19. März. Die Reserve Bank of New Zealand nahm ihre Website angesichts von Schwachstellen und einer Cyberangriffswelle in der Region vom Netz.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-213040 https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "sources": [
-        "https://citadelwire.com/posts/2026-12-12-213040",
-        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
-      ],
-      "theme": "security"
-    },
-    {
-      "title": "TD Cowen senkt Bitcoin-Ziel für 2027 auf 104.000 Dollar",
-      "summary": "Analyst Lance Vitanza senkte die Prognose für Ende 2027 um rund 35 Prozent von 159.159 auf 104.038 Dollar und begründete dies mit dem veränderten Ausgangspunkt nach dem Quanten-Selloff. Für Ende 2028 bleibt die Schätzung bei etwa 182.000 Dollar. Das Kursziel für Strategy wurde von 260 auf 180 Dollar gesenkt, für Strive von 56 auf 25 Dollar.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/",
-      "sources": [
-        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-        "https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "Google-Studie: Quantencomputer könnten Bitcoin in 21 Sekunden knacken",
-      "summary": "Eine neue Google-Studie legt nahe, dass Quantenangriffe auf Bitcoin mehr als zwölfmal schneller möglich wären als bisher angenommen. Bitcoin-Kryptograf Tim Ruffing erklärte, der Umstieg auf neue Signatur-Kryptografie müsse „oberste Priorität\" für Bitcoin sein. Der von OpenAI und Anthropic gefundene Angriff könnte einen hohen einmaligen Kostenaufwand verursachen, wonach das Knacken einzelner Keys billig würde.\n\nQuellen: https://news.bitcoin.com/de/security/google-quantencomputer-konnten-bitcoin-in-21-sekunden-knacken/ https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-      "sources": [
-        "https://news.bitcoin.com/de/security/google-quantencomputer-konnten-bitcoin-in-21-sekunden-knacken/",
-        "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
-      ],
-      "theme": "bitcoin"
-    },
-    {
-      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – 1.211 BTC potenziell gefährdet",
-      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Keys gefährden können. Laut Galaxy sind 1.211 BTC gefährdet; in Transaktionen „konsistent mit potenzieller Ausnutzung\" wurde rund 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgefordert, ihre Mittel umgehend zu verlagern.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-App-Versionen",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; in Transaktionen „konsistent mit potenzieller Ausnutzung“ wurde etwa 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgerufen, ihre Gelder umgehend zu bewegen.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
       "sources": [
         "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
       ],
       "theme": "bitcoin"
     },
     {
-      "title": "SBI verzeichnet 57 Prozent Wertverlust bei XRP-Schatzfirm Evernorth",
-      "summary": "Der japanische Konzern SBI Holdings sitzt auf einem Papierverlust von rund 110,8 Millionen Dollar bei seiner Beteiligung an der Nasdaq-gelisteten XRP-Treasury-Firma Evernorth. Der Wert des Anteils sank um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "title": "Goldman Sachs stoppt Bitcoin Premium Income ETF nach NEOS-Übernahme",
+      "summary": "Goldman Sachs bat die SEC um Rückzug seines Bitcoin Premium Income ETF nach sieben Vertagungen. Grund ist die Übernahme des Income-ETF-Anbieters NEOS Investments.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Prognose für Ende 2027 auf 104.000 Dollar",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Prognose für Ende 2027 von 159.000 auf rund 104.000 Dollar nach dem Quanten-Selloff. Das Kursziel für Strategy (MSTR) wurde von 260 auf 180 Dollar gesenkt, das Buy-Rating blieb bestehen.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verbucht 57 Prozent Wertverlust bei XRP-Schatzfirm Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings steht bei seiner Beteiligung am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth vor einem buchhalterischen Verlust von rund 110,8 Millionen Dollar. Der Wert der Beteiligung sank um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
       "sources": [
         "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
       ],
       "theme": "tech"
     },
     {
-      "title": "Character.AI-Insolvenz: Bis zu 100 Millionen Konten könnten Minderjährigen gehören",
-      "summary": "Ein Insolvenz-Wachhund warnt, dass von Character.AIs 190 Millionen historischen Konten über 100 Millionen Minderjährigen gehören könnten. Nach dem Chapter-11-Antrag vom 12. Oktober und der Auktion am 1. Dezember gewannen Smirks und Pangs die Consumer-App und Modelle für 24,7 Millionen Dollar in bar.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-220551",
+      "title": "Neuseelands Notenbank nimmt Website nach Schwachstellen offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Dies geschah amid einer Welle von Cyberangriffen über die Tasmanische See hinweg, nur Stunden nachdem die Bank Bürger gewarnt hatte.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
       "sources": [
-        "https://citadelwire.com/posts/2026-12-12-220551"
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
       ],
-      "theme": "ai"
+      "theme": "security"
+    },
+    {
+      "title": "Über 30 Milliarden Dollar in Bitcoin wegen Quantencomputer-Fear abgezogen",
+      "summary": "Laut Chainalysis wurden innerhalb von etwa einer Woche Bitcoin im Wert von mehr als 30 Milliarden Dollar aus Adressen abgezogen. Hintergrund sind Sorgen vor Quantencomputern als Bedrohung für die Bitcoin-Kryptografie.\n\nQuellen: https://news.bitcoin.com/de/featured/30-milliarden-dollar-in-bitcoin-auf-der-flucht-vor-quantencomputern/",
+      "sources": [
+        "https://news.bitcoin.com/de/featured/30-milliarden-dollar-in-bitcoin-auf-der-flucht-vor-quantencomputern/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Scaramucci rechnet mit Bitcoin-Kapitulation in die unteren 30.000 Dollar",
+      "summary": "SkyBridge-Chef Anthony Scaramucci hält einen weiteren Abverkauf bis in den „low 30s“-Bereich für möglich. Bitcoin hat seit seinem Rekordhoch von rund 126.000 Dollar im Oktober 2025 mehr als die Hälfte verloren. Entwickler arbeiten laut Bericht an einem Post-Quantum-Upgrade, dem ersten Soft Fork seit Taproot 2021; ein formaler Plan des Bitcoin Security Consortium mit BlackRock, Coinbase und Strategy ist für Januar angekündigt, Adam Back hält eine Aktivierung bis Juni für möglich.\n\nQuellen: https://bitbo.io/news/scaramucci-bitcoin-low-30000s/",
+      "sources": [
+        "https://bitbo.io/news/scaramucci-bitcoin-low-30000s/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Hylo bietet 10 Prozent Kopfgeld nach Solana-Exploit über 9,86 Millionen Dollar",
+      "summary": "Nach einem Exploit, bei dem ein Angreifer die Preisberechnung von hyloSOL manipulierte und den Earn-Pool angriff, bietet das Protokoll 10 Prozent Kopfgeld zur Rückholung der 9,86 Millionen Dollar an. Innerhalb von 48 Stunden wurden bereits 90 Prozent der gestohlenen Gelder zurückerlangt.\n\nQuellen: https://cointelegraph.de/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "US-Zahlungsverkehrs-Ausfälle treffen Coinbase, Kraken, Paxos und andere",
+      "summary": "Ausfälle bei US-Payment-Rails betrafen Coinbase, Kraken, Paxos, Bullish und Mercury im Umfeld eines globalen Fintech-Einbruchs. Ausgelöst durch virale Posts auf X, nachdem Dragonfly-Partner Rob Hadick von zwei namentlich nicht genannten Series-B+-Fintechs mit „company ending“-Kompromittierungen und geleerten Konten berichtet hatte.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-222812",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-12-222812"
+      ],
+      "theme": "tech"
     }
   ],
-  "blockHeight": 979918
+  "blockHeight": 979956
 }
