@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "22",
+  "dateISO": "2026-12-13T22:00:14+01:00",
+  "headline": "Quantum-Selloff drückt Prognosen, Ledger-Sicherheitslücke und Krypto-Angst",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47969,
+      "unit": "$",
+      "changePct": 0.32300126686885655,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T21:00:14.412Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-13T21:00:14.412Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T21:00:14.412Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "TD Cowen senkt Bitcoin-Ziel für 2027 auf 104.000 Dollar",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Prognose für Ende 2027 auf rund 104.000 Dollar von zuvor 159.000 Dollar. Das Kursziel für Strategy (MSTR) wurde von 260 auf 180 Dollar gesenkt, die Buy-Einstufung blieb bestehen. Auslöser ist der jüngste Quantum-Selloff.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen der Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; in Transaktionen „consistent with potential exploitation\" wurde etwa 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgerufen, ihre Mittel umgehend zu verschieben.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI verzeichnet 110,8 Millionen Dollar Papierverlust bei Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings verzeichnet auf seine Beteiligung am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth einen Papierverlust von rund 110,8 Millionen Dollar. Der Wert der Beteiligung sank demnach um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website nach Cyberangriffen offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Die Maßnahme folgt auf eine Welle von Cyberangriffen in der Region.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Strategy: STRC-Rückkäufe übersteigen 2 Milliarden Dollar",
+      "summary": "Michael Saylor deutete einen weiteren Bitcoin-Kauf an. In der Woche bis 6. Dezember flossen nahezu 92 Prozent der durch Aktienverkäufe eingenommenen Mittel in STRC-Rückkäufe, die dieses Quartal die 2-Milliarden-Dollar-Marke überstiegen.\n\nQuellen: https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Kalshi bittet Supreme Court um Abwarten",
+      "summary": "Der Prognosemarkt-Anbieter Kalshi argumentiert, neue CFTC-Regeln sollten einige laufende Rechtsstreitigkeiten zurück an Berufungsgerichte verweisen. Mehrere Bundesstaaten hatten zuvor den Supreme Court eingeschaltet.\n\nQuellen: https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "sources": [
+        "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "XRP 78 Prozent unter Rekordhoch, Krypto-Angst-Index bei 5",
+      "summary": "XRP geht mit deutlichen Verlusten in die letzten Wochen des Jahres 2026. Der Kurs liegt 78 Prozent unter dem Rekordhoch, der Krypto-Angst-Index ist auf 5 gefallen. Eine leichte Erholung von den Dezembertiefs zeichnet sich ab.\n\nQuellen: https://news.bitcoin.com/de/market-updates/xrp-kurs-78-unter-rekord-krypto-angst-index-fallt-auf-5/",
+      "sources": [
+        "https://news.bitcoin.com/de/market-updates/xrp-kurs-78-unter-rekord-krypto-angst-index-fallt-auf-5/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Blockchain-Bank N3XT setzt auf Vollreserve-Banking",
+      "summary": "Die Blockchain-basierte Bank aus Wyoming deckt Einlagen 1:1 mit Bargeld und kurzlaufenden Staatsanleihen. Das Modell soll Rund-um-die-Uhr-Zahlungen ermöglichen, während KI Bank Runs beschleunigen könnte.\n\nQuellen: https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "sources": [
+        "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Sanktionierte russische Firma A7 tauschte laut FT Bargeld gegen USDT",
+      "summary": "Die sanktionierte russische Firma A7 soll laut Financial Times in einem 10-Milliarden-Dollar-Schema Moskauer Bargeld gegen Tethers USDT getauscht haben. Kunden brachten demnach Bargeldbündel in einen Moskauer Wolkenkratzer und erhielten USDT dafür.\n\nQuellen: https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "sources": [
+        "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Bitcoin-Sicherheitsdebatte wirft Fragen zu tokenisierten Aktien auf",
+      "summary": "Fortschritte bei KI und Quantencomputing erschütterten Kryptokurse und wecken Zweifel an der institutionellen Blockchain-Adoption. Große Tele des modernen Finanzsystems nutzen dieselbe Technik; Blockchains könnten sogar im Vorteil sein.\n\nQuellen: https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "sources": [
+        "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
+      ],
+      "theme": "bitcoin"
+    }
+  ],
+  "blockHeight": 980031
+}
