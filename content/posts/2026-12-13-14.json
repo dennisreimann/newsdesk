@@ -1,0 +1,180 @@
+{
+  "type": "main",
+  "slot": "14",
+  "dateISO": "2026-12-13T14:00:15+01:00",
+  "headline": "Quantum-Selloff drückt Prognosen, Ledger-Sicherheitslücke und Cyberangriffswelle",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47725,
+      "unit": "$",
+      "changePct": -0.055541744987680726,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": -0.010186156680655057,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T13:00:15.268Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-13T13:00:15.268Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T13:00:15.268Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "TD Cowen senkt Bitcoin-Ziel für Ende 2027 auf 104.000 Dollar",
+      "summary": "Analyst Lance Vitanza senkte die Prognose für Bitcoin zum Jahresende 2027 von 159.000 auf rund 104.000 Dollar. Das Kursziel für Strategy (MSTR) wurde von 260 auf 180 Dollar reduziert, die Buy-Einstufung blieb bestehen. Auslöser ist der sogenannte Quantum-Selloff.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – Taproot-Keys gefährdet",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen der Bitcoin-App Taproot-Schlüssel gefährden können. Betroffene Nutzer werden aufgefordert, ihre Mittel umgehend zu verschieben. Galaxy schätzt, dass 1.211 BTC bedroht sind; in Transaktionen, die mit einer möglichen Ausnutzung vereinbar sind, wurden etwa 1 BTC identifiziert.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verzeichnet Papierverlust von rund 110,8 Millionen Dollar bei Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings verzeichnet einen Papierverlust von etwa 110,8 Millionen Dollar auf seine Beteiligung am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth. Der Wert der Beteiligung sank demnach um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website wegen Schwachstellen offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag offline und verwies auf Schwachstellen. Die Maßnahme erfolgt inmitten einer Welle von Cyberangriffen über die Tasmanische See. Erst Stunden zuvor hatte die Bank Bürger zu Vorsicht aufgerufen.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Australiens Premier berät beim G20 mit KI-Chefs über Cyberangriffswelle",
+      "summary": "Australiens Premierminister spricht beim G20-Gipfel mit Führungskräften der KI-Branche über die aktuelle Welle von Cyberangriffen. Laut der Blockchain-Sicherheitsplattform Immunefi hat sich die Zahl der Krypto-Hacks in den ersten elf Monaten des Jahres 2026 nahezu verdreifacht.\n\nQuellen: https://cointelegraph.de/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Schlafende Bitcoin-Wale erwachen: 550 BTC aus 2011 und 2013 bewegt",
+      "summary": "Mehrere langjährige Bitcoin-Bestände aus den Jahren 2011 und 2013 wurden bewegt – insgesamt 550 BTC. Der Transfer fiel in eine Phase, in der Bitcoin zu Beginn des Wochenendes zwischen 45.675 Dollar (42.340 Euro) und 47.941 Dollar (44.440 Euro) gehandelt wurde.\n\nQuellen: https://news.bitcoin.com/de/crypto-news/schlafende-bitcoin-wale-erwachen-550-btc-aus-2011-und-2013-bewegt/",
+      "sources": [
+        "https://news.bitcoin.com/de/crypto-news/schlafende-bitcoin-wale-erwachen-550-btc-aus-2011-und-2013-bewegt/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Bitcoin-Urgestein Matt Corallo will seine Coins aus 2011 womöglich verkaufen",
+      "summary": "Der Bitcoin-Core-Entwickler Matt Corallo hält Bitcoin seit 2011 und kündigte an, diese „mit ziemlicher Sicherheit“ zu verkaufen. Bedingung: Bis März 2027 muss aus seiner Sicht „wirklich“ etwas passieren. Der Beitrag befeuert die Debatte um die Zukunft des Projekts.\n\nQuellen: https://news.bitcoin.com/de/featured/bitcoin-urgestein-aus-2011-werde-mit-ziemlicher-sicherheit-verkaufen/",
+      "sources": [
+        "https://news.bitcoin.com/de/featured/bitcoin-urgestein-aus-2011-werde-mit-ziemlicher-sicherheit-verkaufen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Warum plötzlich alle wieder nach Satoshi Nakamoto suchen",
+      "summary": "Sechzehn Jahre nach seinem letzten öffentlichen Forumsbeitrag steht Satoshi Nakamoto wieder im Mittelpunkt der Kryptodebatte. Der pseudonyme Bitcoin-Erfinder sorgt erneut für Diskussionen in der Community.\n\nQuellen: https://news.bitcoin.com/de/featured/warum-plotzlich-alle-wieder-nach-satoshi-nakamoto-suchen/",
+      "sources": [
+        "https://news.bitcoin.com/de/featured/warum-plotzlich-alle-wieder-nach-satoshi-nakamoto-suchen/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Studienbericht: Online-Sportwetten in den USA mit mehr Insolvenzen und Suiziden verbunden",
+      "summary": "Berichten zufolge ist der Anstieg von Online-Sportwetten in den USA mit höheren Zahlen von Insolvenzen und Suiziden verbunden. „Für den Durchschnittsbürger sind Online-Sportwetten unausweichlich“, heißt es in dem Bericht.\n\nQuellen: https://cointelegraph.de/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Character.AI-Insolvenz: Bis zu 100 Millionen von 190 Millionen Konten möglicherweise Minderjährigen zuzuordnen",
+      "summary": "Ein Insolvenz-Wachhund warnt, dass von Character.AIs 190 Millionen historischen Konten mehr als 100 Millionen Minderjährigen gehören könnten. Nach dem Chapter-11-Antrag vom 12. Oktober und der Auktion am 1. Dezember gewann Smirks and Pangs die Consumer-App und Modelle für 24,7 Millionen Dollar in bar – vom Unternehmen mit über 32 Millionen Dollar bewertet.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-220551",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-12-220551"
+      ],
+      "theme": "ai"
+    }
+  ],
+  "blockHeight": 979979
+}
