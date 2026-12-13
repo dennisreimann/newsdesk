@@ -1,0 +1,167 @@
+{
+  "type": "evening",
+  "slot": "18",
+  "dateISO": "2026-12-13T18:00:22+01:00",
+  "headline": "Quanten-Sorgen drücken Bitcoin – Ledger-Sicherheitslücke und Bafin-Frist",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47647,
+      "unit": "$",
+      "changePct": -0.6161013076890308,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T17:00:22.854Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-13T17:00:22.854Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T17:00:22.854Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Tagesrückblick: Quanten-Debatte belastet Bitcoin-Kurs",
+      "summary": "Bitcoin notiert am Abend bei 47.647 Dollar, rund 0,6 Prozent im Minus. Im Zentrum steht die Debatte um Quantencomputer und Kryptografie: TD Cowen senkte seine Bitcoin-Prognose, Ledger bestätigte eine Schwachstelle in älteren Bitcoin-Apps, und die Bafin setzt Banken und Kryptofirmen eine Frist für quantensichere Verschlüsselung. Auch die neuseeländische Notenbank nahm ihre Website wegen Schwachstellen vom Netz.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin https://news.bitcoin.com/de/regulation-and-legal/nach-nsa-alarm-bafin-setzt-banken-und-kryptofirmen-eine-quanten-frist/ https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+        "https://news.bitcoin.com/de/regulation-and-legal/nach-nsa-alarm-bafin-setzt-banken-und-kryptofirmen-eine-quanten-frist/",
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Ziel für 2027 auf 104.000 Dollar",
+      "summary": "Analyst Lance Vitanza senkte die Prognose für Ende 2027 auf rund 104.000 Dollar, zuvor waren 159.000 Dollar angesetzt. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, die Buy-Einstufung blieb bestehen. Auslöser ist der jüngste selloff im Umfeld der Quanten-Debatte.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle: 1.211 BTC potenziell gefährdet",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; in Transaktionen „consistent with potential exploitation\" wurde etwa 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgerufen, ihre Mittel noch heute zu verschieben.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Bafin setzt Frist für quantensichere Verschlüsselung",
+      "summary": "Die deutsche Finanzaufsicht Bafin fordert Banken, Versicherer und Kryptodienstleister erstmals verbindlich zum Umstieg auf quantensichere Verschlüsselung auf. Hintergrund ist ein NSA-Alarm. Eine erste Frist wurde den Instituten gesetzt.\n\nQuellen: https://news.bitcoin.com/de/regulation-and-legal/nach-nsa-alarm-bafin-setzt-banken-und-kryptofirmen-eine-quanten-frist/",
+      "sources": [
+        "https://news.bitcoin.com/de/regulation-and-legal/nach-nsa-alarm-bafin-setzt-banken-und-kryptofirmen-eine-quanten-frist/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website offline",
+      "summary": "Die Reserve Bank of New Zealand zog ihre Website am Freitag vom Netz und verwies auf Schwachstellen. Die Maßnahme erfolgte Stunden nach einer Warnung an die Bevölkerung und mitten in einer Welle von Cyberangriffen in der Region.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Vintage-Bitcoins im Wert von 30 Millionen Dollar bewegt",
+      "summary": "Am Samstag wurden Adressen von 29 physischen Sammler-Bitcoins geleert, darunter drei 100-BTC-Barren. Entwickler debattieren, wie versiegelte Münzen ohne Zerstörung geschützt werden können.\n\nQuellen: https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ethereum: Staking-Warteschlange dreht – 1,5 Millionen ETH wollen raus",
+      "summary": "Fast 1,5 Millionen ETH warten auf den Ausstieg aus dem Staking, womit sich die Warteschlange aus Oktober umgekehrt hat. Die Exit-Wartezeit beträgt rund 25 Tage. Getrennt davon lehnten Entwickler Lidos Bitte ab, das nächste große Ethereum-Upgrade zu verschieben.\n\nQuellen: https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Coinbase gewinnt vor Verwaltungsgericht in Washington",
+      "summary": "Ein Verwaltungsrichter im US-Bundesstaat Washington entschied, dass die Staking-Dienste von Coinbase nach dem Recht des Bundesstaats keine Wertpapiere sind. Damit ist eine Strafe von 4 Millionen Dollar vom Tisch.\n\nQuellen: https://news.bitcoin.com/de/regulation-and-legal/coinbase-schlagt-washington-4-millionen-dollar-strafe-vom-tisch/",
+      "sources": [
+        "https://news.bitcoin.com/de/regulation-and-legal/coinbase-schlagt-washington-4-millionen-dollar-strafe-vom-tisch/"
+      ],
+      "theme": "bitcoin"
+    }
+  ],
+  "blockHeight": 980000
+}
