@@ -1,0 +1,169 @@
+{
+  "type": "weekly",
+  "slot": "06",
+  "dateISO": "2026-12-13T06:00:17+01:00",
+  "headline": "Quanten-Angst drückt Bitcoin, Waffenruhe-Fahrplan für die Ukraine",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 48083,
+      "unit": "$",
+      "changePct": 1.0317568791833125,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3731.419922,
+      "unit": "$",
+      "changePct": 0,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T05:00:17.757Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-13T05:00:17.757Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-13T05:00:17.757Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Wochenrückblick: Trump, Putin und Selenskyj bekunden Unterstützung für Holiday Ceasefire",
+      "summary": "Nach ukrainischen Angriffen mit 29 Toten erklärte US-Präsident Trump, Kremlchef Putin wolle die Kämpfe nach einem „produktiven\" Telefonat pausieren. Auf Polymarket sprang der Kontrakt für ein Waffenruhe-Abkommen bis 31. Dezember 2026 bei 4,11 Millionen Dollar Volumen auf 78 Prozent Yes. Am Samstag drängte Trump Selenskyj zudem zu Friedensgesprächen in Moskau.\n\nQuellen: https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1 https://citadelwire.com/posts/2026-12-11-181500 https://citadelwire.com/posts/2026-12-12-213040",
+      "sources": [
+        "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+        "https://citadelwire.com/posts/2026-12-11-181500",
+        "https://citadelwire.com/posts/2026-12-12-213040"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Wochenrückblick: Bitcoin fällt um 22,6 Prozent nach Quanten-Selloff",
+      "summary": "Bitcoin verlor über die vergangene Woche rund 22,6 Prozent und touchierte bei etwa 41.000 Dollar ein Tief, bevor er sich am Freitag auf rund 46.000 Dollar erholte. Auslöser waren Befürchtungen, dass KI und Quantencomputing die Kryptografie digitaler Assets bedrohen könnten. TD Cowen senkte daraufhin seine Prognosen.\n\nQuellen: https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/",
+      "sources": [
+        "https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Wochenrückblick: US-Kongress stoppt Shutdown, Notenbank Neuseeland zieht Website offline",
+      "summary": "Washington wendete einen Shutdown über die Feiertage ab: Trump unterzeichnete ein Übergangsgesetz bis 19. März. Die Reserve Bank of New Zealand nahm ihre Website angesichts von Schwachstellen und einer Cyberangriffswelle in der Region vom Netz.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-213040 https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-12-213040",
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Ziel für 2027 auf 104.000 Dollar",
+      "summary": "Analyst Lance Vitanza senkte die Prognose für Ende 2027 um rund 35 Prozent von 159.159 auf 104.038 Dollar und begründete dies mit dem veränderten Ausgangspunkt nach dem Quanten-Selloff. Für Ende 2028 bleibt die Schätzung bei etwa 182.000 Dollar. Das Kursziel für Strategy wurde von 260 auf 180 Dollar gesenkt, für Strive von 56 auf 25 Dollar.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+        "https://bitbo.io/news/td-cowen-cuts-bitcoin-forecast/"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Google-Studie: Quantencomputer könnten Bitcoin in 21 Sekunden knacken",
+      "summary": "Eine neue Google-Studie legt nahe, dass Quantenangriffe auf Bitcoin mehr als zwölfmal schneller möglich wären als bisher angenommen. Bitcoin-Kryptograf Tim Ruffing erklärte, der Umstieg auf neue Signatur-Kryptografie müsse „oberste Priorität\" für Bitcoin sein. Der von OpenAI und Anthropic gefundene Angriff könnte einen hohen einmaligen Kostenaufwand verursachen, wonach das Knacken einzelner Keys billig würde.\n\nQuellen: https://news.bitcoin.com/de/security/google-quantencomputer-konnten-bitcoin-in-21-sekunden-knacken/ https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "sources": [
+        "https://news.bitcoin.com/de/security/google-quantencomputer-konnten-bitcoin-in-21-sekunden-knacken/",
+        "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – 1.211 BTC potenziell gefährdet",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Keys gefährden können. Laut Galaxy sind 1.211 BTC gefährdet; in Transaktionen „konsistent mit potenzieller Ausnutzung\" wurde rund 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgefordert, ihre Mittel umgehend zu verlagern.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI verzeichnet 57 Prozent Wertverlust bei XRP-Schatzfirm Evernorth",
+      "summary": "Der japanische Konzern SBI Holdings sitzt auf einem Papierverlust von rund 110,8 Millionen Dollar bei seiner Beteiligung an der Nasdaq-gelisteten XRP-Treasury-Firma Evernorth. Der Wert des Anteils sank um 57 Prozent.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Character.AI-Insolvenz: Bis zu 100 Millionen Konten könnten Minderjährigen gehören",
+      "summary": "Ein Insolvenz-Wachhund warnt, dass von Character.AIs 190 Millionen historischen Konten über 100 Millionen Minderjährigen gehören könnten. Nach dem Chapter-11-Antrag vom 12. Oktober und der Auktion am 1. Dezember gewannen Smirks und Pangs die Consumer-App und Modelle für 24,7 Millionen Dollar in bar.\n\nQuellen: https://citadelwire.com/posts/2026-12-12-220551",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-12-220551"
+      ],
+      "theme": "ai"
+    }
+  ],
+  "blockHeight": 979918
+}
