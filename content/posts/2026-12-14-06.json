@@ -1,0 +1,164 @@
+{
+  "type": "morning",
+  "slot": "06",
+  "dateISO": "2026-12-14T06:00:19+01:00",
+  "headline": "Hormuz-Risiken, Ledger-Sicherheitslücke und Bitcoin-Kurswende prägen den Sonntag",
+  "marketRow": [
+    {
+      "symbol": "BTC",
+      "label": "Bitcoin",
+      "value": 47284,
+      "unit": "$",
+      "changePct": -1.6639041248763573,
+      "source": "coingecko",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD",
+      "value": 1.0820051719847221,
+      "changePct": 0,
+      "source": "frankfurter",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "GOLD",
+      "label": "Gold",
+      "value": 3704.469971,
+      "unit": "$",
+      "changePct": -0.7222438525641782,
+      "source": "gold-api",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "WTI",
+      "label": "Öl (WTI)",
+      "value": 84.21,
+      "unit": "$",
+      "changePct": 0.7537688442211001,
+      "source": "fred",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US-10Y",
+      "value": 4.93,
+      "unit": "%",
+      "changePct": 0.2032520325203209,
+      "source": "fred",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "SP500",
+      "label": "S&P 500",
+      "value": 7066.17,
+      "unit": "$",
+      "changePct": 0.2781495110387091,
+      "source": "fred",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "DAX",
+      "label": "DAX",
+      "value": 25315.6,
+      "unit": "€",
+      "changePct": -1.130634131481619,
+      "source": "yahoo",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "DE10Y",
+      "label": "Bund 10Y",
+      "value": 3.1778345574,
+      "unit": "%",
+      "changePct": -0.8687882030107138,
+      "source": "ecb",
+      "fetchedAt": "2026-12-14T05:00:19.431Z"
+    },
+    {
+      "symbol": "FEDRATE",
+      "label": "Fed-Zins",
+      "value": 4.25,
+      "unit": "%",
+      "source": "fred",
+      "fetchedAt": "2026-12-14T05:00:19.431Z",
+      "note": "27.01.2027"
+    },
+    {
+      "symbol": "ECBRATE",
+      "label": "EZB-Zins",
+      "value": 2.5,
+      "unit": "%",
+      "source": "ecb",
+      "fetchedAt": "2026-12-14T05:00:19.431Z",
+      "note": "16.12.2026"
+    }
+  ],
+  "items": [
+    {
+      "title": "Iran meldet Minentreffer auf fünf Öltanker im Strait of Hormuz – USA widersprechen",
+      "summary": "Die Schifffahrtsrisiken am Persischen Golf nahmen am Sonntag zu, nachdem Iran meldete, fünf Tanker seien im Strait of Hormuz auf Minen gestoßen und in Brand geraten. Die USA bestreiten die Darstellung. Saudi-Arabien appellierte in Miami an Washington zur Zurückhaltung, während Donald Trump Gespräche mit dem neuen israelischen Ministerpräsidenten Gadi Eisenkot plante.\n\nQuellen: https://citadelwire.com/posts/2026-12-13-213041",
+      "sources": [
+        "https://citadelwire.com/posts/2026-12-13-213041"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Ledger bestätigt Schwachstelle in älteren Bitcoin-Apps – 1.211 BTC potenziell gefährdet",
+      "summary": "Ledger bestätigte am Freitag, dass ältere Versionen seiner Bitcoin-App Taproot-Schlüssel gefährden können. Laut Galaxy sind 1.211 BTC bedroht; in Transaktionen „consistent with potential exploitation\" wurde etwa 1 BTC identifiziert. Betroffene Taproot-Nutzer werden aufgefordert, ihre Mittel umgehend zu verlagern.\n\nQuellen: https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "sources": [
+        "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Bitcoin-OG-Wallet bewegt 186 Millionen Dollar nach sechs Jahren Inaktivität",
+      "summary": "Ein Bitcoin-OG-Wallet aus dem Jahr 2020 hat 3.901 BTC im Wert von rund 186 Millionen Dollar bewegt. Beim Empfang lag der Bestand noch bei etwa 35,77 Millionen Dollar. Die Daten stammen aus Onchain-Analysen.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "Goldman Sachs stoppt Bitcoin Premium Income ETF nach NEOS-Übernahme",
+      "summary": "Goldman Sachs hat nach sieben Vertagungen beim SEC den Rückzug seines Bitcoin Premium Income ETF beantragt. Grund ist die Übernahme des Income-ETF-Anbieters NEOS Investments. Das Projekt wird damit eingestellt.\n\nQuellen: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "TD Cowen senkt Bitcoin-Prognose für Ende 2027 auf 104.000 Dollar",
+      "summary": "TD Cowen-Analyst Lance Vitanza senkte die Bitcoin-Forecast für Ende 2027 von 159.000 auf rund 104.000 Dollar – ausgelöst durch den Quantum-Selloff. Das Kursziel für Strategy (MSTR) fiel von 260 auf 180 Dollar, das Buy-Rating blieb bestehen.\n\nQuellen: https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "sources": [
+        "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+      ],
+      "theme": "bitcoin"
+    },
+    {
+      "title": "SBI Holdings verzeichnet rund 110,8 Millionen Dollar Papierverlust bei Evernorth",
+      "summary": "Der Wert der Beteiligung des japanischen Konzerns SBI Holdings am Nasdaq-gelisteten XRP-Treasury-Unternehmen Evernorth ist um 57 Prozent eingebrochen. Daraus ergibt sich ein Papierverlust von etwa 110,8 Millionen Dollar.\n\nQuellen: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "sources": [
+        "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      ],
+      "theme": "tech"
+    },
+    {
+      "title": "Neuseelands Notenbank nimmt Website nach Cyberangriffswelle vom Netz",
+      "summary": "Die Reserve Bank of New Zealand hat ihre Website am Freitag offline genommen und dabei auf Schwachstellen verwiesen. Die Maßnahme folgt auf eine Welle von Cyberangriffen über die Tasmanische See. Zuvor hatte die Notenbank Bürger zu Vorsicht aufgerufen.\n\nQuellen: https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities"
+      ],
+      "theme": "security"
+    },
+    {
+      "title": "Bitcoin beendet neunwöchige Verlustserie mit knapp 3 Prozent Plus",
+      "summary": "Bitcoin hat seine neunstreakige Serie von Verlustwochen mit einem Gewinn von knapp 3 Prozent beendet. Zuvor gab es eine solche Serie nur 2022 – damals verlor der Kurs in weniger als zwei Wochen weitere 40 Prozent.\n\nQuellen: https://cointelegraph.de/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sources": [
+        "https://cointelegraph.de/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      ],
+      "theme": "bitcoin"
+    }
+  ],
+  "blockHeight": 980085
+}
